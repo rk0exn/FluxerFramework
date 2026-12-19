@@ -2,6 +2,8 @@
 
 .NET SDK **10.0.403** / .NET **10.0.14**（`net10.0`）向けのFluxer Bot SDKです。公式Discord.NET **3.20.2**の公開APIを基準に、名前空間を`Fluxer.*`、パッケージ・アセンブリ名を`FluxerSharp.*`へ変更しています。ソース互換のため`DiscordSocketClient`などの公開class名は維持しています。
 
+NuGet.orgでは配布していません。[GitHubのリポジトリ](https://github.com/rk0exn/FluxerSharp)で `./tools/pack.ps1 -Release` を実行し、出力先をパッケージソースに追加してから参照します。
+
 ```powershell
 dotnet add package FluxerSharp --version 1.0.0
 ```

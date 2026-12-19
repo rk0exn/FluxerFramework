@@ -22,17 +22,11 @@ dotnet --version
 
 ## Botから参照する
 
-Bot側のプロジェクトも`net10.0`にします。NuGet.orgから参照する場合は次のとおりです。
+Bot側のプロジェクトも`net10.0`にします。FluxerSharpはNuGet.orgでは配布していません。[GitHubのリポジトリ](https://github.com/rk0exn/FluxerSharp)を取得してパッケージを作成し、その出力先をパッケージソースに追加します。パスは手元のリポジトリの絶対パスへ置き換えてください。
 
 ```powershell
 dotnet new console -n MyFluxerBot -f net10.0
 cd MyFluxerBot
-dotnet add package FluxerSharp.WebSocket --version 1.0.0
-```
-
-ローカルで作成したパッケージを使う場合は、パッケージソースを追加します。パスは手元のリポジトリの絶対パスへ置き換えてください。
-
-```powershell
 dotnet nuget add source "S:/Fluxer.NET/artifacts/packages/FluxerSharp" --name FluxerSharpLocal
 dotnet add package FluxerSharp.WebSocket --version 1.0.0
 ```

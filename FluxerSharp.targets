@@ -8,6 +8,8 @@
         <SignAssembly>false</SignAssembly>
         <PublicSign>false</PublicSign>
         <RepositoryType>git</RepositoryType>
+        <RepositoryUrl>https://github.com/rk0exn/FluxerSharp</RepositoryUrl>
+        <PackageProjectUrl>https://github.com/rk0exn/FluxerSharp</PackageProjectUrl>
         <PackageReadmeFile>NUGET_README.md</PackageReadmeFile>
         <PackageIcon>FluxerSharp.png</PackageIcon>
     </PropertyGroup>
