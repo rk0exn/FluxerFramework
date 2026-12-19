@@ -1,24 +1,26 @@
-# FluxerSharp
+# FluxerFramework
 
 **日本語** | [English](README.EN.md)
 
 > [!WARNING]
-> FluxerSharpは **NuGet.orgでは配布していません**。NuGet.orgなどに `FluxerSharp` という名前のパッケージがあっても、それは公式のものではない **偽物** です。インストールしないでください。パッケージは [GitHubのReleases](https://github.com/rk0exn/FluxerSharp/releases) から入手するか、このリポジトリから作成してください。
+> FluxerFrameworkは **NuGet.orgでは配布していません**。NuGet.orgなどに `FluxerFramework` という名前のパッケージがあっても、それは公式のものではない **偽物** です。インストールしないでください。パッケージは [GitHubのReleases](https://github.com/rk0exn/FluxerFramework/releases) から入手するか、このリポジトリから作成してください。
+>
+> 1.0.1までの名前は **FluxerSharp** でした。NuGet.orgにある `FluxerSharp.*` は別の作者による無関係なパッケージです。
 
-![FluxerSharp](assets/branding/FluxerSharp.png)
+![FluxerFramework](assets/branding/FluxerFramework.png)
 
-Discord.NET **3.20.2** の公開APIを基準に、`using Discord.*` を `using Fluxer.*` に移してFluxer Botを開発するためのSDKです。パッケージ・アセンブリ名は `FluxerSharp.*`、公開名前空間は `Fluxer.*` です。`DiscordSocketClient` などの型名は移植元とのソース互換性を保つために残しています。
+Discord.NET **3.20.2** の公開APIを基準に、`using Discord.*` を `using FluxerFramework.*` に移してFluxer Botを開発するためのSDKです。パッケージ名・アセンブリ名・公開名前空間は、すべて `FluxerFramework.*` です。`DiscordSocketClient` などの型名は移植元とのソース互換性を保つために残しています。
 
-対象は **.NET SDK 10.0.403 / .NET 10.0.14**、`net10.0` です。`global.json` は10.0.403以上の10.0系SDK（`rollForward: latestFeature`）を許可します。現在の版は **1.0.1** です。パッケージに作成者署名はありません。外部アセンブリの型や実行動作、サービス側の機能差には、対応する変換・bindingが必要です。
+対象は **.NET SDK 10.0.403 / .NET 10.0.14**、`net10.0` です。`global.json` は10.0.403以上の10.0系SDK（`rollForward: latestFeature`）を許可します。現在の版は **1.0.2** です。パッケージに作成者署名はありません。外部アセンブリの型や実行動作、サービス側の機能差には、対応する変換・bindingが必要です。
 
 ## ビルドと検証
 
 ```powershell
-dotnet build FluxerSharp.slnx -c Release
-dotnet test test/FluxerSharp.Tests.Unit/FluxerSharp.Tests.Unit.csproj -c Release --no-build
-dotnet test test/FluxerSharp.Tests.Mock/FluxerSharp.Tests.Mock.csproj -c Release --no-build
-dotnet run --project test/FluxerSharp.Interop.Smoke/FluxerSharp.Interop.Smoke.csproj -c Release --no-build
-dotnet run --project tools/FluxerSharp.CompatibilityAudit -c Release --no-build -- --require-targets --require-enums --require-attributes --require-converters --require-members
+dotnet build FluxerFramework.slnx -c Release
+dotnet test test/FluxerFramework.Tests.Unit/FluxerFramework.Tests.Unit.csproj -c Release --no-build
+dotnet test test/FluxerFramework.Tests.Mock/FluxerFramework.Tests.Mock.csproj -c Release --no-build
+dotnet run --project test/FluxerFramework.Interop.Smoke/FluxerFramework.Interop.Smoke.csproj -c Release --no-build
+dotnet run --project tools/FluxerFramework.CompatibilityAudit -c Release --no-build -- --require-targets --require-enums --require-attributes --require-converters --require-members
 ```
 
 通常の.NET実行を優先しています。2026年12月19日に、基準の公開型1,048件と、コンストラクター・メソッド・アクセサー・フィールドなど公開または保護された宣言9,670件の対応を確認しました。元サンプル9プロジェクトは、対象フレームワークとSDK参照を変更し、C#ではusing宣言だけを置換してビルドできました。比較範囲は[互換性対応表](docs/COMPATIBILITY.md)を参照してください。
@@ -30,8 +32,8 @@ dotnet run --project tools/FluxerSharp.CompatibilityAudit -c Release --no-build 
 ## Botの起動
 
 ```csharp
-using Fluxer;
-using Fluxer.WebSocket;
+using FluxerFramework;
+using FluxerFramework.WebSocket;
 
 var token = Environment.GetEnvironmentVariable("FLUXER_BOT_TOKEN")
     ?? throw new InvalidOperationException("FLUXER_BOT_TOKEN is required.");
@@ -52,19 +54,19 @@ await Task.Delay(Timeout.Infinite);
 
 実行用の例は [Fluxer.PingBot](samples/Fluxer.PingBot/Program.cs) にあります。ほかのサンプルがFluxerで動く範囲と環境変数は[サンプル一覧](samples/README.md)を参照してください。トークンは環境変数から渡します。自己ホスト先では `InstanceOrigin` を変更してください。
 
-![FluxerSharpの起動フロー](docs/images/fluxersharp-startup.svg)
+![FluxerFrameworkの起動フロー](docs/images/fluxerframework-startup.svg)
 
 `/.well-known/fluxer` が返すAPI・Gateway・メディアURLを使います。RESTは `Bot` プレフィックス付き認証、Gatewayは生トークンです。DiscordのGateway intentsは送信しません。画像・メッセージへのリンクも、取得したインスタンス設定を利用します。
 
 ## 外部ライブラリのDiscord.NET型
 
-外部アセンブリが公開する `Discord.*` 型には、`FluxerSharp.Interop` と `using Fluxer.Interop;` を追加して `ToFluxer()` を使います。
+外部アセンブリが公開する `Discord.*` 型には、`FluxerFramework.Interop` と `using FluxerFramework.Interop;` を追加して `ToFluxer()` を使います。
 
 ```csharp
-using Fluxer.Interop;
+using FluxerFramework.Interop;
 
 Discord.EmbedBuilder source = GetEmbedFromExternalLibrary();
-Fluxer.EmbedBuilder converted = source.ToFluxer();
+FluxerFramework.EmbedBuilder converted = source.ToFluxer();
 ```
 
 2026年11月10日の宣言検査では、基準の公開**1048型すべて**に対応するFluxer型があり、static41型を除く**1007型すべて**に、正確な型またはジェネリック定義を受け取り、対応型を返す`ToFluxer`があります。宣言数は**1059**です。公開enum127型・属性81型の変換も含み、継承元の署名だけで対応済みとは数えません。
@@ -73,22 +75,22 @@ Interopは公式の`Discord.Net.Core`、`Rest`、`WebSocket`、`Commands`、`Int
 
 1059宣言には、部品ごとのmapping、独立して初期化したclient・音声pipeline・native handleへのbinding、target側の実行動作bindingも含まれます。元のtoken、session、event購読、音声queue、暗号状態の自動コピーを意味しません。元transportを使うadapterには`useOriginalTransport: true`が必要です。状態を公開しない`IAuditLogInfoModel`の独自実装1型は、アプリ側の変換契約として別分類にしています。
 
-外部アセンブリのメソッド署名・実装・通信先を`ToFluxer`が書き換えることはありません。Discord型を要求する外部APIには対応する逆方向adapter等が必要です。[Interopの説明](src/FluxerSharp.Interop/README.md)で必須引数と所有権、[互換性対応表](docs/COMPATIBILITY.md)で型ごとの分類と宣言gateを確認できます。
+外部アセンブリのメソッド署名・実装・通信先を`ToFluxer`が書き換えることはありません。Discord型を要求する外部APIには対応する逆方向adapter等が必要です。[Interopの説明](src/FluxerFramework.Interop/README.md)で必須引数と所有権、[互換性対応表](docs/COMPATIBILITY.md)で型ごとの分類と宣言gateを確認できます。
 
 ## JSONとNativeAOT
 
-![FluxerSharpの実行構成](docs/images/fluxersharp-runtime.svg)
+![FluxerFrameworkの実行構成](docs/images/fluxerframework-runtime.svg)
 
 CoreからNewtonsoft.Json依存を除去しました。Discovery、単純なREST/Gatewayエンティティ、制御パケット、検索など、形を確実に決められるJSONにはSystem.Text.Jsonのソース生成を使います。未知の項目や複雑なモデルを失わないため、残る経路は従来のシリアライザーへ戻します。
 
 ```powershell
-dotnet publish test/FluxerSharp.NativeAot.Smoke/FluxerSharp.NativeAot.Smoke.csproj -c Release -r win-x64
-./test/FluxerSharp.NativeAot.Smoke/bin/Release/net10.0/win-x64/publish/FluxerSharp.NativeAot.Smoke.exe
-dotnet publish test/FluxerSharp.NativeAot.SocketSmoke/FluxerSharp.NativeAot.SocketSmoke.csproj -c Release -r win-x64
-./test/FluxerSharp.NativeAot.SocketSmoke/bin/Release/net10.0/win-x64/publish/FluxerSharp.NativeAot.SocketSmoke.exe
+dotnet publish test/FluxerFramework.NativeAot.Smoke/FluxerFramework.NativeAot.Smoke.csproj -c Release -r win-x64
+./test/FluxerFramework.NativeAot.Smoke/bin/Release/net10.0/win-x64/publish/FluxerFramework.NativeAot.Smoke.exe
+dotnet publish test/FluxerFramework.NativeAot.SocketSmoke/FluxerFramework.NativeAot.SocketSmoke.csproj -c Release -r win-x64
+./test/FluxerFramework.NativeAot.SocketSmoke/bin/Release/net10.0/win-x64/publish/FluxerFramework.NativeAot.SocketSmoke.exe
 
-dotnet publish test/FluxerSharp.NativeAot.InteropSmoke/FluxerSharp.NativeAot.InteropSmoke.csproj -c Release -r win-x64
-./test/FluxerSharp.NativeAot.InteropSmoke/bin/Release/net10.0/win-x64/publish/FluxerSharp.NativeAot.InteropSmoke.exe
+dotnet publish test/FluxerFramework.NativeAot.InteropSmoke/FluxerFramework.NativeAot.InteropSmoke.csproj -c Release -r win-x64
+./test/FluxerFramework.NativeAot.InteropSmoke/bin/Release/net10.0/win-x64/publish/FluxerFramework.NativeAot.InteropSmoke.exe
 ```
 
 Coreチェックは全Coreを保持してAOTコンパイルし、値操作を実行します。SocketチェックはSTJのリフレクションを無効にし、ローカルHTTP/WebSocketでDiscovery・REST・Gateway制御・DM/グループのREADY・メッセージ・リアクション等を扱います。Interopチェックは値・内部アクセサーに加え、限定したservice graph変換と整数readerによるCommands実行を対象にします。publish・実行結果、解析警告と対象範囲は[検証記録](docs/VALIDATION.md)を参照してください。これらの限定経路で、全Commands実行、任意のrich応答、全Interop変換、LiveKit音声を含むSDK全体のNativeAOT互換性を保証するものではありません。
@@ -101,15 +103,15 @@ TestSV2の実Bot間で、Gatewayのセッション再開、LiveKitのシグナ�
 
 補助データチャネルの `_data_track closed unexpectedly` が記録されることがあります。PCMの送受信は成功しましたが、補助チャネルの閉鎖原因、長時間の回線断からの復帰とE2EEは未確認です。
 
-2026年12月14日に確認した[公式案内](https://fluxer.com/help/slash-commands)では、FluxerはBot用スラッシュコマンド・ボタン・セレクト・モーダルを未提供です。対応型は移植や値の構築に利用できますが、サーバー機能を追加するものではありません。コマンドは `Fluxer.Commands` 等のプレフィックス方式を使います。
+2026年12月14日に確認した[公式案内](https://fluxer.com/help/slash-commands)では、FluxerはBot用スラッシュコマンド・ボタン・セレクト・モーダルを未提供です。対応型は移植や値の構築に利用できますが、サーバー機能を追加するものではありません。コマンドは `FluxerFramework.Commands` 等のプレフィックス方式を使います。
 
 ### ステージで音声を送る
 
 以下は開始済みのステージで、Bot自身が話者になれる権限を持つ場合の例です。音声は48 kHz、16 bit、ステレオのリトルエンディアンPCMを渡します。話者として表示されてから送信許可が届くまで時間差があるため、内蔵LiveKitクライアントの準備を `CanPublishAudio` で確認します。
 
 ```csharp
-using Fluxer.Audio;
-using Fluxer.WebSocket;
+using FluxerFramework.Audio;
+using FluxerFramework.WebSocket;
 
 static async Task SpeakAsync(SocketStageChannel stage, byte[] stereoPcm, CancellationToken token)
 {
@@ -141,14 +143,14 @@ static async Task SpeakAsync(SocketStageChannel stage, byte[] stereoPcm, Cancell
 
 ```powershell
 ./tools/pack.ps1 -Release
-./tools/verify-packages.ps1 -ExpectedVersion 1.0.1
+./tools/verify-packages.ps1 -ExpectedVersion 1.0.2
 ```
 
-`-Release` を付けると正式版の `1.0.1`、付けない場合は開発版の `1.0.1-dev` を作成します。出力先の古いnupkgは作成前に削除します。
+`-Release` を付けると正式版の `1.0.2`、付けない場合は開発版の `1.0.2-dev` を作成します。出力先の古いnupkgは作成前に削除します。
 
-成果物は `artifacts/packages/FluxerSharp/` の10個のnupkgです。すべて同じNuGetアイコンを同梱します。検査スクリプトはID・依存関係・README/LICENSE・アイコンの一致・署名がないことを確認します。PowerShell 7.2以降が必要です。
+成果物は `artifacts/packages/FluxerFramework/` の10個のnupkgです。すべて同じNuGetアイコンを同梱します。検査スクリプトはID・依存関係・README/LICENSE・アイコンの一致・署名がないことを確認します。PowerShell 7.2以降が必要です。
 
-[ドキュメント](docs/index.md) と画像資産をFluxerSharp向けに更新しました。継承した画像90点を置き換え、Markdownファイルの内容・参照を確認しています。[新しいブランド資産](assets/branding/README.md) と処理図を使い、`./tools/build-docs.ps1` でサイトを生成できます。
+[ドキュメント](docs/index.md) と画像資産をFluxerFramework向けに更新しました。継承した画像90点を置き換え、Markdownファイルの内容・参照を確認しています。[新しいブランド資産](assets/branding/README.md) と処理図を使い、`./tools/build-docs.ps1` でサイトを生成できます。
 
 `python tools/verify-docs.py` は、3.20.2に固定したハッシュ一覧と比較してMarkdown・画像の置き換えとローカル参照を検査します。Git履歴のないソースアーカイブでも実行できます。
 

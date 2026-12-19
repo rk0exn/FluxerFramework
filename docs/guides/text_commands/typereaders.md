@@ -10,7 +10,7 @@ title: Type Readers
 独自の値オブジェクトを受け取りたい場合は`TypeReader`を実装し、モジュールを登録する前に追加します。
 
 ```csharp
-using Fluxer.Commands;
+using FluxerFramework.Commands;
 
 public readonly record struct PositiveCount(int Value);
 

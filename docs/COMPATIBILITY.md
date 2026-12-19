@@ -1,6 +1,6 @@
 # Discord.NET 3.20.2との型対応
 
-FluxerSharpは公式Discord.NET **3.20.2**を基準とし、SDKの名前空間を`Fluxer.*`、パッケージ・アセンブリを`FluxerSharp.*`へ変更しています。基準ソースのコミットは`be2c8de62d27e38c4e886c209eb1fd9fe4fca1f4`です。Core、Rest、WebSocket、Commands、Interactions、Webhook、Daveの7アセンブリと、同コミットに固定したWS4Net Providerを棚卸しします。C#の型名として参照できないコンパイラー生成コンテナーは対象外です。
+FluxerFrameworkは公式Discord.NET **3.20.2**を基準とし、SDKの名前空間・パッケージ・アセンブリを`FluxerFramework.*`へ変更しています。基準ソースのコミットは`be2c8de62d27e38c4e886c209eb1fd9fe4fca1f4`です。Core、Rest、WebSocket、Commands、Interactions、Webhook、Daveの7アセンブリと、同コミットに固定したWS4Net Providerを棚卸しします。C#の型名として参照できないコンパイラー生成コンテナーは対象外です。
 
 2026年12月14日の宣言検査では、基準の公開型**1048個すべて**に対応するFluxer型が存在し、static型41個を除く**1007型すべて**に、正確な型またはそのジェネリック定義を受け取り、対応するFluxer型を返す`ToFluxer`宣言があります。宣言数は**1059**、公開enumは**127型**、属性は抽象基底・ジェネリック定義を含め**81型**です。継承元のoverloadだけを候補として数えた型と、変換宣言の欠落は0です。
 
@@ -20,7 +20,7 @@ FluxerSharpは公式Discord.NET **3.20.2**を基準とし、SDKの名前空間�
 ## 宣言検査と回帰検査
 
 ```powershell
-dotnet run --project tools/FluxerSharp.CompatibilityAudit/FluxerSharp.CompatibilityAudit.csproj -c Release -- --require-targets --require-enums --require-attributes --require-converters --require-members
+dotnet run --project tools/FluxerFramework.CompatibilityAudit/FluxerFramework.CompatibilityAudit.csproj -c Release -- --require-targets --require-enums --require-attributes --require-converters --require-members
 ```
 
 `--require-members`は基準の型が宣言するpublic・protectedのコンストラクター、メソッド、プロパティとイベントのアクセサー、フィールドを比較します。名前空間を変換し、引数の型・順序・名前・省略可否、戻り値、メソッドのジェネリック制約を照合しました。WS4Netは固定ソースの公開フィールドを比較します。9,670件が一致し、引数追加のみの差異と欠落はともに0件です。末尾に省略可能な引数を加えた場合も引数数の変更として検出します。
@@ -69,11 +69,11 @@ Modal builderとModalInfoの11種類の部品および基底型は、targetサ�
 
 クライアント、音声grant・pipeline、DAVEハンドルの29型は、独立して設定・初期化したtargetへのbindingです。元clientのtoken、購読者、cache、session、音声queue、暗号状態、native pointerの所有権を移植するものではありません。音声grantはtarget側で取得したものを使い、Webhook clientは対応するIDと独立したtarget認証を検証します。
 
-元のREST/WebSocket/UDP/音声通信を使う10型のadapterは、`useOriginalTransport: true`で選びます。`leaveOpen`とproviderが生成したproductの破棄責任は[Interopの説明](../src/FluxerSharp.Interop/README.md)に記載しています。具体的な音声pipelineの型を保持するbindingと、元通信へのIO adapterは別の契約です。
+元のREST/WebSocket/UDP/音声通信を使う10型のadapterは、`useOriginalTransport: true`で選びます。`leaveOpen`とproviderが生成したproductの破棄責任は[Interopの説明](../src/FluxerFramework.Interop/README.md)に記載しています。具体的な音声pipelineの型を保持するbindingと、元通信へのIO adapterは別の契約です。
 
 外部アセンブリのメソッド署名・実行コード・通信先は`using`変更や`ToFluxer`で書き換えられません。外部APIがDiscord型を要求する場合は、そのAPIに対応する逆方向adapter等が必要です。2026年11月10日に確認した[Fluxer公式のSlash commands案内](https://fluxer.com/help/slash-commands)では、Botのslash command・button・modal等は未提供です。SDKの型やmetadataを変換してもserver機能は追加されません。
 
-宣言検査はNativeAOT互換性を証明しません。閉じたschemaのSystem.Text.Json source generationを使用する経路と、Newtonsoft.Json等を必要とする従来の経路が存在し、SDK全体・任意の外部providerのNativeAOT動作は認証していません。実行検証の結果は[検証記録](VALIDATION.md)、APIの利用方法は[Interopの説明](../src/FluxerSharp.Interop/README.md)を参照してください。
+宣言検査はNativeAOT互換性を証明しません。閉じたschemaのSystem.Text.Json source generationを使用する経路と、Newtonsoft.Json等を必要とする従来の経路が存在し、SDK全体・任意の外部providerのNativeAOT動作は認証していません。実行検証の結果は[検証記録](VALIDATION.md)、APIの利用方法は[Interopの説明](../src/FluxerFramework.Interop/README.md)を参照してください。
 
 ## ステージでの互換性
 

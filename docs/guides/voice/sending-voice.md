@@ -5,14 +5,14 @@ title: Sending Voice
 
 # LiveKitでPCM音声を送る
 
-FluxerSharpの音声接続は、Fluxer Gatewayから参加情報を受け取り、`Livekit.Rtc.Dotnet` 0.1.9のWebRTCトランスポートへ接続します。DiscordのUDP音声プロトコルやDAVE接続を、Fluxer用としてそのまま使用する実装ではありません。
+FluxerFrameworkの音声接続は、Fluxer Gatewayから参加情報を受け取り、`Livekit.Rtc.Dotnet` 0.1.9のWebRTCトランスポートへ接続します。DiscordのUDP音声プロトコルやDAVE接続を、Fluxer用としてそのまま使用する実装ではありません。
 
 ## 接続と送信
 
 準備済みの`SocketVoiceChannel channel`と、PCMを返す読み込み用`Stream pcm`を用意します。
 
 ```csharp
-using Fluxer.Audio;
+using FluxerFramework.Audio;
 
 var audio = await channel.ConnectAsync(selfDeaf: true);
 try

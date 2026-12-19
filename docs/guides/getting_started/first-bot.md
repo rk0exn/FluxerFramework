@@ -3,9 +3,9 @@ uid: Guides.GettingStarted.FirstBot
 title: Start making a bot
 ---
 
-# FluxerSharpで最初のBotを動かす
+# FluxerFrameworkで最初のBotを動かす
 
-この例はFluxerのメッセージ`!ping`へ`pong`を返します。[導入手順](xref:Guides.GettingStarted.Installation)に従って`FluxerSharp.WebSocket`を参照してください。実行できる完全な例はリポジトリの`samples/Fluxer.PingBot/`にもあります。
+この例はFluxerのメッセージ`!ping`へ`pong`を返します。[導入手順](xref:Guides.GettingStarted.Installation)に従って`FluxerFramework.WebSocket`を参照してください。実行できる完全な例はリポジトリの`samples/Fluxer.PingBot/`にもあります。
 
 ## Botと認証情報を用意する
 
@@ -16,8 +16,8 @@ title: Start making a bot
 ## Program.cs
 
 ```csharp
-using Fluxer;
-using Fluxer.WebSocket;
+using FluxerFramework;
+using FluxerFramework.WebSocket;
 
 var token = Environment.GetEnvironmentVariable("FLUXER_BOT_TOKEN")?.Trim()
     ?? throw new InvalidOperationException("FLUXER_BOT_TOKENを設定してください。");
@@ -58,7 +58,7 @@ finally
 }
 ```
 
-`using Fluxer.WebSocket;`でも、クラス名は`DiscordSocketClient`です。既定のインスタンスは`https://fluxer.app`です。別のインスタンスを使う場合はそのオリジンを指定し、APIやGatewayのURLはSDKのインスタンス検出へ任せます。
+`using FluxerFramework.WebSocket;`でも、クラス名は`DiscordSocketClient`です。既定のインスタンスは`https://fluxer.app`です。別のインスタンスを使う場合はそのオリジンを指定し、APIやGatewayのURLはSDKのインスタンス検出へ任せます。
 
 `StartAsync()`の完了はBotの準備完了ではありません。`Ready`を待ってから接続後の処理を開始します。Fluxer用GatewayではDiscordの特権Intent設定を接続手順に使用しません。
 

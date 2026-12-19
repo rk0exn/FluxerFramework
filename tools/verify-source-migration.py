@@ -17,7 +17,7 @@ def git(*args):
 
 
 def package(name):
-    return re.sub(r"^Discord\.Net(?=\.|$)", "FluxerSharp", name).replace(".Websocket", ".WebSocket")
+    return re.sub(r"^Discord\.Net(?=\.|$)", "FluxerFramework", name).replace(".Websocket", ".WebSocket")
 
 
 def prepare_project(data, version):
@@ -38,11 +38,11 @@ def prepare_project(data, version):
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--version", default="1.0.1")
-    parser.add_argument("--packages", default="artifacts/packages/FluxerSharp")
+    parser.add_argument("--version", default="1.0.2")
+    parser.add_argument("--packages", default="artifacts/packages/FluxerFramework")
     args = parser.parse_args()
     packages = (ROOT / args.packages).resolve()
-    if not (packages / f"FluxerSharp.{args.version}.nupkg").is_file():
+    if not (packages / f"FluxerFramework.{args.version}.nupkg").is_file():
         parser.error("Run tools/pack.ps1 before compiling the samples.")
     work = ROOT / "artifacts" / "validation" / ("source-migration-" + uuid.uuid4().hex[:10])
     work.mkdir(parents=True)
@@ -53,7 +53,7 @@ def main():
     ET.SubElement(sources, "add", key="nuget.org", value="https://api.nuget.org/v3/index.json")
     mapping = ET.SubElement(config, "packageSourceMapping")
     local = ET.SubElement(mapping, "packageSource", key="local")
-    for pattern in ("FluxerSharp", "FluxerSharp.*"):
+    for pattern in ("FluxerFramework", "FluxerFramework.*"):
         ET.SubElement(local, "package", pattern=pattern)
     ET.SubElement(ET.SubElement(mapping, "packageSource", key="nuget.org"), "package", pattern="*")
     ET.ElementTree(config).write(work / "NuGet.Config", encoding="utf-8", xml_declaration=True)

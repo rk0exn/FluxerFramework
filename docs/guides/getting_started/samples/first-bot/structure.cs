@@ -3,9 +3,9 @@ using System.Reflection;
 using System.Threading;
 using System.Threading.Tasks;
 using Microsoft.Extensions.DependencyInjection;
-using Fluxer;
-using Fluxer.Commands;
-using Fluxer.WebSocket;
+using FluxerFramework;
+using FluxerFramework.Commands;
+using FluxerFramework.WebSocket;
 
 class Program
 {

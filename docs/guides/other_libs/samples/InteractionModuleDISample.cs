@@ -1,4 +1,4 @@
-using Fluxer;
+using FluxerFramework;
 
 public class SampleModule : InteractionModuleBase<SocketInteractionContext>
 {

@@ -1,5 +1,5 @@
-using Fluxer;
-using Fluxer.WebSocket;
+using FluxerFramework;
+using FluxerFramework.WebSocket;
 using Microsoft.CodeAnalysis.CSharp.Scripting;
 using Microsoft.CodeAnalysis.Scripting;
 using System;
@@ -25,9 +25,9 @@ namespace Idn
             "System.Threading.Tasks",
             "System.Diagnostics",
             "System.IO",
-            "Fluxer",
-            "Fluxer.Rest",
-            "Fluxer.WebSocket",
+            "FluxerFramework",
+            "FluxerFramework.Rest",
+            "FluxerFramework.WebSocket",
             "idn"
         };
 

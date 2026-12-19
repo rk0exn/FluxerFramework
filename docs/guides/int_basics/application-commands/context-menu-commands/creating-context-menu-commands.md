@@ -5,10 +5,10 @@ title: "コンテキストコマンド定義の移行"
 
 # ユーザー・メッセージコマンドの定義
 
-FluxerSharpの`UserCommandBuilder`と`MessageCommandBuilder`は、移植元のコマンド定義を値として表すために残っています。現在のFluxerにメニュー項目を登録する手順ではありません。[サービスの提供状況](xref:Guides.SlashCommands.Intro)を先に確認してください。
+FluxerFrameworkの`UserCommandBuilder`と`MessageCommandBuilder`は、移植元のコマンド定義を値として表すために残っています。現在のFluxerにメニュー項目を登録する手順ではありません。[サービスの提供状況](xref:Guides.SlashCommands.Intro)を先に確認してください。
 
 ```csharp
-using Fluxer;
+using FluxerFramework;
 
 // ローカルの互換定義。Fluxerへの登録要求は送信しません。
 var userDefinition = new UserCommandBuilder().WithName("プロフィール").Build();

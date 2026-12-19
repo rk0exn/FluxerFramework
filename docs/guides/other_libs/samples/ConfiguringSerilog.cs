@@ -1,4 +1,4 @@
-using Fluxer;
+using FluxerFramework;
 using Serilog;
 using Serilog.Events;
 

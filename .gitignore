@@ -194,8 +194,8 @@ FakesAssemblies/
 
 #Custom
 project.lock.json
-/test/FluxerSharp.Tests/config.json
-/test/FluxerSharp.Tests/cache.db*
+/test/FluxerFramework.Tests/config.json
+/test/FluxerFramework.Tests/cache.db*
 /.env
 /.env.*
 /artifacts/

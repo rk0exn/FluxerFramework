@@ -1,8 +1,8 @@
 using System;
 using System.Linq;
 using System.Threading.Tasks;
-using Fluxer.Commands;
-using Fluxer.WebSocket;
+using FluxerFramework.Commands;
+using FluxerFramework.WebSocket;
 
 // Inherit from PreconditionAttribute
 public class RequireRoleAttribute : PreconditionAttribute

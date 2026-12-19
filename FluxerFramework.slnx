@@ -1,0 +1,32 @@
+<Solution>
+  <Folder Name="/samples/">
+    <Project Path="samples/Fluxer.PingBot/Fluxer.PingBot.csproj" />
+  </Folder>
+  <Folder Name="/src/">
+    <Project Path="src/FluxerFramework.Commands/FluxerFramework.Commands.csproj" />
+    <Project Path="src/FluxerFramework.Core/FluxerFramework.Core.csproj" />
+    <Project Path="src/FluxerFramework.DebugTools/FluxerFramework.DebugTools.csproj" />
+    <Project Path="src/FluxerFramework.Examples/FluxerFramework.Examples.csproj" />
+    <Project Path="src/FluxerFramework.Interactions/FluxerFramework.Interactions.csproj" />
+    <Project Path="src/FluxerFramework.Providers.WS4Net/FluxerFramework.Providers.WS4Net.csproj" />
+    <Project Path="src/FluxerFramework.Rest/FluxerFramework.Rest.csproj" />
+    <Project Path="src/FluxerFramework.Webhook/FluxerFramework.Webhook.csproj" />
+    <Project Path="src/FluxerFramework.WebSocket/FluxerFramework.WebSocket.csproj" />
+    <Project Path="src/FluxerFramework.Interop/FluxerFramework.Interop.csproj" />
+    <Project Path="src/FluxerFramework/FluxerFramework.csproj" />
+  </Folder>
+  <Folder Name="/test/">
+    <Project Path="test/FluxerFramework.Interop.Smoke/FluxerFramework.Interop.Smoke.csproj" />
+    <Project Path="test/FluxerFramework.LiveChecks/FluxerFramework.LiveChecks.csproj" />
+    <Project Path="test/FluxerFramework.NativeAot.InteropSmoke/FluxerFramework.NativeAot.InteropSmoke.csproj" />
+    <Project Path="test/FluxerFramework.NativeAot.Smoke/FluxerFramework.NativeAot.Smoke.csproj" />
+    <Project Path="test/FluxerFramework.NativeAot.SocketSmoke/FluxerFramework.NativeAot.SocketSmoke.csproj" />
+    <Project Path="test/FluxerFramework.Tests.Integration/FluxerFramework.Tests.Integration.csproj" />
+    <Project Path="test/FluxerFramework.Tests.Mock/FluxerFramework.Tests.Mock.csproj" />
+    <Project Path="test/FluxerFramework.Tests.Unit/FluxerFramework.Tests.Unit.csproj" />
+  </Folder>
+  <Folder Name="/tools/">
+    <Project Path="tools/FluxerFramework.CompatibilityAudit/FluxerFramework.CompatibilityAudit.csproj" />
+    <Project Path="tools/FluxerFramework.Dave/FluxerFramework.Dave.csproj" />
+  </Folder>
+</Solution>

@@ -16,13 +16,13 @@ jobs:
       - uses: actions/setup-dotnet@v5
         with:
           global-json-file: global.json
-      - run: dotnet build FluxerSharp.slnx --configuration Release
+      - run: dotnet build FluxerFramework.slnx --configuration Release
       - run: python tools/verify-docs.py
-      - run: dotnet run --project tools/FluxerSharp.CompatibilityAudit/FluxerSharp.CompatibilityAudit.csproj --configuration Release --no-build -- --require-targets --require-enums --require-attributes --require-converters --require-members
-      - run: dotnet build src/FluxerSharp.Core/FluxerSharp.Core.csproj --configuration Release -p:EnableAotAnalyzer=true -p:EnableTrimAnalyzer=true -p:EnableSingleFileAnalyzer=true
-      - run: dotnet test test/FluxerSharp.Tests.Unit/FluxerSharp.Tests.Unit.csproj --configuration Release --no-build
-      - run: dotnet test test/FluxerSharp.Tests.Mock/FluxerSharp.Tests.Mock.csproj --configuration Release --no-build
-      - run: dotnet run --project test/FluxerSharp.Interop.Smoke/FluxerSharp.Interop.Smoke.csproj --configuration Release --no-build
+      - run: dotnet run --project tools/FluxerFramework.CompatibilityAudit/FluxerFramework.CompatibilityAudit.csproj --configuration Release --no-build -- --require-targets --require-enums --require-attributes --require-converters --require-members
+      - run: dotnet build src/FluxerFramework.Core/FluxerFramework.Core.csproj --configuration Release -p:EnableAotAnalyzer=true -p:EnableTrimAnalyzer=true -p:EnableSingleFileAnalyzer=true
+      - run: dotnet test test/FluxerFramework.Tests.Unit/FluxerFramework.Tests.Unit.csproj --configuration Release --no-build
+      - run: dotnet test test/FluxerFramework.Tests.Mock/FluxerFramework.Tests.Mock.csproj --configuration Release --no-build
+      - run: dotnet run --project test/FluxerFramework.Interop.Smoke/FluxerFramework.Interop.Smoke.csproj --configuration Release --no-build
       - name: Build samples
         shell: pwsh
         run: |
@@ -46,5 +46,5 @@ jobs:
           }
       - uses: actions/upload-artifact@v7
         with:
-          name: FluxerSharp-packages
-          path: artifacts/packages/FluxerSharp/*
+          name: FluxerFramework-packages
+          path: artifacts/packages/FluxerFramework/*

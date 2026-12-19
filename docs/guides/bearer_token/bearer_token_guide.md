@@ -10,8 +10,8 @@ Bearerトークンは、ユーザーがOAuth2で許可したスコープに基�
 ## RESTクライアントの設定
 
 ```csharp
-using Fluxer;
-using Fluxer.Rest;
+using FluxerFramework;
+using FluxerFramework.Rest;
 
 using var client = new DiscordRestClient(new DiscordRestConfig
 {

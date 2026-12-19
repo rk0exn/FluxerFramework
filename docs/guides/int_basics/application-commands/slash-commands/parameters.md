@@ -1,6 +1,6 @@
 ---
 uid: Guides.SlashCommands.Parameters
-title: "引数型をFluxerSharpへ移す"
+title: "引数型をFluxerFrameworkへ移す"
 ---
 
 # 引数の変換と対象の取得

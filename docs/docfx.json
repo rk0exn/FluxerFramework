@@ -5,11 +5,11 @@
         {
           "src": "../src",
           "files": ["**/*.csproj"],
-          "exclude": ["FluxerSharp.DebugTools/*.csproj"]
+          "exclude": ["FluxerFramework.DebugTools/*.csproj"]
         },
         {
           "src": "../tools",
-          "files": ["FluxerSharp.Dave/FluxerSharp.Dave.csproj"]
+          "files": ["FluxerFramework.Dave/FluxerFramework.Dave.csproj"]
         }
       ],
       "dest": "api",
@@ -33,7 +33,7 @@
       },
       {
         "src": "../",
-        "files": ["CHANGELOG.md", "assets/branding/README.md", "src/FluxerSharp.Interop/README.md", "test/FluxerSharp.LiveChecks/README.md"]
+        "files": ["CHANGELOG.md", "assets/branding/README.md", "src/FluxerFramework.Interop/README.md", "test/FluxerFramework.LiveChecks/README.md"]
       }
     ],
     "resource": [
@@ -47,7 +47,7 @@
           "favicon.png",
           "favicon.ico",
           "logo.svg",
-          "../src/FluxerSharp.Examples/**.cs"
+          "../src/FluxerFramework.Examples/**.cs"
         ]
       },
       {
@@ -68,11 +68,11 @@
     ],
     "overwrite": "_overwrites/**/**.md",
     "globalMetadata": {
-      "_appTitle": "FluxerSharp Documentation",
-      "_appName": "FluxerSharp",
-      "_appFooter": "FluxerSharp · MIT · Based on Discord.NET 3.20.2",
+      "_appTitle": "FluxerFramework Documentation",
+      "_appName": "FluxerFramework",
+      "_appFooter": "FluxerFramework · MIT · Based on Discord.NET 3.20.2",
       "_enableSearch": true,
-      "_appLogoPath": "marketing/logo/FluxerSharp.png",
+      "_appLogoPath": "marketing/logo/FluxerFramework.png",
       "_appFaviconPath": "favicon.png"
     },
     "xref": ["https://github.com/dotnet/docfx/raw/main/.xrefmap.json"]

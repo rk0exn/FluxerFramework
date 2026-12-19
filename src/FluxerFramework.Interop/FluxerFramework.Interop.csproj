@@ -1,0 +1,28 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <Import Project="../../FluxerFramework.targets" />
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+    <AssemblyName>FluxerFramework.Interop</AssemblyName>
+    <PackageId>FluxerFramework.Interop</PackageId>
+    <Description>Explicit conversions from Discord.Net values to FluxerFramework values.</Description>
+  </PropertyGroup>
+  <ItemGroup>
+    <PackageReference Include="Discord.Net.Core" Version="[3.20.2]" />
+    <PackageReference Include="Discord.Net.Rest" Version="[3.20.2]" />
+    <PackageReference Include="Discord.Net.WebSocket" Version="[3.20.2]" />
+    <PackageReference Include="Discord.Net.Commands" Version="[3.20.2]" />
+    <PackageReference Include="Discord.Net.Interactions" Version="[3.20.2]" />
+    <PackageReference Include="Discord.Net.Dave" Version="[3.20.2]" />
+    <PackageReference Include="Discord.Net.Webhook" Version="[3.20.2]" />
+    <ProjectReference Include="../FluxerFramework.Core/FluxerFramework.Core.csproj" />
+    <ProjectReference Include="../FluxerFramework.Rest/FluxerFramework.Rest.csproj" />
+    <ProjectReference Include="../FluxerFramework.WebSocket/FluxerFramework.WebSocket.csproj" />
+    <ProjectReference Include="../FluxerFramework.Commands/FluxerFramework.Commands.csproj" />
+    <ProjectReference Include="../FluxerFramework.Interactions/FluxerFramework.Interactions.csproj" />
+    <ProjectReference Include="../FluxerFramework.Webhook/FluxerFramework.Webhook.csproj" />
+    <ProjectReference Include="../../tools/FluxerFramework.Dave/FluxerFramework.Dave.csproj" />
+  </ItemGroup>
+</Project>

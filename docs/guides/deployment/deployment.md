@@ -3,7 +3,7 @@ uid: Guides.Deployment
 title: Deploying the Bot
 ---
 
-# FluxerSharp Botを配置する
+# FluxerFramework Botを配置する
 
 このリポジトリは`.NET SDK 10.0.403`と`.NET 10.0.14`を基準にしています。配置先のOS・CPUアーキテクチャに合わせてBotアプリを発行し、実行ファイルだけでなく依存ファイルも一緒に配置してください。
 

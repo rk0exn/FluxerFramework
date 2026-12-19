@@ -7,7 +7,7 @@
   </PropertyGroup>
 
   <ItemGroup>
-    <ProjectReference Include="..\..\src\FluxerSharp.Webhook\FluxerSharp.Webhook.csproj" />
+    <ProjectReference Include="..\..\src\FluxerFramework.Webhook\FluxerFramework.Webhook.csproj" />
   </ItemGroup>
 
 </Project>

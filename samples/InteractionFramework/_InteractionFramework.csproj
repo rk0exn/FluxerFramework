@@ -13,8 +13,8 @@
     <PackageReference Include="Microsoft.Extensions.Configuration.EnvironmentVariables" Version="10.0.0" />
     <PackageReference Include="Microsoft.Extensions.Configuration.Json" Version="10.0.0" />
     <PackageReference Include="Microsoft.Extensions.DependencyInjection" Version="10.0.0" />
-    <ProjectReference Include="..\..\src\FluxerSharp.WebSocket\FluxerSharp.WebSocket.csproj" />
-    <ProjectReference Include="..\..\src\FluxerSharp.Interactions\FluxerSharp.Interactions.csproj" />
+    <ProjectReference Include="..\..\src\FluxerFramework.WebSocket\FluxerFramework.WebSocket.csproj" />
+    <ProjectReference Include="..\..\src\FluxerFramework.Interactions\FluxerFramework.Interactions.csproj" />
   </ItemGroup>
 
   <ItemGroup>

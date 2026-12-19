@@ -1,12 +1,12 @@
 ---
-uid: Fluxer.Commands.OverrideTypeReaderAttribute
+uid: FluxerFramework.Commands.OverrideTypeReaderAttribute
 remarks: *content
 ---
 
-コマンド引数で使う `Fluxer.Commands.TypeReader` を個別に指定します。型全体の既定 reader を変えずに、特定のパラメーターだけ別の解釈を行う用途に使います。指定する reader はフレームワークから生成できるように設定してください。
+コマンド引数で使う `FluxerFramework.Commands.TypeReader` を個別に指定します。型全体の既定 reader を変えずに、特定のパラメーターだけ別の解釈を行う用途に使います。指定する reader はフレームワークから生成できるように設定してください。
 
 ---
-uid: Fluxer.Commands.OverrideTypeReaderAttribute
+uid: FluxerFramework.Commands.OverrideTypeReaderAttribute
 examples: [*content]
 ---
 

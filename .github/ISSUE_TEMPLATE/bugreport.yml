@@ -1,5 +1,5 @@
 name: Bug report
-description: Report a FluxerSharp problem
+description: Report a FluxerFramework problem
 body:
   - type: textarea
     id: behavior
@@ -17,4 +17,4 @@ body:
   - type: input
     id: version
     attributes:
-      label: FluxerSharp and .NET versions
+      label: FluxerFramework and .NET versions

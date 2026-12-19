@@ -1,13 +1,13 @@
 #Requires -Version 7.2
 <#
 .SYNOPSIS
-Validates the local unsigned FluxerSharp package set without loading its assemblies.
+Validates the local unsigned FluxerFramework package set without loading its assemblies.
 .EXAMPLE
-./tools/verify-packages.ps1 -ExpectedVersion 1.0.1
+./tools/verify-packages.ps1 -ExpectedVersion 1.0.2
 #>
 [CmdletBinding()]
 param(
-    [string] $PackageDirectory = 'artifacts/packages/FluxerSharp',
+    [string] $PackageDirectory = 'artifacts/packages/FluxerFramework',
     [string] $ExpectedVersion
 )
 
@@ -16,24 +16,24 @@ $ErrorActionPreference = 'Stop'
 
 $repository = Split-Path -Parent $PSScriptRoot
 $packageRoot = [System.IO.Path]::GetFullPath($PackageDirectory, $repository)
-$iconSource = Join-Path $repository 'assets/branding/FluxerSharp.png'
-$webSocketProject = [xml] (Get-Content -LiteralPath (Join-Path $repository 'src/FluxerSharp.WebSocket/FluxerSharp.WebSocket.csproj') -Raw)
+$iconSource = Join-Path $repository 'assets/branding/FluxerFramework.png'
+$webSocketProject = [xml] (Get-Content -LiteralPath (Join-Path $repository 'src/FluxerFramework.WebSocket/FluxerFramework.WebSocket.csproj') -Raw)
 $liveKitReferences = @($webSocketProject.SelectNodes('/Project/ItemGroup/PackageReference[@Include="Livekit.Rtc.Dotnet"]'))
 if ($liveKitReferences.Count -ne 1 -or -not $liveKitReferences[0].GetAttribute('Version')) { throw 'The WebSocket project must declare one LiveKit dependency version.' }
 $liveKitVersion = $liveKitReferences[0].GetAttribute('Version')
 
 # These are the packages and direct project references shipped by pack.ps1.
 $internalDependencies = [ordered] @{
-    'FluxerSharp' = @('FluxerSharp.Core', 'FluxerSharp.Rest', 'FluxerSharp.WebSocket', 'FluxerSharp.Commands', 'FluxerSharp.Webhook', 'FluxerSharp.Interactions')
-    'FluxerSharp.Commands' = @('FluxerSharp.Core')
-    'FluxerSharp.Core' = @()
-    'FluxerSharp.Dave' = @()
-    'FluxerSharp.Interactions' = @('FluxerSharp.Core', 'FluxerSharp.Rest')
-    'FluxerSharp.Interop' = @('FluxerSharp.Core', 'FluxerSharp.Rest', 'FluxerSharp.WebSocket', 'FluxerSharp.Commands', 'FluxerSharp.Interactions', 'FluxerSharp.Dave', 'FluxerSharp.Webhook')
-    'FluxerSharp.Providers.WS4Net' = @('FluxerSharp.Core')
-    'FluxerSharp.Rest' = @('FluxerSharp.Core')
-    'FluxerSharp.Webhook' = @('FluxerSharp.Core', 'FluxerSharp.Rest')
-    'FluxerSharp.WebSocket' = @('FluxerSharp.Core', 'FluxerSharp.Rest', 'FluxerSharp.Dave')
+    'FluxerFramework' = @('FluxerFramework.Core', 'FluxerFramework.Rest', 'FluxerFramework.WebSocket', 'FluxerFramework.Commands', 'FluxerFramework.Webhook', 'FluxerFramework.Interactions')
+    'FluxerFramework.Commands' = @('FluxerFramework.Core')
+    'FluxerFramework.Core' = @()
+    'FluxerFramework.Dave' = @()
+    'FluxerFramework.Interactions' = @('FluxerFramework.Core', 'FluxerFramework.Rest')
+    'FluxerFramework.Interop' = @('FluxerFramework.Core', 'FluxerFramework.Rest', 'FluxerFramework.WebSocket', 'FluxerFramework.Commands', 'FluxerFramework.Interactions', 'FluxerFramework.Dave', 'FluxerFramework.Webhook')
+    'FluxerFramework.Providers.WS4Net' = @('FluxerFramework.Core')
+    'FluxerFramework.Rest' = @('FluxerFramework.Core')
+    'FluxerFramework.Webhook' = @('FluxerFramework.Core', 'FluxerFramework.Rest')
+    'FluxerFramework.WebSocket' = @('FluxerFramework.Core', 'FluxerFramework.Rest', 'FluxerFramework.Dave')
 }
 $interopDiscordDependencies = @('Discord.Net.Core', 'Discord.Net.Rest', 'Discord.Net.WebSocket', 'Discord.Net.Commands', 'Discord.Net.Interactions', 'Discord.Net.Dave', 'Discord.Net.Webhook')
 
@@ -91,9 +91,9 @@ function Assert-UnsignedAssembly([System.IO.Compression.ZipArchiveEntry] $Entry,
             foreach ($handle in $metadata.AssemblyReferences) {
                 $reference = $metadata.GetAssemblyReference($handle)
                 $name = $metadata.GetString($reference.Name)
-                Assert-Valid (-not $name.StartsWith('Fluxer.Net', [StringComparison]::OrdinalIgnoreCase)) "$assemblyName references obsolete assembly $name."
+                Assert-Valid (-not ($name.StartsWith('Fluxer.Net', [StringComparison]::OrdinalIgnoreCase) -or $name.StartsWith('FluxerSharp', [StringComparison]::OrdinalIgnoreCase))) "$assemblyName references obsolete assembly $name."
                 if ($name.StartsWith('Discord.Net', [StringComparison]::OrdinalIgnoreCase)) {
-                    Assert-Valid ($PackageId -ceq 'FluxerSharp.Interop' -and $interopDiscordDependencies -ccontains $name) "$assemblyName unexpectedly references $name."
+                    Assert-Valid ($PackageId -ceq 'FluxerFramework.Interop' -and $interopDiscordDependencies -ccontains $name) "$assemblyName unexpectedly references $name."
                 }
             }
         }
@@ -142,12 +142,12 @@ foreach ($file in $files) {
         Assert-Valid ($file.Name -ceq "$id.$version.nupkg") "Package filename does not match its nuspec: $($file.Name)."
         Assert-Valid ($nuspecEntries[0].FullName -ceq "$id.nuspec") "$id has an unexpected nuspec filename."
 
-        foreach ($required in @('NUGET_README.md', 'LICENSE', 'FluxerSharp.png')) {
+        foreach ($required in @('NUGET_README.md', 'LICENSE', 'FluxerFramework.png')) {
             Assert-Valid ($entries.ContainsKey($required) -and $entries[$required].Length -gt 0) "$id is missing nonempty $required."
         }
         $icon = $metadata.SelectSingleNode('*[local-name()="icon"]')
-        Assert-Valid ($null -ne $icon -and $icon.InnerText -ceq 'FluxerSharp.png') "$id does not declare the FluxerSharp package icon."
-        $iconStream = $entries['FluxerSharp.png'].Open()
+        Assert-Valid ($null -ne $icon -and $icon.InnerText -ceq 'FluxerFramework.png') "$id does not declare the FluxerFramework package icon."
+        $iconStream = $entries['FluxerFramework.png'].Open()
         try {
             $packedIconHash = [Convert]::ToHexString([System.Security.Cryptography.SHA256]::HashData($iconStream))
             Assert-Valid ($packedIconHash -ceq $iconHash) "$id contains a different package icon."
@@ -171,37 +171,37 @@ foreach ($file in $files) {
             $dependencyId = $dependency.GetAttribute('id')
             $dependencyVersion = $dependency.GetAttribute('version')
             Assert-Valid ($dependencyIds.Add($dependencyId)) "$id has a duplicate dependency on $dependencyId."
-            Assert-Valid (-not $dependencyId.StartsWith('Fluxer.Net', [StringComparison]::OrdinalIgnoreCase)) "$id depends on obsolete $dependencyId."
+            Assert-Valid (-not ($dependencyId.StartsWith('Fluxer.Net', [StringComparison]::OrdinalIgnoreCase) -or $dependencyId.StartsWith('FluxerSharp', [StringComparison]::OrdinalIgnoreCase))) "$id depends on obsolete $dependencyId."
             if ($dependencyId -ceq 'Livekit.Rtc.Dotnet') {
-                Assert-Valid ($id -ceq 'FluxerSharp.WebSocket' -and ($dependencyVersion -ceq $liveKitVersion -or $dependencyVersion -ceq "[$liveKitVersion, )" -or $dependencyVersion -ceq "[$liveKitVersion]")) "$id has an unexpected LiveKit dependency version."
+                Assert-Valid ($id -ceq 'FluxerFramework.WebSocket' -and ($dependencyVersion -ceq $liveKitVersion -or $dependencyVersion -ceq "[$liveKitVersion, )" -or $dependencyVersion -ceq "[$liveKitVersion]")) "$id has an unexpected LiveKit dependency version."
                 $hasLiveKit = $true
             }
             if ($dependencyId.StartsWith('Discord.Net', [StringComparison]::OrdinalIgnoreCase)) {
-                Assert-Valid ($id -ceq 'FluxerSharp.Interop' -and $interopDiscordDependencies -ccontains $dependencyId -and $dependencyVersion -ceq '[3.20.2]') "$id has an unexpected Discord.Net dependency or version: $dependencyId $dependencyVersion."
+                Assert-Valid ($id -ceq 'FluxerFramework.Interop' -and $interopDiscordDependencies -ccontains $dependencyId -and $dependencyVersion -ceq '[3.20.2]') "$id has an unexpected Discord.Net dependency or version: $dependencyId $dependencyVersion."
                 [void] $actualDiscord.Add($dependencyId)
             }
-            if ($dependencyId.StartsWith('FluxerSharp', [StringComparison]::OrdinalIgnoreCase)) {
+            if ($dependencyId.StartsWith('FluxerFramework', [StringComparison]::OrdinalIgnoreCase)) {
                 Assert-Valid ($internalDependencies.Contains($dependencyId)) "$id depends on unknown internal package $dependencyId."
                 Assert-Valid ($dependencyVersion -ceq $commonVersion -or $dependencyVersion -ceq "[$commonVersion]" -or $dependencyVersion -ceq "[$commonVersion, )") "$id depends on $dependencyId $dependencyVersion instead of $commonVersion."
                 [void] $actualInternal.Add($dependencyId)
             }
         }
         [string[]] $expectedDiscord = @()
-        if ($id -ceq 'FluxerSharp.Interop') { $expectedDiscord = $interopDiscordDependencies }
+        if ($id -ceq 'FluxerFramework.Interop') { $expectedDiscord = $interopDiscordDependencies }
         Assert-Valid ($actualDiscord.SetEquals($expectedDiscord)) "$id has an incorrect set of Discord.Net compatibility dependencies."
         Assert-Valid ($actualInternal.SetEquals([string[]] $internalDependencies[$id])) "$id has missing or unexpected internal package dependencies."
-        Assert-Valid ($hasLiveKit -eq ($id -ceq 'FluxerSharp.WebSocket')) "$id has a missing or unexpected LiveKit dependency."
+        Assert-Valid ($hasLiveKit -eq ($id -ceq 'FluxerFramework.WebSocket')) "$id has a missing or unexpected LiveKit dependency."
 
         $libraries = @($archive.Entries | Where-Object { $_.FullName.EndsWith('.dll', [StringComparison]::OrdinalIgnoreCase) })
-        $expectedAssemblyCount = if ($id -ceq 'FluxerSharp') { 0 } else { 1 }
+        $expectedAssemblyCount = if ($id -ceq 'FluxerFramework') { 0 } else { 1 }
         Assert-Valid ($libraries.Count -eq $expectedAssemblyCount) "$id must contain $expectedAssemblyCount managed SDK assemblies; found $($libraries.Count)."
         foreach ($library in $libraries) {
             Assert-Valid ($library.FullName -ceq "lib/net10.0/$id.dll") "$id contains unexpected assembly path $($library.FullName)."
             Assert-UnsignedAssembly $library $id
             $assemblyCount++
         }
-        if ($id -ceq 'FluxerSharp') {
-            Assert-Valid ($entries.ContainsKey('lib/net10.0/_._')) 'The FluxerSharp metapackage is missing its net10.0 marker.'
+        if ($id -ceq 'FluxerFramework') {
+            Assert-Valid ($entries.ContainsKey('lib/net10.0/_._')) 'The FluxerFramework metapackage is missing its net10.0 marker.'
         }
         $results.Add([pscustomobject] @{ Package = $file.Name; Version = $version; UnsignedAssemblies = $libraries.Count })
     }

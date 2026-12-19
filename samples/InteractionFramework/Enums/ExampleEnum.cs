@@ -1,4 +1,4 @@
-using Fluxer.Interactions;
+using FluxerFramework.Interactions;
 
 namespace InteractionFramework;
 

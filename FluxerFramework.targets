@@ -1,0 +1,39 @@
+<Project xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+    <PropertyGroup>
+        <VersionPrefix>1.0.2</VersionPrefix>
+        <LangVersion>latest</LangVersion>
+        <Authors>FluxerFramework contributors; Discord.Net contributors</Authors>
+        <PackageTags>fluxer;bot;discord-migration</PackageTags>
+        <PackageLicenseExpression>MIT</PackageLicenseExpression>
+        <SignAssembly>false</SignAssembly>
+        <PublicSign>false</PublicSign>
+        <RepositoryType>git</RepositoryType>
+        <RepositoryUrl>https://github.com/rk0exn/FluxerFramework</RepositoryUrl>
+        <PackageProjectUrl>https://github.com/rk0exn/FluxerFramework</PackageProjectUrl>
+        <PackageReadmeFile>NUGET_README.md</PackageReadmeFile>
+        <PackageIcon>FluxerFramework.png</PackageIcon>
+    </PropertyGroup>
+    <PropertyGroup Condition=" '$(IsTagBuild)' == 'true' ">
+        <VersionSuffix Condition=" '$(BuildNumber)' == '' "></VersionSuffix>
+        <VersionSuffix Condition=" '$(BuildNumber)' != '' ">$(BuildNumber)</VersionSuffix>
+        <IncludeSourceRevisionInInformationalVersion>false</IncludeSourceRevisionInInformationalVersion>
+    </PropertyGroup>
+    <PropertyGroup Condition=" '$(BuildNumber)' == '' And $(IsTagBuild) != 'true' ">
+        <VersionSuffix Condition=" '$(VersionSuffix)' != ''">$(VersionSuffix)-dev</VersionSuffix>
+        <VersionSuffix Condition=" '$(VersionSuffix)' == ''">dev</VersionSuffix>
+    </PropertyGroup>
+    <PropertyGroup Condition=" '$(BuildNumber)' != '' And $(IsTagBuild) != 'true' ">
+        <VersionSuffix Condition=" '$(VersionSuffix)' != '' ">$(VersionSuffix)-$(BuildNumber)</VersionSuffix>
+        <VersionSuffix Condition=" '$(VersionSuffix)' == '' ">$(BuildNumber)</VersionSuffix>
+    </PropertyGroup>
+    <PropertyGroup Condition=" '$(Configuration)' == 'Release' ">
+        <NoWarn>$(NoWarn);CS1573;CS1591</NoWarn>
+        <WarningsAsErrors>true</WarningsAsErrors>
+        <GenerateDocumentationFile>true</GenerateDocumentationFile>
+    </PropertyGroup>
+    <ItemGroup>
+        <None Include="../../NUGET_README.md" Pack="true" PackagePath=""/>
+        <None Include="../../LICENSE" Pack="true" PackagePath=""/>
+        <None Include="$(MSBuildThisFileDirectory)assets/branding/FluxerFramework.png" Pack="true" PackagePath=""/>
+    </ItemGroup>
+</Project>

@@ -1,6 +1,6 @@
-using Fluxer.Providers.WS4Net;
-using Fluxer.Providers.UDPClient;
-using Fluxer.WebSocket;
+using FluxerFramework.Providers.WS4Net;
+using FluxerFramework.Providers.UDPClient;
+using FluxerFramework.WebSocket;
 // ...
 var client = new DiscordSocketClient(new DiscordSocketConfig 
 {

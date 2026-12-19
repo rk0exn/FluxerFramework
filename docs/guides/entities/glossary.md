@@ -5,7 +5,7 @@ title: Glossary & Flowcharts
 
 # よく使うエンティティ
 
-FluxerSharpの型はDiscord.NET 3.20.2の公開APIを基準にしています。以下はBotでよく使う関係です。型が存在することと、Fluxer側で機能が提供されることは別に確認します。
+FluxerFrameworkの型はDiscord.NET 3.20.2の公開APIを基準にしています。以下はBotでよく使う関係です。型が存在することと、Fluxer側で機能が提供されることは別に確認します。
 
 |共通型|用途と注意|
 |---|---|

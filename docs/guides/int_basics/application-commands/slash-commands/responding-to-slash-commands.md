@@ -8,8 +8,8 @@ title: "メッセージでコマンドを受けて返す"
 `SlashCommandExecuted`は互換イベントであり、現在のFluxer向けBotの入力源として使えません。[提供状況](xref:Guides.SlashCommands.Intro)。短い処理なら通常のメッセージを受けて返答できます。
 
 ```csharp
-using Fluxer;
-using Fluxer.WebSocket;
+using FluxerFramework;
+using FluxerFramework.WebSocket;
 
 // clientはログイン済みのDiscordSocketClientです。
 client.MessageReceived += async message =>

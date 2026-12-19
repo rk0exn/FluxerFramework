@@ -5,7 +5,7 @@ title: MediatR
 
 # GatewayイベントをMediatRへ渡す
 
-MediatRは、Gatewayを受けるコードと業務処理のハンドラーを分離したい場合の選択肢です。FluxerSharpの必須依存ではありません。現在の登録API、対象フレームワーク、利用条件は[MediatR公式リポジトリ](https://github.com/LuckyPennySoftware/MediatR)を確認してください。
+MediatRは、Gatewayを受けるコードと業務処理のハンドラーを分離したい場合の選択肢です。FluxerFrameworkの必須依存ではありません。現在の登録API、対象フレームワーク、利用条件は[MediatR公式リポジトリ](https://github.com/LuckyPennySoftware/MediatR)を確認してください。
 
 ## アプリ用の通知を定義する
 
@@ -25,7 +25,7 @@ services.AddMediatR(config =>
     config.RegisterServicesFromAssemblyContaining<MessageArrived>());
 ```
 
-`services`はアプリの`IServiceCollection`です。ハンドラーが別アセンブリにある場合は、そのアセンブリも登録対象にします。古い別DI拡張パッケージの導入をFluxerSharpの前提にはしていません。
+`services`はアプリの`IServiceCollection`です。ハンドラーが別アセンブリにある場合は、そのアセンブリも登録対象にします。古い別DI拡張パッケージの導入をFluxerFrameworkの前提にはしていません。
 
 ## 受付と処理の寿命
 

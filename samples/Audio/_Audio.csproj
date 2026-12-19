@@ -13,8 +13,8 @@
   </ItemGroup>
 
   <ItemGroup>
-    <ProjectReference Include="..\..\src\FluxerSharp.Core\FluxerSharp.Core.csproj" />
-    <ProjectReference Include="..\..\src\FluxerSharp.WebSocket\FluxerSharp.WebSocket.csproj" />
+    <ProjectReference Include="..\..\src\FluxerFramework.Core\FluxerFramework.Core.csproj" />
+    <ProjectReference Include="..\..\src\FluxerFramework.WebSocket\FluxerFramework.WebSocket.csproj" />
   </ItemGroup>
 
 </Project>

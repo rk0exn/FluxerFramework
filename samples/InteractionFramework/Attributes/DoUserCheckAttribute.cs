@@ -1,6 +1,6 @@
-using Fluxer;
-using Fluxer.Interactions;
-using Fluxer.WebSocket;
+using FluxerFramework;
+using FluxerFramework.Interactions;
+using FluxerFramework.WebSocket;
 using System;
 using System.Threading.Tasks;
 

@@ -5,20 +5,20 @@ title: Basic Operations Questions
 
 # 基本操作
 
-FluxerSharp のパッケージ名は `FluxerSharp.*`、公開名前空間は `Fluxer.*` です。`DiscordSocketClient` などの型名は Discord.NET 3.20.2 からの移行を考慮して維持しています。
+FluxerFramework のパッケージ名と公開名前空間は、どちらも `FluxerFramework.*` です。`DiscordSocketClient` などの型名は Discord.NET 3.20.2 からの移行を考慮して維持しています。
 
 ## チャンネルを取得して送信する
 
-`GetChannel` はキャッシュを参照し、見つからなければ `null` を返します。すべてのチャンネルでメッセージを送れるわけではないため、パターンマッチで @Fluxer.IMessageChannel を確認します。
+`GetChannel` はキャッシュを参照し、見つからなければ `null` を返します。すべてのチャンネルでメッセージを送れるわけではないため、パターンマッチで @FluxerFramework.IMessageChannel を確認します。
 
 ```csharp
-using Fluxer;
-using Fluxer.WebSocket;
+using FluxerFramework;
+using FluxerFramework.WebSocket;
 
 static async Task SendAsync(DiscordSocketClient client, ulong channelId)
 {
     if (client.GetChannel(channelId) is IMessageChannel channel)
-        await channel.SendMessageAsync("FluxerSharp からこんにちは");
+        await channel.SendMessageAsync("FluxerFramework からこんにちは");
 }
 ```
 
@@ -30,9 +30,9 @@ static async Task SendAsync(DiscordSocketClient client, ulong channelId)
 
 ## Embed とリアクション
 
-@Fluxer.EmbedBuilder を `Build()` して `SendMessageAsync(embed: ...)` に渡します。説明やフィールドのリンクは `[表示文字](https://example.com/)` 形式で記述できます。表示結果や上限は接続先 Fluxer の仕様にも依存します。
+@FluxerFramework.EmbedBuilder を `Build()` して `SendMessageAsync(embed: ...)` に渡します。説明やフィールドのリンクは `[表示文字](https://example.com/)` 形式で記述できます。表示結果や上限は接続先 Fluxer の仕様にも依存します。
 
-Unicode リアクションには `new Emoji("😀")` を使います。独自絵文字には、その Fluxer インスタンスに実在する @Fluxer.GuildEmote または @Fluxer.Emote を渡します。Discord の絵文字 ID をそのまま使っても、Fluxer の絵文字にはなりません。
+Unicode リアクションには `new Emoji("😀")` を使います。独自絵文字には、その Fluxer インスタンスに実在する @FluxerFramework.GuildEmote または @FluxerFramework.Emote を渡します。Discord の絵文字 ID をそのまま使っても、Fluxer の絵文字にはなりません。
 
 ```csharp
 var message = await channel.SendMessageAsync("受信を確認しました");

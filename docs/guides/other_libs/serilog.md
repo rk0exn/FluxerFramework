@@ -3,12 +3,12 @@ uid: Guides.OtherLibs.Serilog
 title: Serilog
 ---
 
-# FluxerSharpのログをSerilogへ渡す
+# FluxerFrameworkのログをSerilogへ渡す
 
-SerilogはBotアプリが選択して導入する外部ライブラリです。FluxerSharpの必須依存ではありません。Botプロジェクトへ`Serilog`と使用するSink（この例では`Serilog.Sinks.Console`）を追加します。対応バージョンと設定は[Serilog公式リポジトリ](https://github.com/serilog/serilog)を確認してください。
+SerilogはBotアプリが選択して導入する外部ライブラリです。FluxerFrameworkの必須依存ではありません。Botプロジェクトへ`Serilog`と使用するSink（この例では`Serilog.Sinks.Console`）を追加します。対応バージョンと設定は[Serilog公式リポジトリ](https://github.com/serilog/serilog)を確認してください。
 
 ```csharp
-using Fluxer;
+using FluxerFramework;
 using Serilog;
 using Serilog.Events;
 

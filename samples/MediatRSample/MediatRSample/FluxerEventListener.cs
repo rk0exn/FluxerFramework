@@ -1,4 +1,4 @@
-﻿using Fluxer.WebSocket;
+﻿using FluxerFramework.WebSocket;
 using MediatR;
 using MediatRSample.Notifications;
 using Microsoft.Extensions.DependencyInjection;

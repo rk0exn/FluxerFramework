@@ -8,7 +8,7 @@ title: Named Arguments
 オプションの多いテキストコマンドでは、`[NamedArgumentType]`を付けたクラスを最後の引数に指定できます。プロパティ名と`:`で値を指定し、省略したプロパティには初期値が残ります。
 
 ```csharp
-using Fluxer.Commands;
+using FluxerFramework.Commands;
 
 [NamedArgumentType]
 public sealed class ListOptions

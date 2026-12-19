@@ -10,7 +10,7 @@ title: "スラッシュコマンド定義と現在の入力方式"
 `SlashCommandBuilder`は、Discord.NETから移した定義の名前・説明・引数構造を保持するローカル値として使えます。次のコードは値の構築だけを行います。
 
 ```csharp
-using Fluxer;
+using FluxerFramework;
 
 var definition = new SlashCommandBuilder()
     .WithName("help")
@@ -18,6 +18,6 @@ var definition = new SlashCommandBuilder()
     .Build();
 ```
 
-FluxerSharpのbuilder検証は互換モデルの検証です。Fluxerのサービス側で提供される機能や制限を保証しません。移植作業では登録用REST呼び出しを起動処理から外し、`!help`などのプレフィックスを[Commands](xref:Guides.TextCommands.Intro)で処理してください。
+FluxerFrameworkのbuilder検証は互換モデルの検証です。Fluxerのサービス側で提供される機能や制限を保証しません。移植作業では登録用REST呼び出しを起動処理から外し、`!help`などのプレフィックスを[Commands](xref:Guides.TextCommands.Intro)で処理してください。
 
 コマンドの処理本体は`SocketSlashCommand`を直接受ける設計から、実行者と検証済み引数を受けるアプリケーションサービスへ分けておくと、入力方式を変更しやすくなります。

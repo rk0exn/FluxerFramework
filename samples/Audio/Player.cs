@@ -1,4 +1,4 @@
-using Fluxer.Audio;
+using FluxerFramework.Audio;
 using System.Diagnostics;
 
 namespace Audio;

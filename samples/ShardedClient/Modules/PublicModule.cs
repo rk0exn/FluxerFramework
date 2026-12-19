@@ -1,4 +1,4 @@
-using Fluxer.Commands;
+using FluxerFramework.Commands;
 using System.Threading.Tasks;
 
 namespace ShardedClient.Modules;

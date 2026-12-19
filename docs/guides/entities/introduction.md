@@ -5,7 +5,7 @@ title: Introduction
 
 # エンティティとデータ取得
 
-FluxerSharpは共通インターフェイスとREST・Socketの具体型を提供します。Botの業務処理は`IUser`、`IGuildUser`、`IMessageChannel`などで記述すると、具体的な取得経路への依存を減らせます。
+FluxerFrameworkは共通インターフェイスとREST・Socketの具体型を提供します。Botの業務処理は`IUser`、`IGuildUser`、`IMessageChannel`などで記述すると、具体的な取得経路への依存を減らせます。
 
 |取得経路|特徴|
 |---|---|

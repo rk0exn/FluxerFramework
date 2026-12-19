@@ -1,0 +1,21 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <Import Project="../../FluxerFramework.targets" />
+  <Import Project="../../StyleAnalyzer.targets" />
+  <PropertyGroup>
+    <AssemblyName>FluxerFramework.Webhook</AssemblyName>
+    <PackageId>FluxerFramework.Webhook</PackageId>
+    <RootNamespace>FluxerFramework.Webhook</RootNamespace>
+    <Description>A core FluxerFramework library containing the Webhook client and models.</Description>
+    <TargetFramework>net10.0</TargetFramework>
+    <WarningLevel>5</WarningLevel>
+    <TreatWarningsAsErrors>True</TreatWarningsAsErrors>
+    <IsTrimmable>false</IsTrimmable>
+    <IsAotCompatible>false</IsAotCompatible>
+    <IncludeSymbols>true</IncludeSymbols>
+    <SymbolPackageFormat>snupkg</SymbolPackageFormat>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\FluxerFramework.Core\FluxerFramework.Core.csproj" />
+    <ProjectReference Include="..\FluxerFramework.Rest\FluxerFramework.Rest.csproj" />
+  </ItemGroup>
+</Project>

@@ -1,14 +1,14 @@
-using Fluxer;
-using Fluxer.WebSocket;
+using FluxerFramework;
+using FluxerFramework.WebSocket;
 using System;
 using System.Threading;
 using System.Threading.Tasks;
 
 namespace BasicBot;
 
-// This is a minimal, bare-bones example of using FluxerSharp.
+// This is a minimal, bare-bones example of using FluxerFramework.
 //
-// For prefix commands, use Fluxer.Commands. Check the repository README for Fluxer feature support.
+// For prefix commands, use FluxerFramework.Commands. Check the repository README for Fluxer feature support.
 //
 // You can find samples of using the command framework:
 // - Here, under the TextCommandFramework sample
@@ -20,7 +20,7 @@ class Program
     // If you want to assign it elsewhere, consider removing the readonly keyword.
     private static DiscordSocketClient _client;
 
-    // FluxerSharp heavily utilizes TAP for async, so we create
+    // FluxerFramework heavily utilizes TAP for async, so we create
     // an asynchronous context from the beginning.
     public static async Task Main(string[] args)
     {

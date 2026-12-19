@@ -10,8 +10,8 @@ title: Client Basics Questions
 `DiscordSocketConfig.InstanceOrigin` に Fluxer の origin を指定します。既定値は `https://fluxer.app` です。SDK は `/.well-known/fluxer` を取得し、API、Gateway、メディアなどのエンドポイントを決定します。
 
 ```csharp
-using Fluxer;
-using Fluxer.WebSocket;
+using FluxerFramework;
+using FluxerFramework.WebSocket;
 
 var token = Environment.GetEnvironmentVariable("FLUXER_BOT_TOKEN")
     ?? throw new InvalidOperationException("FLUXER_BOT_TOKEN を設定してください。");
@@ -32,7 +32,7 @@ Bot トークンと OAuth クライアントシークレットは別の認証情
 
 ## Gateway intents は必要か
 
-Fluxer の Gateway に Discord の intents はありません。互換用の `GatewayIntents` プロパティは残りますが、Identify に送信しません。Discord の開発者ポータルで intents を設定する手順は FluxerSharp には適用しません。
+Fluxer の Gateway に Discord の intents はありません。互換用の `GatewayIntents` プロパティは残りますが、Identify に送信しません。Discord の開発者ポータルで intents を設定する手順は FluxerFramework には適用しません。
 
 ## キャッシュはいつ使えるか
 

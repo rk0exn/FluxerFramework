@@ -3,16 +3,16 @@ uid: Guides.IntFw.Perms
 title: "コマンドの実行権限を移す"
 ---
 
-# FluxerSharpで権限を確認する
+# FluxerFrameworkで権限を確認する
 
 アプリケーションコマンドの表示制御や`DefaultMemberPermissions`は、現在のFluxer向けプレフィックスコマンドの認可にはなりません。[提供状況](xref:Guides.IntFw.Intro)
 
-利用者が`!command`を送信した時点で、実行者とBot自身の権限を確認します。Commandsの属性を使う場合は`Fluxer.Commands`の型を選びます。
+利用者が`!command`を送信した時点で、実行者とBot自身の権限を確認します。Commandsの属性を使う場合は`FluxerFramework.Commands`の型を選びます。
 
 ```csharp
 using System.Threading.Tasks;
-using Fluxer;
-using Fluxer.Commands;
+using FluxerFramework;
+using FluxerFramework.Commands;
 
 public class ModerationModule : ModuleBase<SocketCommandContext>
 {

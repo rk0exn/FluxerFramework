@@ -5,7 +5,7 @@ title: General Questions about Text Commands
 
 # テキストコマンド
 
-`Fluxer.Commands` は、`!ping` のようなプレフィックス付きメッセージを解釈するコマンドフレームワークです。サービス側のスラッシュコマンド登録とは別の機能です。
+`FluxerFramework.Commands` は、`!ping` のようなプレフィックス付きメッセージを解釈するコマンドフレームワークです。サービス側のスラッシュコマンド登録とは別の機能です。
 
 ## 受信から実行まで
 
@@ -15,7 +15,7 @@ title: General Questions about Text Commands
 
 ## 権限を確認する
 
-`RequireUserPermission`、`RequireBotPermission` などの precondition で実行条件を指定できます。独自条件は @Fluxer.Commands.PreconditionAttribute で実装します。ローカルの権限確認を通過しても、サーバー側の状態変更や役職階層などで実際の操作は拒否される場合があります。API 呼び出しの失敗も処理してください。
+`RequireUserPermission`、`RequireBotPermission` などの precondition で実行条件を指定できます。独自条件は @FluxerFramework.Commands.PreconditionAttribute で実装します。ローカルの権限確認を通過しても、サーバー側の状態変更や役職階層などで実際の操作は拒否される場合があります。API 呼び出しの失敗も処理してください。
 
 ## 末尾の文章を受け取る
 

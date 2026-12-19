@@ -9,7 +9,7 @@ title: "サブコマンドをCommandsへ移す"
 
 ```csharp
 using System.Threading.Tasks;
-using Fluxer.Commands;
+using FluxerFramework.Commands;
 
 [Group("settings")]
 public class SettingsModule : ModuleBase<SocketCommandContext>

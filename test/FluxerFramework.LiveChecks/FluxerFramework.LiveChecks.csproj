@@ -1,0 +1,16 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net10.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <IsPackable>false</IsPackable>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="../../src/FluxerFramework.WebSocket/FluxerFramework.WebSocket.csproj" />
+    <ProjectReference Include="../../src/FluxerFramework.Webhook/FluxerFramework.Webhook.csproj" />
+    <ProjectReference Include="../../src/FluxerFramework.Commands/FluxerFramework.Commands.csproj" />
+    <ProjectReference Include="../../src/FluxerFramework.Interop/FluxerFramework.Interop.csproj" />
+    <EmbeddedResource Include="../../assets/branding/FluxerFramework.png" LogicalName="FluxerFramework.TestIcon.png" />
+  </ItemGroup>
+</Project>

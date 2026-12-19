@@ -8,9 +8,9 @@
 
   <ItemGroup>
     <PackageReference Include="Microsoft.Extensions.DependencyInjection" Version="10.0.0" />
-    <ProjectReference Include="..\..\src\FluxerSharp.WebSocket\FluxerSharp.WebSocket.csproj" />
-    <ProjectReference Include="..\..\src\FluxerSharp.Commands\FluxerSharp.Commands.csproj" />
-    <ProjectReference Include="..\..\src\FluxerSharp.Interactions\FluxerSharp.Interactions.csproj" />
+    <ProjectReference Include="..\..\src\FluxerFramework.WebSocket\FluxerFramework.WebSocket.csproj" />
+    <ProjectReference Include="..\..\src\FluxerFramework.Commands\FluxerFramework.Commands.csproj" />
+    <ProjectReference Include="..\..\src\FluxerFramework.Interactions\FluxerFramework.Interactions.csproj" />
   </ItemGroup>
 
 </Project>

@@ -1,5 +1,5 @@
 ---
-uid: Fluxer.EmbedAuthorBuilder
+uid: FluxerFramework.EmbedAuthorBuilder
 example: [*content]
 ---
 
@@ -8,7 +8,7 @@ Embed の author を構築します。
 [!include[Embed の構成要素](EmbedObjectBuilder.Inclusion.md)]
 
 ---
-uid: Fluxer.EmbedFooterBuilder
+uid: FluxerFramework.EmbedFooterBuilder
 example: [*content]
 ---
 
@@ -17,7 +17,7 @@ Embed の footer を構築します。
 [!include[Embed の構成要素](EmbedObjectBuilder.Inclusion.md)]
 
 ---
-uid: Fluxer.EmbedFieldBuilder
+uid: FluxerFramework.EmbedFieldBuilder
 example: [*content]
 ---
 

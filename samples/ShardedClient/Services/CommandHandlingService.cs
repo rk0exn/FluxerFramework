@@ -1,6 +1,6 @@
-using Fluxer;
-using Fluxer.Commands;
-using Fluxer.WebSocket;
+using FluxerFramework;
+using FluxerFramework.Commands;
+using FluxerFramework.WebSocket;
 using Microsoft.Extensions.DependencyInjection;
 using System;
 using System.Reflection;

@@ -1,7 +1,7 @@
 author、footer、field を個別に構築して Embed にまとめます。
 
 ```csharp
-var author = new EmbedAuthorBuilder().WithName("FluxerSharp Bot");
+var author = new EmbedAuthorBuilder().WithName("FluxerFramework Bot");
 var footer = new EmbedFooterBuilder().WithText("検証環境");
 var field = new EmbedFieldBuilder()
     .WithName("結果")

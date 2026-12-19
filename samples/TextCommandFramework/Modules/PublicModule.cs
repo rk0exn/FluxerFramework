@@ -1,5 +1,5 @@
-using Fluxer;
-using Fluxer.Commands;
+using FluxerFramework;
+using FluxerFramework.Commands;
 using System.IO;
 using System.Threading.Tasks;
 using TextCommandFramework.Services;

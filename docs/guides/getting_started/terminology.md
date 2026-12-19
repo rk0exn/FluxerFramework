@@ -3,9 +3,9 @@ uid: Guides.GettingStarted.Terminology
 title: Terminology
 ---
 
-# FluxerSharpの用語
+# FluxerFrameworkの用語
 
-FluxerSharpのAPI名はDiscord.NET 3.20.2とのソース互換性を重視しています。画面で「サーバー」と呼ぶ単位はAPIでは`Guild`です。サービスはFluxer、SDKはFluxerSharp、名前空間は`Fluxer`です。
+FluxerFrameworkのAPI名はDiscord.NET 3.20.2とのソース互換性を重視しています。画面で「サーバー」と呼ぶ単位はAPIでは`Guild`です。サービスはFluxer、SDKはFluxerFramework、名前空間は`Fluxer`です。
 
 |用語|意味|
 |---|---|
@@ -24,4 +24,4 @@ FluxerSharpのAPI名はDiscord.NET 3.20.2とのソース互換性を重視して
 
 アプリケーションID、クライアントシークレット、Botトークンは別の値です。Botログインでは`TokenType.Bot`とBotトークンを使います。HTTPの`Bot `接頭辞やGatewayでのトークン形式の処理はSDKに任せ、文字列を手動で加工しません。
 
-Discordの同名リソースとFluxerのリソースは別物です。外部Discord.NETオブジェクトを移行するときは、必要に応じて`FluxerSharp.Interop`と明示的なID対応表を使います。
+Discordの同名リソースとFluxerのリソースは別物です。外部Discord.NETオブジェクトを移行するときは、必要に応じて`FluxerFramework.Interop`と明示的なID対応表を使います。

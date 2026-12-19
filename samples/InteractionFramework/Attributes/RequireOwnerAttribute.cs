@@ -1,5 +1,5 @@
-using Fluxer;
-using Fluxer.Interactions;
+using FluxerFramework;
+using FluxerFramework.Interactions;
 using System;
 using System.Threading.Tasks;
 

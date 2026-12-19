@@ -12,8 +12,8 @@ Fluxerの[投票API](https://docs.fluxer.com/http-api/polls/)では、ギルド�
 次の例はサーバーの `IMessageChannel` に24時間の投票を作成します。選択肢は1～10件、期間は1～768時間です。質問と各選択肢にはテキストが必要です。上限はインスタンスの設定で変わります。旧環境で `POLLS_UNAVAILABLE` が返されたときだけ、この例では null を返します。
 
 ```csharp
-using Fluxer;
-using Fluxer.Net;
+using FluxerFramework;
+using FluxerFramework.Net;
 
 static async Task<IUserMessage?> StartPollAsync(IMessageChannel channel)
 {
@@ -51,7 +51,7 @@ static async Task<IUserMessage?> StartPollAsync(IMessageChannel channel)
 通常のメッセージとリアクションを使い、Bot側で投票を管理することはできます。次は選択肢を提示する例です。
 
 ```csharp
-using Fluxer;
+using FluxerFramework;
 
 // channelはIMessageChannelです。
 var ballot = await channel.SendMessageAsync("次回の時間は？\n1️⃣ 昼\n2️⃣ 夜");

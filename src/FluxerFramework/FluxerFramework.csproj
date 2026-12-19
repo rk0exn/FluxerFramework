@@ -1,0 +1,19 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <Import Project="../../FluxerFramework.targets" />
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <PackageId>FluxerFramework</PackageId>
+    <AssemblyName>FluxerFramework</AssemblyName>
+    <IncludeBuildOutput>false</IncludeBuildOutput>
+    <Description>FluxerFramework SDK components for .NET 10; see the README for compatibility limitations.</Description>
+  </PropertyGroup>
+  <ItemGroup>
+    <None Update="_._" Pack="true" PackagePath="lib/net10.0/" />
+    <ProjectReference Include="../FluxerFramework.Core/FluxerFramework.Core.csproj" />
+    <ProjectReference Include="../FluxerFramework.Rest/FluxerFramework.Rest.csproj" />
+    <ProjectReference Include="../FluxerFramework.WebSocket/FluxerFramework.WebSocket.csproj" />
+    <ProjectReference Include="../FluxerFramework.Commands/FluxerFramework.Commands.csproj" />
+    <ProjectReference Include="../FluxerFramework.Webhook/FluxerFramework.Webhook.csproj" />
+    <ProjectReference Include="../FluxerFramework.Interactions/FluxerFramework.Interactions.csproj" />
+  </ItemGroup>
+</Project>

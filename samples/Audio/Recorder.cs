@@ -1,5 +1,5 @@
-using Fluxer.Audio;
-using Fluxer.WebSocket;
+using FluxerFramework.Audio;
+using FluxerFramework.WebSocket;
 using NAudio.Wave;
 using System.Collections.Concurrent;
 

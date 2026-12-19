@@ -1,0 +1,18 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <Import Project="../../FluxerFramework.targets" />
+  <PropertyGroup>
+    <AssemblyName>FluxerFramework.Relay</AssemblyName>
+    <RootNamespace>FluxerFramework.Relay</RootNamespace>
+    <Description>A core FluxerFramework library containing the Relay server.</Description>
+    <TargetFramework>net10.0</TargetFramework>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\..\src\FluxerFramework.Core\FluxerFramework.Core.csproj" />
+    <ProjectReference Include="..\..\src\FluxerFramework.Rest\FluxerFramework.Rest.csproj" />
+    <ProjectReference Include="..\..\src\FluxerFramework.WebSocket\FluxerFramework.WebSocket.csproj" />
+  </ItemGroup>
+  <ItemGroup>
+    <PackageReference Include="Microsoft.AspNetCore" Version="1.1.2" />
+    <PackageReference Include="Microsoft.AspNetCore.WebSockets" Version="1.0.2" />
+  </ItemGroup>
+</Project>

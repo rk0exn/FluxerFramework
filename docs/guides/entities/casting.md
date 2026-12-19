@@ -8,8 +8,8 @@ title: Casting & Unboxing
 共通インターフェイスから具体型を使う場合は、実際の型をパターンマッチで確認します。キャストはオブジェクトの取得経路や内容を変換する操作ではありません。
 
 ```csharp
-using Fluxer;
-using Fluxer.WebSocket;
+using FluxerFramework;
+using FluxerFramework.WebSocket;
 
 void Inspect(IUser user)
 {
@@ -26,6 +26,6 @@ void Inspect(IUser user)
 
 ## 外部Discord.NET型
 
-外部アセンブリが返す`Discord.IUser`は`Fluxer.IUser`と別のCLR型です。名前空間を変えるだけでは外部の型は変わりません。`FluxerSharp.Interop`の`ToFluxer()`を使用し、接続中のリソースではDiscordからFluxerへのID対応表を明示します。
+外部アセンブリが返す`Discord.IUser`は`FluxerFramework.IUser`と別のCLR型です。名前空間を変えるだけでは外部の型は変わりません。`FluxerFramework.Interop`の`ToFluxer()`を使用し、接続中のリソースではDiscordからFluxerへのID対応表を明示します。
 
 値のコピーと、実在する別サービスのリソース取得は異なります。変換対象の状態を保持できない独自派生型や、外部ライブラリの引数として再びDiscord型が必要になる箇所は、個別のアダプターが必要です。

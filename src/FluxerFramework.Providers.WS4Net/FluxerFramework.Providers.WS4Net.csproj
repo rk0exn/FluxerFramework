@@ -1,0 +1,16 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <Import Project="../../FluxerFramework.targets" />
+  <PropertyGroup>
+    <AssemblyName>FluxerFramework.Providers.WS4Net</AssemblyName>
+    <PackageId>FluxerFramework.Providers.WS4Net</PackageId>
+    <RootNamespace>FluxerFramework.Providers.WS4Net</RootNamespace>
+    <Description>An optional WebSocket client provider for FluxerFramework using WebSocket4Net</Description>
+    <TargetFramework>net10.0</TargetFramework>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\FluxerFramework.Core\FluxerFramework.Core.csproj" />
+  </ItemGroup>
+  <ItemGroup>
+    <PackageReference Include="WebSocket4Net" Version="0.15.2" />
+  </ItemGroup>
+</Project>

@@ -5,13 +5,13 @@ title: Managing Connections
 
 # 接続の開始・再接続・終了
 
-FluxerSharpのSocketクライアントは、インスタンス情報の検出、認証、GatewayのHello/Identify、ハートビート、再開・再接続を管理します。RESTクライアントのみを使う処理ではGateway接続は不要です。
+FluxerFrameworkのSocketクライアントは、インスタンス情報の検出、認証、GatewayのHello/Identify、ハートビート、再開・再接続を管理します。RESTクライアントのみを使う処理ではGateway接続は不要です。
 
 ## 接続のライフサイクル
 
 ```csharp
-using Fluxer;
-using Fluxer.WebSocket;
+using FluxerFramework;
+using FluxerFramework.WebSocket;
 
 using var client = new DiscordSocketClient(new DiscordSocketConfig
 {

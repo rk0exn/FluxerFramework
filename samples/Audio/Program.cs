@@ -1,6 +1,6 @@
-using Fluxer;
-using Fluxer.Audio;
-using Fluxer.WebSocket;
+using FluxerFramework;
+using FluxerFramework.Audio;
+using FluxerFramework.WebSocket;
 
 namespace Audio;
 

@@ -1,16 +1,16 @@
 ---
-uid: Fluxer.EmbedBuilder
+uid: FluxerFramework.EmbedBuilder
 seealso:
-    - linkId: Fluxer.EmbedFooterBuilder
-    - linkId: Fluxer.EmbedAuthorBuilder
-    - linkId: Fluxer.EmbedFieldBuilder
+    - linkId: FluxerFramework.EmbedFooterBuilder
+    - linkId: FluxerFramework.EmbedAuthorBuilder
+    - linkId: FluxerFramework.EmbedFieldBuilder
 remarks: *content
 ---
 
-送信する @Fluxer.Embed を構築します。`Build()` の結果を `SendMessageAsync` などへ渡します。builder の検証を通過しても、接続先の上限や権限によって送信が拒否される場合があります。画像 URL には、アプリケーションで利用する実在のメディアを指定してください。
+送信する @FluxerFramework.Embed を構築します。`Build()` の結果を `SendMessageAsync` などへ渡します。builder の検証を通過しても、接続先の上限や権限によって送信が拒否される場合があります。画像 URL には、アプリケーションで利用する実在のメディアを指定してください。
 
 ---
-uid: Fluxer.EmbedBuilder
+uid: FluxerFramework.EmbedBuilder
 example: [*content]
 ---
 
@@ -19,7 +19,7 @@ example: [*content]
 ```csharp
 var embed = new EmbedBuilder()
     .WithTitle("処理結果")
-    .WithDescription("FluxerSharp のメッセージです。")
+    .WithDescription("FluxerFramework のメッセージです。")
     .AddField("状態", "完了", inline: true)
     .WithColor(Color.Blue)
     .WithCurrentTimestamp()

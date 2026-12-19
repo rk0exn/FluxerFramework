@@ -1,7 +1,7 @@
-using Fluxer;
-using Fluxer.Commands;
-using Fluxer.Interactions;
-using Fluxer.WebSocket;
+using FluxerFramework;
+using FluxerFramework.Commands;
+using FluxerFramework.Interactions;
+using FluxerFramework.WebSocket;
 using Microsoft.Extensions.DependencyInjection;
 using ShardedClient.Services;
 using System;
@@ -10,7 +10,7 @@ using System.Threading.Tasks;
 
 namespace ShardedClient;
 
-// This is a minimal example of using FluxerSharp's Sharded Client
+// This is a minimal example of using FluxerFramework's Sharded Client
 // The provided DiscordShardedClient class simplifies having multiple
 // DiscordSocketClient instances (or shards) to serve a large number of guilds.
 class Program

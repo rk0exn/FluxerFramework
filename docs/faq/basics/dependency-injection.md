@@ -5,10 +5,10 @@ title: Questions about Dependency Injection
 
 # コマンドの依存関係
 
-`Fluxer.Commands` のモジュールは、コマンドの実行に合わせて生成されます。処理間で保持するキャッシュ、設定、データベース接続管理などは、モジュールのフィールドへ直接保存せず、サービスとして渡します。
+`FluxerFramework.Commands` のモジュールは、コマンドの実行に合わせて生成されます。処理間で保持するキャッシュ、設定、データベース接続管理などは、モジュールのフィールドへ直接保存せず、サービスとして渡します。
 
 ```csharp
-using Fluxer.Commands;
+using FluxerFramework.Commands;
 
 public sealed class CounterService
 {
@@ -28,6 +28,6 @@ public sealed class CounterModule(CounterService counter)
 
 「dependency ... was not found」と出る場合は、コンストラクター引数の型がコンテナーへ登録されているか、同じ provider を渡しているか、そのサービス自身の依存が解決できるかを確認してください。生成した provider や disposable なサービスの寿命もアプリケーションで管理します。
 
-`Fluxer.Interactions` にも互換用の DI API はありますが、Fluxer の Bot 向け Interactions 提供とは別です。現在利用するコマンド方式は、サービスの対応状況を確認して選んでください。
+`FluxerFramework.Interactions` にも互換用の DI API はありますが、Fluxer の Bot 向け Interactions 提供とは別です。現在利用するコマンド方式は、サービスの対応状況を確認して選んでください。
 
 DI の基本仕様は [Microsoft の説明](https://learn.microsoft.com/dotnet/core/extensions/dependency-injection) を参照してください。Commands のリフレクションによるモジュール探索や生成は、NativeAOT 全面対応の対象にはなっていません。

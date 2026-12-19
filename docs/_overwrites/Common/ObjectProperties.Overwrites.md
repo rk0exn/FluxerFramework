@@ -1,5 +1,5 @@
 ---
-uid: Fluxer.GuildChannelProperties
+uid: FluxerFramework.GuildChannelProperties
 example: [*content]
 ---
 
@@ -12,7 +12,7 @@ await channel.ModifyAsync(properties => properties.Name = "bot-log");
 必要な権限とサーバー側の上限を確認してください。
 
 ---
-uid: Fluxer.TextChannelProperties
+uid: FluxerFramework.TextChannelProperties
 example: [*content]
 ---
 
@@ -29,7 +29,7 @@ await textChannel.ModifyAsync(properties =>
 指定しない Optional 値と、明示的な `null` は区別されます。
 
 ---
-uid: Fluxer.VoiceChannelProperties
+uid: FluxerFramework.VoiceChannelProperties
 example: [*content]
 ---
 
@@ -42,7 +42,7 @@ await voiceChannel.ModifyAsync(properties => properties.UserLimit = 5);
 RTC リージョンを変更する場合は Fluxer の `UpdateRtcRegion` 権限も確認します。音声参加自体は `ConnectAsync` で行います。
 
 ---
-uid: Fluxer.EmoteProperties
+uid: FluxerFramework.EmoteProperties
 example: [*content]
 ---
 
@@ -55,7 +55,7 @@ await guild.ModifyEmoteAsync(emote, properties => properties.Name = "approved");
 Fluxer で表現できない役職による絵文字制限は、SDK が明示的に拒否します。
 
 ---
-uid: Fluxer.MessageProperties
+uid: FluxerFramework.MessageProperties
 example: [*content]
 ---
 
@@ -69,20 +69,20 @@ await message.ModifyAsync(properties => properties.Content = "処理完了");
 Embed や添付の変更では、未指定と明示的な空の値を区別してください。
 
 ---
-uid: Fluxer.GuildProperties
+uid: FluxerFramework.GuildProperties
 example: [*content]
 ---
 
 ギルド名を変更する例です。
 
 ```csharp
-await guild.ModifyAsync(properties => properties.Name = "FluxerSharp テスト");
+await guild.ModifyAsync(properties => properties.Name = "FluxerFramework テスト");
 ```
 
 ギルド設定には接続先で未提供の互換プロパティも含まれます。サポートされる項目は Fluxer の現行 API を参照してください。
 
 ---
-uid: Fluxer.RoleProperties
+uid: FluxerFramework.RoleProperties
 example: [*content]
 ---
 
@@ -100,7 +100,7 @@ await role.ModifyAsync(properties =>
 役職階層や管理対象の制限により、権限があっても更新できない場合があります。
 
 ---
-uid: Fluxer.GuildUserProperties
+uid: FluxerFramework.GuildUserProperties
 example: [*content]
 ---
 
@@ -113,27 +113,27 @@ await guildUser.ModifyAsync(properties => properties.Nickname = "テストユー
 権限と役職階層を確認してください。音声移動、ミュートなどは他の接続にも影響する場合があります。
 
 ---
-uid: Fluxer.SelfUserProperties
+uid: FluxerFramework.SelfUserProperties
 example: [*content]
 ---
 
 ログイン中の Bot のユーザー名を変更する例です。
 
 ```csharp
-await selfUser.ModifyAsync(properties => properties.Username = "FluxerSharpBot");
+await selfUser.ModifyAsync(properties => properties.Username = "FluxerFrameworkBot");
 ```
 
 更新頻度や入力の条件は接続先の API に従います。アバターなどのアップロードではストリームの寿命も管理してください。
 
 ---
-uid: Fluxer.WebhookProperties
+uid: FluxerFramework.WebhookProperties
 example: [*content]
 ---
 
 取得済み Webhook の設定を変更する例です。
 
 ```csharp
-await webhook.ModifyAsync(properties => properties.Name = "FluxerSharp 通知");
+await webhook.ModifyAsync(properties => properties.Name = "FluxerFramework 通知");
 ```
 
 Webhook の型互換性と、接続先での操作対応・検証範囲は別です。現在の README と API 仕様を確認してください。

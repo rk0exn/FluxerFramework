@@ -1,18 +1,18 @@
-# FluxerSharp への貢献
+# FluxerFramework への貢献
 
-FluxerSharp は Discord.NET **3.20.2** を基準に Fluxer 向けの通信と互換 API を実装しています。ライセンスと上流の著作権表示は [LICENSE](LICENSE) に従って保持します。
+FluxerFramework は Discord.NET **3.20.2** を基準に Fluxer 向けの通信と互換 API を実装しています。ライセンスと上流の著作権表示は [LICENSE](LICENSE) に従って保持します。
 
 ## 変更の進め方
 
-解決する問題と最終的な振る舞いを説明してください。パッケージ名は `FluxerSharp.*`、公開名前空間は `Fluxer.*` です。`DiscordSocketClient` など、using 変更によるソース移行に必要な型名は維持しています。サービスの差を隠して互換性を約束せず、未対応の操作は明示的に扱います。
+解決する問題と最終的な振る舞いを説明してください。パッケージ名と公開名前空間は、どちらも `FluxerFramework.*` です。`DiscordSocketClient` など、using 変更によるソース移行に必要な型名は維持しています。サービスの差を隠して互換性を約束せず、未対応の操作は明示的に扱います。
 
 .NET SDK **10.0.403** 以上の10.0系（`global.json` の `rollForward: latestFeature`）とランタイム **10.0.14** を使い、`net10.0` を対象にします。実装とコンパイルエラーを解消してから検証へ進みます。
 
 ```powershell
-dotnet build FluxerSharp.slnx -c Release
-dotnet test test/FluxerSharp.Tests.Unit/FluxerSharp.Tests.Unit.csproj -c Release
-dotnet test test/FluxerSharp.Tests.Mock/FluxerSharp.Tests.Mock.csproj -c Release
-dotnet run --project test/FluxerSharp.Interop.Smoke/FluxerSharp.Interop.Smoke.csproj -c Release
+dotnet build FluxerFramework.slnx -c Release
+dotnet test test/FluxerFramework.Tests.Unit/FluxerFramework.Tests.Unit.csproj -c Release
+dotnet test test/FluxerFramework.Tests.Mock/FluxerFramework.Tests.Mock.csproj -c Release
+dotnet run --project test/FluxerFramework.Interop.Smoke/FluxerFramework.Interop.Smoke.csproj -c Release
 ```
 
 外部サービスを使うテストは通常の単体検証と分けます。実 Bot 検証は専用ギルドとプロセス環境変数を設定して実施し、対象・変更・後片付け・未検証範囲を報告します。機密値はソース、ログ、文書、パッケージへ含めません。

@@ -3,11 +3,11 @@ uid: Guides.IntFw.Intro
 title: "InteractionServiceの移行方針"
 ---
 
-# FluxerSharpとInteractionService
+# FluxerFrameworkとInteractionService
 
-`FluxerSharp.Interactions`パッケージは、Discord.NET 3.20.2のInteraction関連コードを移すための互換APIを含みます。現行FluxerではBotのInteraction入力が提供されていないため、これをBotの起動手順として組み込む必要はありません。[公式の提供状況](https://fluxer.com/help/slash-commands)
+`FluxerFramework.Interactions`パッケージは、Discord.NET 3.20.2のInteraction関連コードを移すための互換APIを含みます。現行FluxerではBotのInteraction入力が提供されていないため、これをBotの起動手順として組み込む必要はありません。[公式の提供状況](https://fluxer.com/help/slash-commands)
 
-現在のBotでは`FluxerSharp.Commands`の`CommandService`と`ModuleBase<SocketCommandContext>`を使い、`MessageReceived`からプレフィックスコマンドを実行します。[Commandsの導入](xref:Guides.TextCommands.Intro)
+現在のBotでは`FluxerFramework.Commands`の`CommandService`と`ModuleBase<SocketCommandContext>`を使い、`MessageReceived`からプレフィックスコマンドを実行します。[Commandsの導入](xref:Guides.TextCommands.Intro)
 
 | 移植元の構成 | 現在の移行先 |
 | --- | --- |

@@ -221,11 +221,11 @@ article[data-uid="Home.Landing"] img[alt="logo"] {
 }
 
 [data-bs-theme="light"] article[data-uid="Home.Landing"] img[alt="logo"] {
-    content: url('../marketing/logo/FluxerSharp-wordmark.svg') !important;
+    content: url('../marketing/logo/FluxerFramework-wordmark.svg') !important;
 }
 
 [data-bs-theme="dark"] article[data-uid="Home.Landing"] img[alt="logo"] {
-    content: url('../marketing/logo/FluxerSharp-wordmark-white.svg') !important;
+    content: url('../marketing/logo/FluxerFramework-wordmark-white.svg') !important;
 }
 
 article[data-uid="Home.Landing"] img {

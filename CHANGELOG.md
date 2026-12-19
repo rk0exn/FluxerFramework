@@ -1,4 +1,16 @@
-# FluxerSharp 変更記録
+# FluxerFramework 変更記録
+
+1.0.1までの名前はFluxerSharpです。以下の1.0.1以前の記録は、当時の名前のまま残しています。
+
+## 1.0.2（2026-12-19）
+
+- 名前をFluxerSharpからFluxerFrameworkに変更しました。NuGet.orgに別の作者による `FluxerSharp.*` パッケージがあり、名前が重なるためです。`FluxerFramework.*` はNuGet.orgに同名のパッケージがないことを確認しています。
+- パッケージID・アセンブリ名・ソリューション名を `FluxerSharp.*` から `FluxerFramework.*` に変更しました。
+- 公開名前空間を `Fluxer.*` から `FluxerFramework.*` に変更しました。移行するには、`using Fluxer;` と `using Fluxer.*;` を `using FluxerFramework;` と `using FluxerFramework.*;` に置き換えます。`DiscordSocketClient` などの型名と、エンティティの `Fluxer` プロパティは変わりません。
+- リポジトリを [rk0exn/FluxerFramework](https://github.com/rk0exn/FluxerFramework) に改名し、パッケージのリポジトリURLとプロジェクトURLを変更しました。
+- アイコンのモノグラムを「F＋s」から「F²」に変更しました。NuGetパッケージのアイコン、ドキュメントのfavicon・ヘッダーロゴ・ワードマークに反映しています。
+- Interopが型名の文字列で対応付けている箇所（Discord.NETの型名からの変換と `UnsafeAccessorType`）も、新しい名前空間に合わせました。
+- 名前と名前空間以外の公開APIと動作は1.0.1から変更していません。
 
 ## 1.0.1（2026-12-19）
 

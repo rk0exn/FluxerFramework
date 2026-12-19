@@ -1,6 +1,6 @@
 ---
 uid: FAQ.Interactions.RespondingSchemes
-title: "FluxerSharpのメッセージ応答フロー"
+title: "FluxerFrameworkのメッセージ応答フロー"
 ---
 
 # 現在のBotの応答フロー

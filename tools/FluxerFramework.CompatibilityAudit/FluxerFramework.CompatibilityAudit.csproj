@@ -1,0 +1,27 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net10.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <IsPackable>false</IsPackable>
+    <IsAotCompatible>false</IsAotCompatible>
+  </PropertyGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="baseline/WS4NetProvider.cs.txt" LogicalName="FluxerFramework.CompatibilityAudit.Baseline.WS4NetProvider.cs.txt" WithCulture="false" />
+    <EmbeddedResource Include="baseline/WS4NetClient.cs.txt" LogicalName="FluxerFramework.CompatibilityAudit.Baseline.WS4NetClient.cs.txt" WithCulture="false" />
+    <EmbeddedResource Include="baseline/LICENSE" LogicalName="FluxerFramework.CompatibilityAudit.Baseline.LICENSE" WithCulture="false" />
+  </ItemGroup>
+  <ItemGroup>
+    <PackageReference Include="Discord.Net.Core" Version="[3.20.2]" />
+    <PackageReference Include="Discord.Net.Rest" Version="[3.20.2]" />
+    <PackageReference Include="Discord.Net.WebSocket" Version="[3.20.2]" />
+    <PackageReference Include="Discord.Net.Commands" Version="[3.20.2]" />
+    <PackageReference Include="Discord.Net.Interactions" Version="[3.20.2]" />
+    <PackageReference Include="Discord.Net.Webhook" Version="[3.20.2]" />
+    <PackageReference Include="Discord.Net.Dave" Version="[3.20.2]" />
+    <ProjectReference Include="../../src/FluxerFramework.Interop/FluxerFramework.Interop.csproj" />
+    <ProjectReference Include="../../src/FluxerFramework.Webhook/FluxerFramework.Webhook.csproj" />
+    <ProjectReference Include="../../src/FluxerFramework.Providers.WS4Net/FluxerFramework.Providers.WS4Net.csproj" />
+  </ItemGroup>
+</Project>

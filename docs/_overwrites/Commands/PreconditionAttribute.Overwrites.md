@@ -1,5 +1,5 @@
 ---
-uid: Fluxer.Commands.PreconditionAttribute
+uid: FluxerFramework.Commands.PreconditionAttribute
 remarks: *content
 ---
 
@@ -8,7 +8,7 @@ remarks: *content
 [!include[実行条件](PreconditionAttribute.Remarks.Inclusion.md)]
 
 ---
-uid: Fluxer.Commands.ParameterPreconditionAttribute
+uid: FluxerFramework.Commands.ParameterPreconditionAttribute
 remarks: *content
 ---
 
@@ -17,7 +17,7 @@ remarks: *content
 [!include[実行条件](PreconditionAttribute.Remarks.Inclusion.md)]
 
 ---
-uid: Fluxer.Commands.PreconditionAttribute
+uid: FluxerFramework.Commands.PreconditionAttribute
 example: [*content]
 ---
 
@@ -37,7 +37,7 @@ public sealed class GuildOnlyAttribute : PreconditionAttribute
 サーバー側の権限確認や API 呼び出し時のエラー処理も必要です。
 
 ---
-uid: Fluxer.Commands.ParameterPreconditionAttribute
+uid: FluxerFramework.Commands.ParameterPreconditionAttribute
 example: [*content]
 ---
 
@@ -55,4 +55,4 @@ public sealed class PositiveAttribute : ParameterPreconditionAttribute
 }
 ```
 
-`ParameterInfo` は `Fluxer.Commands.ParameterInfo` です。検証に外部 I/O が必要な場合は、その処理を非同期に待機します。
+`ParameterInfo` は `FluxerFramework.Commands.ParameterInfo` です。検証に外部 I/O が必要な場合は、その処理を非同期に待機します。

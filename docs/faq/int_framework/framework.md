@@ -7,11 +7,11 @@ title: "Interactionフレームワーク移行FAQ"
 
 ## InteractionServiceを新しいFluxer Botで使うべきですか
 
-現在の入力処理には[Commands](xref:Guides.TextCommands.Intro)を使ってください。`Fluxer.Interactions`は移植コード用の互換APIを含みますが、現行FluxerにBot Interactionはありません。[提供状況](xref:Guides.IntFw.Intro)
+現在の入力処理には[Commands](xref:Guides.TextCommands.Intro)を使ってください。`FluxerFramework.Interactions`は移植コード用の互換APIを含みますが、現行FluxerにBot Interactionはありません。[提供状況](xref:Guides.IntFw.Intro)
 
 ## 属性だけをCommandsへ付け替えられますか
 
-似た名前の属性でも名前空間とコンテキストが異なります。`Fluxer.Commands`の属性を選び、入力をメッセージ引数へ移します。返信、認可、引数変換も個別に確認してください。
+似た名前の属性でも名前空間とコンテキストが異なります。`FluxerFramework.Commands`の属性を選び、入力をメッセージ引数へ移します。返信、認可、引数変換も個別に確認してください。
 
 ## 依存サービスは再利用できますか
 

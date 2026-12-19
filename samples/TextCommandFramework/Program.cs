@@ -1,6 +1,6 @@
-using Fluxer;
-using Fluxer.Commands;
-using Fluxer.WebSocket;
+using FluxerFramework;
+using FluxerFramework.Commands;
+using FluxerFramework.WebSocket;
 using Microsoft.Extensions.DependencyInjection;
 using System;
 using System.Net.Http;
@@ -10,7 +10,7 @@ using TextCommandFramework.Services;
 
 namespace TextCommandFramework;
 
-// This is a minimal example of using FluxerSharp's command
+// This is a minimal example of using FluxerFramework's command
 // framework - by no means does it show everything the framework
 // is capable of.
 //

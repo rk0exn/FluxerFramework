@@ -5,9 +5,9 @@ title: "コンポーネント互換モデルの位置付け"
 
 # メッセージコンポーネントを移行する
 
-現在のFluxerではBotがボタンやメニューを表示できません。`ComponentBuilder`、`ButtonBuilder`、`SelectMenuBuilder`はFluxerSharpに残る互換モデルであり、送信可能な機能の一覧ではありません。[公式の提供状況](https://fluxer.com/help/slash-commands)
+現在のFluxerではBotがボタンやメニューを表示できません。`ComponentBuilder`、`ButtonBuilder`、`SelectMenuBuilder`はFluxerFrameworkに残る互換モデルであり、送信可能な機能の一覧ではありません。[公式の提供状況](https://fluxer.com/help/slash-commands)
 
-既存ライブラリが作ったコンポーネントは`Fluxer.Interop`の`ToFluxer()`で対応する値へ移せます。その変換は構造の変換であり、クリックイベントやFluxer上のUIを作るものではありません。
+既存ライブラリが作ったコンポーネントは`FluxerFramework.Interop`の`ToFluxer()`で対応する値へ移せます。その変換は構造の変換であり、クリックイベントやFluxer上のUIを作るものではありません。
 
 | コンポーネントの用途 | 現在の設計例 |
 | --- | --- |

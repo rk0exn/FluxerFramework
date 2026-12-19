@@ -1,5 +1,5 @@
-using Fluxer;
-using Fluxer.WebSocket;
+using FluxerFramework;
+using FluxerFramework.WebSocket;
 
 public class LoggingService
 {

@@ -10,7 +10,7 @@
   </ItemGroup>
 
   <ItemGroup>
-    <ProjectReference Include="..\..\src\FluxerSharp.WebSocket\FluxerSharp.WebSocket.csproj" />
+    <ProjectReference Include="..\..\src\FluxerFramework.WebSocket\FluxerFramework.WebSocket.csproj" />
   </ItemGroup>
 
 </Project>

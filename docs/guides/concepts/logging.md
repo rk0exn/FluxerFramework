@@ -8,7 +8,7 @@ title: Logging Events/Data
 クライアントとテキストコマンドサービスは`Log`イベントを公開します。`LogMessage`には重大度、発生元、メッセージ、例外が含まれます。起動時に購読し、接続後のエラーも同じ経路で収集します。
 
 ```csharp
-using Fluxer;
+using FluxerFramework;
 
 Task WriteLogAsync(LogMessage entry)
 {

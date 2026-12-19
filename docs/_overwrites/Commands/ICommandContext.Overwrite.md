@@ -1,5 +1,5 @@
 ---
-uid: Fluxer.Commands.ICommandContext
+uid: FluxerFramework.Commands.ICommandContext
 example: [*content]
 ---
 
@@ -8,7 +8,7 @@ example: [*content]
 [!include[コンテキストの例](ICommandContext.Inclusion.md)]
 
 ---
-uid: Fluxer.Commands.CommandContext
+uid: FluxerFramework.Commands.CommandContext
 example: [*content]
 ---
 
@@ -17,7 +17,7 @@ REST などの共通インターフェースを使ってコマンドを実行す
 [!include[コンテキストの例](ICommandContext.Inclusion.md)]
 
 ---
-uid: Fluxer.Commands.SocketCommandContext
+uid: FluxerFramework.Commands.SocketCommandContext
 example: [*content]
 ---
 
@@ -26,7 +26,7 @@ example: [*content]
 [!include[コンテキストの例](ICommandContext.Inclusion.md)]
 
 ---
-uid: Fluxer.Commands.ShardCommandContext
+uid: FluxerFramework.Commands.ShardCommandContext
 example: [*content]
 ---
 

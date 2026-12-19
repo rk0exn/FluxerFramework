@@ -5,7 +5,7 @@ title: EFCore
 
 # Botの状態をEF Coreへ保存する
 
-EF CoreはBotアプリが必要に応じて導入する保存手段です。FluxerSharpにDBプロバイダーは含まれていません。利用する.NET・EF Core・DBプロバイダーの対応版をそろえてください。接続先やプロバイダーの選択はアプリ側の設定で行います。
+EF CoreはBotアプリが必要に応じて導入する保存手段です。FluxerFrameworkにDBプロバイダーは含まれていません。利用する.NET・EF Core・DBプロバイダーの対応版をそろえてください。接続先やプロバイダーの選択はアプリ側の設定で行います。
 
 ## 保存する情報を選ぶ
 
@@ -35,4 +35,4 @@ await db.SaveChangesAsync(cancellationToken);
 
 ここで`factory`はアプリが構成したContextファクトリー、`receipt`は保存モデルです。DB処理をGatewayイベント内へ長時間直接置かず、必要に応じてワーカーへ分離します。
 
-マイグレーションの適用、接続情報の秘密管理、バックアップは運用側で管理します。FluxerSharpのNativeAOT検証はEF Coreや各プロバイダーのNativeAOT対応を保証するものではありません。
+マイグレーションの適用、接続情報の秘密管理、バックアップは運用側で管理します。FluxerFrameworkのNativeAOT検証はEF Coreや各プロバイダーのNativeAOT対応を保証するものではありません。

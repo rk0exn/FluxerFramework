@@ -5,15 +5,15 @@ title: Introduction
 
 # Botの依存関係を管理する
 
-依存関係注入（DI）はFluxerSharpの必須機能ではありません。クライアント、コマンド処理、設定、保存処理を分離したい場合に使います。小さなBotは、[最初のBot](xref:Guides.GettingStarted.FirstBot)のように明示的なオブジェクト作成から始められます。
+依存関係注入（DI）はFluxerFrameworkの必須機能ではありません。クライアント、コマンド処理、設定、保存処理を分離したい場合に使います。小さなBotは、[最初のBot](xref:Guides.GettingStarted.FirstBot)のように明示的なオブジェクト作成から始められます。
 
 ## 登録と取得
 
-MicrosoftのDIコンテナーを使う場合は、Botアプリ側へ`Microsoft.Extensions.DependencyInjection`を追加します。FluxerSharpのパッケージ自体にコンテナーの選択を依存させる必要はありません。
+MicrosoftのDIコンテナーを使う場合は、Botアプリ側へ`Microsoft.Extensions.DependencyInjection`を追加します。FluxerFrameworkのパッケージ自体にコンテナーの選択を依存させる必要はありません。
 
 ```csharp
-using Fluxer.Commands;
-using Fluxer.WebSocket;
+using FluxerFramework.Commands;
+using FluxerFramework.WebSocket;
 using Microsoft.Extensions.DependencyInjection;
 
 var services = new ServiceCollection();

@@ -5,14 +5,14 @@ title: Introduction to the Chat Command Service
 
 # メッセージからテキストコマンドを実行する
 
-`FluxerSharp.Commands`は、受信メッセージを属性付きモジュールへ振り分けるパーサーです。Fluxerへスラッシュコマンドを登録する仕組みとは別です。`!ping`のようなコマンドを使う場合はこのサービスを使用できます。
+`FluxerFramework.Commands`は、受信メッセージを属性付きモジュールへ振り分けるパーサーです。Fluxerへスラッシュコマンドを登録する仕組みとは別です。`!ping`のようなコマンドを使う場合はこのサービスを使用できます。
 
 ## モジュール
 
-Botプロジェクトに`FluxerSharp.Commands`を追加します。
+Botプロジェクトに`FluxerFramework.Commands`を追加します。
 
 ```csharp
-using Fluxer.Commands;
+using FluxerFramework.Commands;
 
 public sealed class PingModule : ModuleBase<SocketCommandContext>
 {
@@ -26,8 +26,8 @@ public sealed class PingModule : ModuleBase<SocketCommandContext>
 次の設定を既存のBot起動処理へ追加します。`client`は接続に使用する`DiscordSocketClient`です。
 
 ```csharp
-using Fluxer.Commands;
-using Fluxer.WebSocket;
+using FluxerFramework.Commands;
+using FluxerFramework.WebSocket;
 
 var commands = new CommandService();
 IServiceProvider? services = null; // DIを使う場合は構築したプロバイダー。

@@ -15,7 +15,7 @@ title: "互換builderを直接扱う場合のFAQ"
 
 ## 外部ライブラリがDiscord.NETの定義を返します
 
-`FluxerSharp.Interop`を参照し、対応する値へ`ToFluxer()`を使えます。接続済みクライアントやライブリソースは単純なbuilder変換とは異なります。リソースを移す場合はFluxer側の実在する対象との対応が必要です。
+`FluxerFramework.Interop`を参照し、対応する値へ`ToFluxer()`を使えます。接続済みクライアントやライブリソースは単純なbuilder変換とは異なります。リソースを移す場合はFluxer側の実在する対象との対応が必要です。
 
 ## 新しく入力処理を書く場合はどうしますか
 

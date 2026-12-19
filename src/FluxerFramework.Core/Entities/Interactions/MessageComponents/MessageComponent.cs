@@ -1,0 +1,25 @@
+using System.Collections.Generic;
+
+namespace FluxerFramework;
+
+/// <summary>
+///     Represents a component object used to send components with messages.
+/// </summary>
+public class MessageComponent : INestedComponent
+{
+    /// <summary>
+    ///     Gets the components to be used in a message.
+    /// </summary>
+    public IReadOnlyCollection<IMessageComponent> Components { get; }
+
+    internal MessageComponent(List<IMessageComponent> components)
+    {
+        Components = components;
+    }
+
+    /// <summary>
+    ///     Returns an empty <see cref="MessageComponent"/>.
+    /// </summary>
+    public static MessageComponent Empty
+        => new([]);
+}

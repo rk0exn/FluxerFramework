@@ -5,10 +5,10 @@ title: Using DI in Interaction & Command Frameworks
 
 # テキストコマンドへサービスを渡す
 
-`FluxerSharp.Commands`は`IServiceProvider`を受け取り、モジュールの生成やコマンド実行に使います。アプリのコンテナーは一度構築し、必要なサービスを登録してからモジュールを読み込みます。
+`FluxerFramework.Commands`は`IServiceProvider`を受け取り、モジュールの生成やコマンド実行に使います。アプリのコンテナーは一度構築し、必要なサービスを登録してからモジュールを読み込みます。
 
 ```csharp
-using Fluxer.Commands;
+using FluxerFramework.Commands;
 
 public sealed class StatusModule : ModuleBase<SocketCommandContext>
 {
@@ -35,4 +35,4 @@ await commands.ExecuteAsync(context, argumentPosition, provider);
 
 モジュールの探索と属性の処理にはリフレクションを使う部分があります。NativeAOTで全モジュールの自動登録が検証済みという意味ではありません。使用するモジュールのメタデータと実行経路を公開後の成果物で確認してください。
 
-`FluxerSharp.Interactions`の型とDI APIは互換目的で含まれています。Fluxer側で未提供のスラッシュコマンド、ボタン、モーダルの動作を、DI設定によって追加することはできません。
+`FluxerFramework.Interactions`の型とDI APIは互換目的で含まれています。Fluxer側で未提供のスラッシュコマンド、ボタン、モーダルの動作を、DI設定によって追加することはできません。

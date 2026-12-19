@@ -5,7 +5,7 @@ title: Getting Started
 
 # Bot の準備
 
-FluxerSharp の対象は .NET 10、開発用 SDK は **10.0.403**、検証用ランタイムは **10.0.14** です。まずリポジトリの README と `samples/Fluxer.PingBot` を参照してください。
+FluxerFramework の対象は .NET 10、開発用 SDK は **10.0.403**、検証用ランタイムは **10.0.14** です。まずリポジトリの README と `samples/Fluxer.PingBot` を参照してください。
 
 ## アプリケーションを作る
 
@@ -25,7 +25,7 @@ https://fluxer.com/oauth2/authorize?client_id=<APPLICATION_ID>&scope=bot&permiss
 
 ID はクライアントのコピー操作、API 応答、SDK で取得したエンティティの `Id` から確認します。UI の位置はクライアント更新で変わるため、この文書では旧 Discord のスクリーンショットを使いません。
 
-Discord と Fluxer の ID は別のサービスの値です。外部 Discord.NET ライブラリの値を扱う場合は `FluxerSharp.Interop` の明示的な ID マッピングを使います。
+Discord と Fluxer の ID は別のサービスの値です。外部 Discord.NET ライブラリの値を扱う場合は `FluxerFramework.Interop` の明示的な ID マッピングを使います。
 
 ## 最小サンプルを動かす
 

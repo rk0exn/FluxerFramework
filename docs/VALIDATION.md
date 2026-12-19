@@ -1,12 +1,12 @@
-# FluxerSharpの検証記録
+# FluxerFrameworkの検証記録
 
 2026年12月19日、Windows x64、.NET SDK 10.0.403 / .NET 10.0.14でビルドと実Botを再検証しました。成果物は署名なしの開発版0.1.0-devです。以前の検証を示す箇所には日付を併記します。
 
-1.0.0の正式版パッケージは `tools/pack.ps1 -Release` で作成し、10個のnupkgの版・依存関係・同梱物を `verify-packages.ps1 -ExpectedVersion 1.0.0` で検査しました。ビルドの警告0・エラー0、単体826件・モック57件、Interop smokeが成功しました。新規プロジェクトから `FluxerSharp` と `FluxerSharp.Interop` の1.0.0を参照し、依存の9パッケージがすべて1.0.0で解決されること、実行時の版が `1.0.0`（アセンブリ版1.0.0.0）であることを確認しました。実Botの記録は下記の0.1.0-dev時点のものです。
+1.0.0の正式版パッケージは `tools/pack.ps1 -Release` で作成し、10個のnupkgの版・依存関係・同梱物を `verify-packages.ps1 -ExpectedVersion 1.0.0` で検査しました。ビルドの警告0・エラー0、単体826件・モック57件、Interop smokeが成功しました。新規プロジェクトから `FluxerFramework` と `FluxerFramework.Interop` の1.0.0を参照し、依存の9パッケージがすべて1.0.0で解決されること、実行時の版が `1.0.0`（アセンブリ版1.0.0.0）であることを確認しました。実Botの記録は下記の0.1.0-dev時点のものです。
 
 同日、SDK 10.0.405（`global.json` の `latestFeature`）でも再確認しました。Releaseビルドの警告0・エラー0、単体826件・モック57件、Interop smoke、宣言・メンバー検査、文書検査、10個のパッケージ作成と検査、`samples/` 9プロジェクトのビルドが成功しました。リポジトリ外の新規プロジェクトからローカルnupkgだけを参照し、`CommandService` へのモジュール登録までを実行しました。実Botの再実行は含みません。
 
-続けて、最初の移植コミット「Port Discord.NET 3.20.2 to FluxerSharp 0.1.0-dev for Fluxer」のReleaseビルドで実Botチェックを再実行しました。次の8回はすべて終了コード0で、ログにトークンは含まれません。
+続けて、最初の移植コミット「Port Discord.NET 3.20.2 to FluxerFramework 0.1.0-dev for Fluxer」のReleaseビルドで実Botチェックを再実行しました。次の8回はすべて終了コード0で、ログにトークンは含まれません。
 
 | モード | 結果 | `_data_track` 閉鎖ログ |
 | --- | --- | --- |
@@ -36,7 +36,7 @@
 | NuGet・利用側検証 | 10個のnupkg・9個のSDK DLLが署名なし。アイコン・README・LICENSE・7個の元SDK依存とtarget依存を検査。新しいpackage cacheとsource mappingで独立consumerを復元し、WebSocket生成・Interop実行成功。DLL 9個をビルド出力、うち8個を独立した2つの利用側の出力とも照合 |
 | DocFXサイト | DocFX 2.81.0による最終生成を実施。結果とローカルresource検査はartifacts/validationへ記録。外部公開は未実施 |
 
-単体試験と宣言gateは異なる証拠です。型の宣言が揃っていても、全入力状態・全API・全外部アプリの動作を試験した数ではありません。各型の必須mapping、target context、独立した対応物へのbindingは[互換性対応表](COMPATIBILITY.md)と[Interopの契約](../src/FluxerSharp.Interop/README.md)を参照してください。
+単体試験と宣言gateは異なる証拠です。型の宣言が揃っていても、全入力状態・全API・全外部アプリの動作を試験した数ではありません。各型の必須mapping、target context、独立した対応物へのbindingは[互換性対応表](COMPATIBILITY.md)と[Interopの契約](../src/FluxerFramework.Interop/README.md)を参照してください。
 
 ## NativeAOTの範囲
 
@@ -115,4 +115,4 @@ Livekit.Rtc.Dotnetは0.1.9を使用します。旧0.1.7で出ていた`unknown S
 
 全API、長時間接続、全切断・レート制限条件、E2EE、全変換のNativeAOT動作は未検証です。接続済みclient・voice grant/pipeline・native handleは、独立して初期化したtargetへの明示bindingであり、sessionや暗号状態を自動コピーしません。Botのslash command/button/modal等は[Fluxer公式案内](https://fluxer.com/help/slash-commands)でも未提供です。
 
-再実行方法は[最初のBot](guides/getting_started/first-bot.md)、[実Botチェック](../test/FluxerSharp.LiveChecks/README.md)、[Interop](../src/FluxerSharp.Interop/README.md)を参照してください。ログと集計はローカルの`artifacts/validation/`へ出力します。
+再実行方法は[最初のBot](guides/getting_started/first-bot.md)、[実Botチェック](../test/FluxerFramework.LiveChecks/README.md)、[Interop](../src/FluxerFramework.Interop/README.md)を参照してください。ログと集計はローカルの`artifacts/validation/`へ出力します。

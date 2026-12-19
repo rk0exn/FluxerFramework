@@ -1,8 +1,8 @@
 // Please note that the library already supports type reading
 // primitive types such as bool. This example is merely used
 // to demonstrate how one could write a simple TypeReader.
-using Fluxer;
-using Fluxer.Commands;
+using FluxerFramework;
+using FluxerFramework.Commands;
 
 public class BooleanTypeReader : TypeReader
 {

@@ -8,8 +8,8 @@ title: Preconditions
 Preconditionは、モジュールやコマンドを実行する前に入力元と権限を確認する仕組みです。アプリ内の利用制限と、Fluxerサーバーが実際に操作を許可するかどうかを分けて考えます。
 
 ```csharp
-using Fluxer;
-using Fluxer.Commands;
+using FluxerFramework;
+using FluxerFramework.Commands;
 
 public sealed class ModerationModule : ModuleBase<SocketCommandContext>
 {

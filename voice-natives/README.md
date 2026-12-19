@@ -1,6 +1,6 @@
 # 音声ネイティブライブラリ
 
-FluxerSharp の音声接続は `Livekit.Rtc.Dotnet` **0.1.9** を使います。PCM の送受信には、その NuGet パッケージが提供する対応 OS / アーキテクチャのネイティブランタイムが必要です。このディレクトリの旧バイナリを配置することは、LiveKit 接続のセットアップにはなりません。
+FluxerFramework の音声接続は `Livekit.Rtc.Dotnet` **0.1.9** を使います。PCM の送受信には、その NuGet パッケージが提供する対応 OS / アーキテクチャのネイティブランタイムが必要です。このディレクトリの旧バイナリを配置することは、LiveKit 接続のセットアップにはなりません。
 
 `CreateOpusStream` / `CreateDirectOpusStream` で Opus 入力を使う場合は、別途プラットフォームに合う `libopus` が必要です。Windows の SDK 読み込み名は `opus.dll` です。ライブラリの由来、アーキテクチャ、ライセンスを確認してアプリケーションへ配置してください。旧 Discord 音声用 libsodium / DAVE の存在は、Fluxer LiveKit の暗号化動作を保証しません。
 

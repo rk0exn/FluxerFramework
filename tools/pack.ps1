@@ -1,5 +1,5 @@
 param(
-    [string] $OutputDirectory = "artifacts/packages/FluxerSharp",
+    [string] $OutputDirectory = "artifacts/packages/FluxerFramework",
     # Produce the stable version (for example 1.0.0) instead of the "-dev" prerelease.
     [switch] $Release
 )
@@ -7,7 +7,7 @@ param(
 $ErrorActionPreference = 'Stop'
 $repository = Split-Path -Parent $PSScriptRoot
 $output = [System.IO.Path]::GetFullPath($OutputDirectory, $repository)
-$solution = Join-Path $repository 'FluxerSharp.slnx'
+$solution = Join-Path $repository 'FluxerFramework.slnx'
 
 $versionArguments = @(if ($Release) { '-p:IsTagBuild=true' })
 
@@ -20,16 +20,16 @@ if (Test-Path -LiteralPath $output) {
 }
 
 $projects = @(
-    'src/FluxerSharp.Core/FluxerSharp.Core.csproj'
-    'src/FluxerSharp.Rest/FluxerSharp.Rest.csproj'
-    'tools/FluxerSharp.Dave/FluxerSharp.Dave.csproj'
-    'src/FluxerSharp.WebSocket/FluxerSharp.WebSocket.csproj'
-    'src/FluxerSharp.Commands/FluxerSharp.Commands.csproj'
-    'src/FluxerSharp.Webhook/FluxerSharp.Webhook.csproj'
-    'src/FluxerSharp.Interactions/FluxerSharp.Interactions.csproj'
-    'src/FluxerSharp.Providers.WS4Net/FluxerSharp.Providers.WS4Net.csproj'
-    'src/FluxerSharp.Interop/FluxerSharp.Interop.csproj'
-    'src/FluxerSharp/FluxerSharp.csproj'
+    'src/FluxerFramework.Core/FluxerFramework.Core.csproj'
+    'src/FluxerFramework.Rest/FluxerFramework.Rest.csproj'
+    'tools/FluxerFramework.Dave/FluxerFramework.Dave.csproj'
+    'src/FluxerFramework.WebSocket/FluxerFramework.WebSocket.csproj'
+    'src/FluxerFramework.Commands/FluxerFramework.Commands.csproj'
+    'src/FluxerFramework.Webhook/FluxerFramework.Webhook.csproj'
+    'src/FluxerFramework.Interactions/FluxerFramework.Interactions.csproj'
+    'src/FluxerFramework.Providers.WS4Net/FluxerFramework.Providers.WS4Net.csproj'
+    'src/FluxerFramework.Interop/FluxerFramework.Interop.csproj'
+    'src/FluxerFramework/FluxerFramework.csproj'
 )
 foreach ($project in $projects) {
     dotnet pack (Join-Path $repository $project) --configuration Release --no-build --nologo --output $output @versionArguments

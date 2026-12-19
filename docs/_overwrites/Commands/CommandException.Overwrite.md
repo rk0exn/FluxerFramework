@@ -1,16 +1,16 @@
 ---
-uid: Fluxer.Commands.CommandException
+uid: FluxerFramework.Commands.CommandException
 remarks: *content
 ---
 
 コマンド実行中の例外を表します。`CommandService.Log` の `LogMessage.Exception` と、`CommandService.CommandExecuted` の結果を確認してください。非同期実行では `ExecuteAsync` の初期結果だけで完了を判断できません。ログへ Bot トークンや個人情報を含めないでください。
 
 ---
-uid: Fluxer.Commands.CommandException
+uid: FluxerFramework.Commands.CommandException
 example: [*content]
 ---
 
-`Fluxer.Commands` のログから、実行元コマンドと元の例外を確認する例です。
+`FluxerFramework.Commands` のログから、実行元コマンドと元の例外を確認する例です。
 
 ```csharp
 static Task LogAsync(LogMessage message)

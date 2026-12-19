@@ -1,11 +1,11 @@
 # RESTのレート制限
 
-FluxerSharpはHTTP応答のレート制限情報と`429`応答を使い、ルートごとの待機とグローバル制限を管理します。Fluxerの小数秒の待機値を内部で扱います。アプリ側で短い間隔の再試行ループを重ねる必要はありません。
+FluxerFrameworkはHTTP応答のレート制限情報と`429`応答を使い、ルートごとの待機とグローバル制限を管理します。Fluxerの小数秒の待機値を内部で扱います。アプリ側で短い間隔の再試行ループを重ねる必要はありません。
 
 ## リクエストごとの観測
 
 ```csharp
-using Fluxer;
+using FluxerFramework;
 
 var options = new RequestOptions
 {

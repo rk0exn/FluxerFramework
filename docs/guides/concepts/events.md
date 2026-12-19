@@ -5,7 +5,7 @@ title: Working with Events
 
 # Gatewayイベントを扱う
 
-FluxerSharpのイベントハンドラーは`Task`を返します。`async void`を使用せず、非同期操作を`await`して例外と完了を追跡します。
+FluxerFrameworkのイベントハンドラーは`Task`を返します。`async void`を使用せず、非同期操作を`await`して例外と完了を追跡します。
 
 ```csharp
 client.MessageReceived += async message =>

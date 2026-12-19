@@ -50,7 +50,7 @@
       "targetPath": "docs/_overwrites/Commands/CommandException.Overwrite.md",
       "normalizedUtf8Sha256": "248d35553a5516d8bdbb8f4de4b1b9e74982050f94a241f6f54db384cb732009",
       "expectedUids": [
-        "Fluxer.Commands.CommandException"
+        "FluxerFramework.Commands.CommandException"
       ]
     },
     {
@@ -58,7 +58,7 @@
       "targetPath": "docs/_overwrites/Commands/DontAutoLoadAttribute.Overwrite.md",
       "normalizedUtf8Sha256": "d46a3f4653480d1b38b139916e73aa4973e6532f6cb760c0e22cd835518a4533",
       "expectedUids": [
-        "Fluxer.Commands.DontAutoLoadAttribute"
+        "FluxerFramework.Commands.DontAutoLoadAttribute"
       ]
     },
     {
@@ -66,7 +66,7 @@
       "targetPath": "docs/_overwrites/Commands/DontInjectAttribute.Overwrite.md",
       "normalizedUtf8Sha256": "7d53108c7166176afc5a7bf4db118ff78649049ba97204e96e7ba8d5977ab12b",
       "expectedUids": [
-        "Fluxer.Commands.DontInjectAttribute"
+        "FluxerFramework.Commands.DontInjectAttribute"
       ]
     },
     {
@@ -80,10 +80,10 @@
       "targetPath": "docs/_overwrites/Commands/ICommandContext.Overwrite.md",
       "normalizedUtf8Sha256": "04ce985825ddf3d3b28ecd042021e1d9edc300b6bf4f0abc73d95bf4cb24cd05",
       "expectedUids": [
-        "Fluxer.Commands.CommandContext",
-        "Fluxer.Commands.ICommandContext",
-        "Fluxer.Commands.ShardCommandContext",
-        "Fluxer.Commands.SocketCommandContext"
+        "FluxerFramework.Commands.CommandContext",
+        "FluxerFramework.Commands.ICommandContext",
+        "FluxerFramework.Commands.ShardCommandContext",
+        "FluxerFramework.Commands.SocketCommandContext"
       ]
     },
     {
@@ -91,8 +91,8 @@
       "targetPath": "docs/_overwrites/Commands/PreconditionAttribute.Overwrites.md",
       "normalizedUtf8Sha256": "1d48457b15f7c17ef88427efdbf26a0b86e70fada7ed09019e7748b0be3825e9",
       "expectedUids": [
-        "Fluxer.Commands.ParameterPreconditionAttribute",
-        "Fluxer.Commands.PreconditionAttribute"
+        "FluxerFramework.Commands.ParameterPreconditionAttribute",
+        "FluxerFramework.Commands.PreconditionAttribute"
       ]
     },
     {
@@ -106,11 +106,11 @@
       "targetPath": "docs/_overwrites/Common/FluxerComparers.Overwrites.md",
       "normalizedUtf8Sha256": "34e45b90f2e8c57dd6e43de2ec3e329cc742c4f46a7cf80b72a7c2cd7cb01579",
       "expectedUids": [
-        "Fluxer.DiscordComparers.ChannelComparer",
-        "Fluxer.DiscordComparers.GuildComparer",
-        "Fluxer.DiscordComparers.MessageComparer",
-        "Fluxer.DiscordComparers.RoleComparer",
-        "Fluxer.DiscordComparers.UserComparer"
+        "FluxerFramework.DiscordComparers.ChannelComparer",
+        "FluxerFramework.DiscordComparers.GuildComparer",
+        "FluxerFramework.DiscordComparers.MessageComparer",
+        "FluxerFramework.DiscordComparers.RoleComparer",
+        "FluxerFramework.DiscordComparers.UserComparer"
       ]
     },
     {
@@ -118,7 +118,7 @@
       "targetPath": "docs/_overwrites/Common/EmbedBuilder.Overwrites.md",
       "normalizedUtf8Sha256": "5f7f9b5a4e74424bd466f37cec6bf45e759d7b99cde89ef71d18b34787aa86fe",
       "expectedUids": [
-        "Fluxer.EmbedBuilder"
+        "FluxerFramework.EmbedBuilder"
       ]
     },
     {
@@ -132,9 +132,9 @@
       "targetPath": "docs/_overwrites/Common/EmbedObjectBuilder.Overwrites.md",
       "normalizedUtf8Sha256": "9eca31b3da6c8ba0dd9b6b48c59f1ea059508cf3257044409a246e5dfef1f471",
       "expectedUids": [
-        "Fluxer.EmbedAuthorBuilder",
-        "Fluxer.EmbedFieldBuilder",
-        "Fluxer.EmbedFooterBuilder"
+        "FluxerFramework.EmbedAuthorBuilder",
+        "FluxerFramework.EmbedFieldBuilder",
+        "FluxerFramework.EmbedFooterBuilder"
       ]
     },
     {
@@ -148,10 +148,10 @@
       "targetPath": "docs/_overwrites/Common/IEmote.Overwrites.md",
       "normalizedUtf8Sha256": "db6ae3b1f63a73860d55ce3ab7f1870cbc50d1af857e0e13e35b1078ecdeeb16",
       "expectedUids": [
-        "Fluxer.Emoji",
-        "Fluxer.Emote",
-        "Fluxer.GuildEmote",
-        "Fluxer.IEmote"
+        "FluxerFramework.Emoji",
+        "FluxerFramework.Emote",
+        "FluxerFramework.GuildEmote",
+        "FluxerFramework.IEmote"
       ]
     },
     {
@@ -159,16 +159,16 @@
       "targetPath": "docs/_overwrites/Common/ObjectProperties.Overwrites.md",
       "normalizedUtf8Sha256": "0a59df6cf29247d53ec620a0600d5c646d8d39abd002282a3c8062b433812d13",
       "expectedUids": [
-        "Fluxer.EmoteProperties",
-        "Fluxer.GuildChannelProperties",
-        "Fluxer.GuildProperties",
-        "Fluxer.GuildUserProperties",
-        "Fluxer.MessageProperties",
-        "Fluxer.RoleProperties",
-        "Fluxer.SelfUserProperties",
-        "Fluxer.TextChannelProperties",
-        "Fluxer.VoiceChannelProperties",
-        "Fluxer.WebhookProperties"
+        "FluxerFramework.EmoteProperties",
+        "FluxerFramework.GuildChannelProperties",
+        "FluxerFramework.GuildProperties",
+        "FluxerFramework.GuildUserProperties",
+        "FluxerFramework.MessageProperties",
+        "FluxerFramework.RoleProperties",
+        "FluxerFramework.SelfUserProperties",
+        "FluxerFramework.TextChannelProperties",
+        "FluxerFramework.VoiceChannelProperties",
+        "FluxerFramework.WebhookProperties"
       ]
     },
     {
@@ -176,7 +176,7 @@
       "targetPath": "docs/_overwrites/Common/OverrideTypeReaderAttribute.Overwrites.md",
       "normalizedUtf8Sha256": "43e84cc4f29b9e0413bd19163cff1d17c6e0707a0f79e7d1e0a7e4f8dd194cca",
       "expectedUids": [
-        "Fluxer.Commands.OverrideTypeReaderAttribute"
+        "FluxerFramework.Commands.OverrideTypeReaderAttribute"
       ]
     },
     {

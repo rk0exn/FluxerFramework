@@ -1,12 +1,12 @@
-using Fluxer;
-using Fluxer.Rest;
-using Fluxer.Webhook;
+using FluxerFramework;
+using FluxerFramework.Rest;
+using FluxerFramework.Webhook;
 using System;
 using System.Threading.Tasks;
 
 namespace WebHookClient;
 
-// This is a minimal example of using FluxerSharp's Webhook Client.
+// This is a minimal example of using FluxerFramework's Webhook Client.
 // Webhooks are send-only components that allow you to make a POST request
 // to a channel specific URL to send a message to that channel.
 class Program

@@ -9,7 +9,7 @@ title: "予定の保存と告知"
 
 ```csharp
 using System;
-using Fluxer;
+using FluxerFramework;
 
 // channelは告知先のIMessageChannelです。
 var startsAt = DateTimeOffset.Parse("2026-12-01T20:00:00+09:00");

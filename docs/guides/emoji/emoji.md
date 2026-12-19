@@ -5,10 +5,10 @@ title: Emoji
 
 # 絵文字とリアクション
 
-FluxerSharpでは、Unicode絵文字を`Emoji`、カスタム絵文字を`Emote`で表します。両者は`IEmote`としてリアクションAPIへ渡せます。
+FluxerFrameworkでは、Unicode絵文字を`Emoji`、カスタム絵文字を`Emote`で表します。両者は`IEmote`としてリアクションAPIへ渡せます。
 
 ```csharp
-using Fluxer;
+using FluxerFramework;
 
 await message.AddReactionAsync(new Emoji("👍"));
 var custom = Emote.Parse("<:sample:123456789012345678>");
@@ -22,7 +22,7 @@ await message.AddReactionAsync(custom);
 
 Guildの一覧から取得した`GuildEmote`は、名前・IDに加えてGuild固有の情報を保持します。別サービスの絵文字IDをそのまま送信しても対応するFluxer絵文字にはなりません。外部Discord.NET値を変換するときは、値のコピーと実リソースの対応付けを分けてください。
 
-FluxerSharpはリアクションのURLパスをエンコードします。アプリから絵文字文字列を事前にURLエンコードして渡すと二重変換になります。通常の`Emoji`または`Emote`を渡します。
+FluxerFrameworkはリアクションのURLパスをエンコードします。アプリから絵文字文字列を事前にURLエンコードして渡すと二重変換になります。通常の`Emoji`または`Emote`を渡します。
 
 現状、バーストリアクションや絵文字のロール制限など、Fluxerへ同じ意味で送れない指定は明示的な例外になる場合があります。型が受け入れる設定とサーバー側の機能を区別してください。
 

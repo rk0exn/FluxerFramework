@@ -1,12 +1,12 @@
 ---
-uid: Fluxer.Commands.DontAutoLoadAttribute
+uid: FluxerFramework.Commands.DontAutoLoadAttribute
 remarks: *content
 ---
 
-`Fluxer.Commands` のモジュールをアセンブリから探索する際、この属性を付けたクラスを自動登録の対象から外します。特定の構成だけで使うモジュールは、必要なときに個別登録してください。実行時の型探索は NativeAOT で制限される場合があります。
+`FluxerFramework.Commands` のモジュールをアセンブリから探索する際、この属性を付けたクラスを自動登録の対象から外します。特定の構成だけで使うモジュールは、必要なときに個別登録してください。実行時の型探索は NativeAOT で制限される場合があります。
 
 ---
-uid: Fluxer.Commands.DontAutoLoadAttribute
+uid: FluxerFramework.Commands.DontAutoLoadAttribute
 example: [*content]
 ---
 
