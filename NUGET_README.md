@@ -2,6 +2,10 @@
 
 .NET SDK **10.0.403** / .NET **10.0.14**（`net10.0`）向けのFluxer Bot SDKです。公式Discord.NET **3.20.2**の公開APIを基準に、名前空間を`Fluxer.*`、パッケージ・アセンブリ名を`FluxerSharp.*`へ変更しています。ソース互換のため`DiscordSocketClient`などの公開class名は維持しています。
 
+```powershell
+dotnet add package FluxerSharp --version 1.0.0
+```
+
 `FluxerSharp`はCore、REST、WebSocket、Commands、Webhook、Interactionsを参照するメタパッケージです。`Fluxer.WebSocket.DiscordSocketClient`でイベントを購読し、`LoginAsync(TokenType.Bot, token)`、`StartAsync()`で起動します。トークンは環境変数などから渡し、自己ホスト先は`InstanceOrigin`で指定します。
 
 ## 外部ライブラリの型変換
@@ -34,4 +38,4 @@ CoreからNewtonsoft.Json依存を除去し、固定schemaにはSystem.Text.Json
 
 ## 配布状態
 
-ローカル配布用の開発版**0.1.0-dev**です。署名・アップロード・外部公開は行っていません。共通のFluxerSharpアイコン、README、元の著作権表示を含むMIT LICENSEを同梱しています。
+最初の正式版**1.0.0**です。パッケージに作成者署名はありません。共通のFluxerSharpアイコン、README、元の著作権表示を含むMIT LICENSEを同梱しています。FluxerはBotのslash command・button・modalを提供していないため、`FluxerSharp.Interactions`は既存コードのビルドと型変換のために含めています。

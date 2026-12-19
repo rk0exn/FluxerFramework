@@ -11,24 +11,30 @@ FluxerSharpはDiscord.NET 3.20.2を基準にしたFluxer用SDKです。公開名
 
 このリポジトリの対象は`net10.0`、SDKは`10.0.403`、実行時の基準は`.NET 10.0.14`です。`global.json`は10.0.403以上の10.0系SDKを許可します（`rollForward: latestFeature`）。.NET 11など別のメジャーバージョンには切り替えません。
 
-リポジトリ直下で署名なしのローカルパッケージを作成できます。
+現在のパッケージ版は`1.0.0`です。リポジトリ直下で署名なしのローカルパッケージを作成できます。
 
 ```powershell
 dotnet --version
-./tools/pack.ps1
+./tools/pack.ps1 -Release
 ```
 
-出力先は`artifacts/packages/FluxerSharp/`です。現在のパッケージ版は`0.1.0-dev`です。NuGet.orgへの公開やパッケージ名の予約は前提にしていません。
+出力先は`artifacts/packages/FluxerSharp/`です。`-Release`を付けない場合は開発版の`1.0.0-dev`を作成します。
 
 ## Botから参照する
 
-Bot側のプロジェクトも`net10.0`にします。次のコマンドのパスは、手元のリポジトリの絶対パスへ置き換えてください。
+Bot側のプロジェクトも`net10.0`にします。NuGet.orgから参照する場合は次のとおりです。
 
 ```powershell
 dotnet new console -n MyFluxerBot -f net10.0
 cd MyFluxerBot
+dotnet add package FluxerSharp.WebSocket --version 1.0.0
+```
+
+ローカルで作成したパッケージを使う場合は、パッケージソースを追加します。パスは手元のリポジトリの絶対パスへ置き換えてください。
+
+```powershell
 dotnet nuget add source "S:/Fluxer.NET/artifacts/packages/FluxerSharp" --name FluxerSharpLocal
-dotnet add package FluxerSharp.WebSocket --version 0.1.0-dev
+dotnet add package FluxerSharp.WebSocket --version 1.0.0
 ```
 
 用途ごとに必要なパッケージを追加します。

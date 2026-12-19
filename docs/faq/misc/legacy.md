@@ -5,7 +5,7 @@ title: Legacy Questions
 
 # 移植元と旧バージョンについて
 
-FluxerSharp の現在の開発版は **0.1.0-dev** です。API の基準として使っている **Discord.NET 3.20.2** は移植元のバージョンであり、FluxerSharp の過去リリースを表すものではありません。
+FluxerSharp の現在の版は **1.0.0** です。API の基準として使っている **Discord.NET 3.20.2** は移植元のバージョンであり、FluxerSharp の過去リリースを表すものではありません。
 
 移植元の変更履歴や旧版の移行手順は [Discord.NET 3.20.2 のソース](https://github.com/discord-net/Discord.Net/tree/3.20.2) を参照してください。FluxerSharp の変更はリポジトリ直下の `CHANGELOG.md` に記録します。
 

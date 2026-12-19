@@ -4,7 +4,7 @@
 
 Discord.NET **3.20.2** の公開APIを基準に、`using Discord.*` を `using Fluxer.*` に移してFluxer Botを開発するためのSDKです。パッケージ・アセンブリ名は `FluxerSharp.*`、公開名前空間は `Fluxer.*` です。`DiscordSocketClient` などの型名は移植元とのソース互換性を保つために残しています。
 
-対象は **.NET SDK 10.0.403 / .NET 10.0.14**、`net10.0` です。`global.json` は10.0.403以上の10.0系SDK（`rollForward: latestFeature`）を許可します。現在はローカル配布用の開発版 `0.1.0-dev` で、署名・アップロード・外部公開は行っていません。外部アセンブリの型や実行動作、サービス側の機能差には、対応する変換・bindingが必要です。
+対象は **.NET SDK 10.0.403 / .NET 10.0.14**、`net10.0` です。`global.json` は10.0.403以上の10.0系SDK（`rollForward: latestFeature`）を許可します。現在の版は **1.0.0** です。パッケージに作成者署名はありません。外部アセンブリの型や実行動作、サービス側の機能差には、対応する変換・bindingが必要です。
 
 ## ビルドと検証
 
@@ -135,9 +135,11 @@ static async Task SpeakAsync(SocketStageChannel stage, byte[] stereoPcm, Cancell
 ## 配布用パッケージとドキュメント
 
 ```powershell
-./tools/pack.ps1
-./tools/verify-packages.ps1 -ExpectedVersion 0.1.0-dev
+./tools/pack.ps1 -Release
+./tools/verify-packages.ps1 -ExpectedVersion 1.0.0
 ```
+
+`-Release` を付けると正式版の `1.0.0`、付けない場合は開発版の `1.0.0-dev` を作成します。出力先の古いnupkgは作成前に削除します。
 
 成果物は `artifacts/packages/FluxerSharp/` の10個のnupkgです。すべて同じNuGetアイコンを同梱します。検査スクリプトはID・依存関係・README/LICENSE・アイコンの一致・署名がないことを確認します。PowerShell 7.2以降が必要です。
 

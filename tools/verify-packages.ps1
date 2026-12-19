@@ -3,7 +3,7 @@
 .SYNOPSIS
 Validates the local unsigned FluxerSharp package set without loading its assemblies.
 .EXAMPLE
-./tools/verify-packages.ps1 -ExpectedVersion 0.1.0-dev
+./tools/verify-packages.ps1 -ExpectedVersion 1.0.0
 #>
 [CmdletBinding()]
 param(

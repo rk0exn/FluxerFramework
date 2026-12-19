@@ -1,6 +1,6 @@
 <Project xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
     <PropertyGroup>
-        <VersionPrefix>0.1.0</VersionPrefix>
+        <VersionPrefix>1.0.0</VersionPrefix>
         <LangVersion>latest</LangVersion>
         <Authors>FluxerSharp contributors; Discord.Net contributors</Authors>
         <PackageTags>fluxer;bot;discord-migration</PackageTags>

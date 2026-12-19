@@ -2,6 +2,8 @@
 
 2026年12月19日、Windows x64、.NET SDK 10.0.403 / .NET 10.0.14でビルドと実Botを再検証しました。成果物は署名なしの開発版0.1.0-devです。以前の検証を示す箇所には日付を併記します。
 
+1.0.0の正式版パッケージは `tools/pack.ps1 -Release` で作成し、10個のnupkgの版・依存関係・同梱物を `verify-packages.ps1 -ExpectedVersion 1.0.0` で検査しました。ビルドの警告0・エラー0、単体826件・モック57件、Interop smokeが成功しました。新規プロジェクトから `FluxerSharp` と `FluxerSharp.Interop` の1.0.0を参照し、依存の9パッケージがすべて1.0.0で解決されること、実行時の版が `1.0.0`（アセンブリ版1.0.0.0）であることを確認しました。実Botの記録は下記の0.1.0-dev時点のものです。
+
 同日、SDK 10.0.405（`global.json` の `latestFeature`）でも再確認しました。Releaseビルドの警告0・エラー0、単体826件・モック57件、Interop smoke、宣言・メンバー検査、文書検査、10個のパッケージ作成と検査、`samples/` 9プロジェクトのビルドが成功しました。リポジトリ外の新規プロジェクトからローカルnupkgだけを参照し、`CommandService` へのモジュール登録までを実行しました。実Botの再実行は含みません。
 
 続けて、最初の移植コミット「Port Discord.NET 3.20.2 to FluxerSharp 0.1.0-dev for Fluxer」のReleaseビルドで実Botチェックを再実行しました。次の8回はすべて終了コード0で、ログにトークンは含まれません。

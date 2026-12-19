@@ -30,8 +30,21 @@ jobs:
             dotnet build $_.FullName --configuration Release
             if ($LASTEXITCODE -ne 0) { throw "Sample build failed: $($_.FullName)" }
           }
-      - name: Pack and verify local packages
+      - name: Pack and verify packages
         shell: pwsh
+        env:
+          REF_TYPE: ${{ github.ref_type }}
+          REF_NAME: ${{ github.ref_name }}
         run: |
-          ./tools/pack.ps1
-          ./tools/verify-packages.ps1 -ExpectedVersion 0.1.0-dev
+          if ($env:REF_TYPE -eq 'tag' -and $env:REF_NAME -like 'v*') {
+            # A tag such as v1.0.0 builds the stable packages and must match their version.
+            ./tools/pack.ps1 -Release
+            ./tools/verify-packages.ps1 -ExpectedVersion $env:REF_NAME.Substring(1)
+          } else {
+            ./tools/pack.ps1
+            ./tools/verify-packages.ps1
+          }
+      - uses: actions/upload-artifact@v4
+        with:
+          name: FluxerSharp-packages
+          path: artifacts/packages/FluxerSharp/*

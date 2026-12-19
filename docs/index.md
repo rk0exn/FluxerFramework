@@ -9,7 +9,7 @@ _disableBreadcrumb: true
 
 ![logo](marketing/logo/FluxerSharp.png)
 
-FluxerSharpは公式Discord.NET **3.20.2**を基準にした、Fluxer Bot向けSDKです。対象は.NET SDK **10.0.403** / .NET **10.0.14**（`net10.0`）です。パッケージ・アセンブリ名は`FluxerSharp.*`、公開namespaceは`Fluxer.*`です。`DiscordSocketClient`等のclass名はソース互換のため保持しています。現在は署名・外部公開を行っていないローカル開発版`0.1.0-dev`です。
+FluxerSharpは公式Discord.NET **3.20.2**を基準にした、Fluxer Bot向けSDKです。対象は.NET SDK **10.0.403** / .NET **10.0.14**（`net10.0`）です。パッケージ・アセンブリ名は`FluxerSharp.*`、公開namespaceは`Fluxer.*`です。`DiscordSocketClient`等のclass名はソース互換のため保持しています。現在の版は`1.0.0`です。
 
 起動方法は[最初のBot](guides/getting_started/first-bot.md)とリポジトリの`README.md`、`samples/Fluxer.PingBot`を参照してください。FAQは接続・基本操作・プレフィックスコマンド・型変換を説明します。APIリファレンスには互換用メンバーも含み、掲載だけでサービス機能の提供を判断できません。
 
