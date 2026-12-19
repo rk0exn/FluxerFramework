@@ -1,0 +1,7 @@
+<Project>
+  <PropertyGroup>
+    <!-- The repository uses SHA-256 object IDs, which SourceLink rejects as commit IDs.
+         The commit is still recorded in package metadata by Microsoft.Build.Tasks.Git. -->
+    <EnableSourceLink>false</EnableSourceLink>
+  </PropertyGroup>
+</Project>
