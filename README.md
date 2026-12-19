@@ -1,5 +1,10 @@
 # FluxerSharp
 
+**日本語** | [English](README.EN.md)
+
+> [!WARNING]
+> FluxerSharpは **NuGet.orgでは配布していません**。NuGet.orgなどに `FluxerSharp` という名前のパッケージがあっても、それは公式のものではない **偽物** です。インストールしないでください。パッケージは [GitHubのReleases](https://github.com/rk0exn/FluxerSharp/releases) から入手するか、このリポジトリから作成してください。
+
 ![FluxerSharp](assets/branding/FluxerSharp.png)
 
 Discord.NET **3.20.2** の公開APIを基準に、`using Discord.*` を `using Fluxer.*` に移してFluxer Botを開発するためのSDKです。パッケージ・アセンブリ名は `FluxerSharp.*`、公開名前空間は `Fluxer.*` です。`DiscordSocketClient` などの型名は移植元とのソース互換性を保つために残しています。
@@ -143,7 +148,7 @@ static async Task SpeakAsync(SocketStageChannel stage, byte[] stereoPcm, Cancell
 
 成果物は `artifacts/packages/FluxerSharp/` の10個のnupkgです。すべて同じNuGetアイコンを同梱します。検査スクリプトはID・依存関係・README/LICENSE・アイコンの一致・署名がないことを確認します。PowerShell 7.2以降が必要です。
 
-[ドキュメント](docs/index.md) と画像資産をFluxerSharp向けに更新しました。継承した画像90点を置き換え、Markdown109ファイルの内容・参照を確認しています。[新しいブランド資産](assets/branding/README.md) と処理図を使い、`./tools/build-docs.ps1` でサイトを生成できます。
+[ドキュメント](docs/index.md) と画像資産をFluxerSharp向けに更新しました。継承した画像90点を置き換え、Markdownファイルの内容・参照を確認しています。[新しいブランド資産](assets/branding/README.md) と処理図を使い、`./tools/build-docs.ps1` でサイトを生成できます。
 
 `python tools/verify-docs.py` は、3.20.2に固定したハッシュ一覧と比較してMarkdown・画像の置き換えとローカル参照を検査します。Git履歴のないソースアーカイブでも実行できます。
 
