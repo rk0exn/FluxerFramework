@@ -1,0 +1,26 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <Import Project="../../FluxerSharp.targets" />
+  <Import Project="../../StyleAnalyzer.targets" />
+  <PropertyGroup>
+    <AssemblyName>FluxerSharp.WebSocket</AssemblyName>
+    <PackageId>FluxerSharp.WebSocket</PackageId>
+    <RootNamespace>Fluxer.WebSocket</RootNamespace>
+    <Description>A core FluxerSharp library containing the WebSocket client and models.</Description>
+    <TargetFramework>net10.0</TargetFramework>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+    <WarningLevel>5</WarningLevel>
+    <TreatWarningsAsErrors>True</TreatWarningsAsErrors>
+    <IsTrimmable>false</IsTrimmable>
+    <IsAotCompatible>false</IsAotCompatible>
+    <IncludeSymbols>true</IncludeSymbols>
+    <SymbolPackageFormat>snupkg</SymbolPackageFormat>
+  </PropertyGroup>
+  <ItemGroup>
+    <PackageReference Include="Livekit.Rtc.Dotnet" Version="0.1.9" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\..\tools\FluxerSharp.Dave\FluxerSharp.Dave.csproj" />
+    <ProjectReference Include="..\FluxerSharp.Core\FluxerSharp.Core.csproj" />
+    <ProjectReference Include="..\FluxerSharp.Rest\FluxerSharp.Rest.csproj" />
+  </ItemGroup>
+</Project>

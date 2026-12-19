@@ -1,0 +1,1181 @@
+{
+  "schemaVersion": 1,
+  "baselineVersion": "3.20.2",
+  "baselineSourceCommit": "be2c8de62d27e38c4e886c209eb1fd9fe4fca1f4",
+  "markdown": [
+    {
+      "sourcePath": ".github/PULL_REQUEST_TEMPLATE.md",
+      "targetPath": ".github/PULL_REQUEST_TEMPLATE.md",
+      "normalizedUtf8Sha256": "2a0b75304d2364e104c303025c1e9156ee7c58277177c156dd4c316a4398d0af",
+      "expectedUids": []
+    },
+    {
+      "sourcePath": "CHANGELOG.md",
+      "targetPath": "CHANGELOG.md",
+      "normalizedUtf8Sha256": "1b38ce5758a5229bb2788bcefa30c2edb252fbc7637052b36dc225f79dc61b8c",
+      "expectedUids": []
+    },
+    {
+      "sourcePath": "CONTRIBUTING.md",
+      "targetPath": "CONTRIBUTING.md",
+      "normalizedUtf8Sha256": "85dddc0006f2711a577c9ca6f793c687e998a993a40a7db3ee968cb906ba0899",
+      "expectedUids": []
+    },
+    {
+      "sourcePath": "NUGET_README.md",
+      "targetPath": "NUGET_README.md",
+      "normalizedUtf8Sha256": "ec7e84fa7bcbd90a00163a30c87eba2981ca8403b70f45dc75bbb65d8a3cb1ef",
+      "expectedUids": []
+    },
+    {
+      "sourcePath": "README.md",
+      "targetPath": "README.md",
+      "normalizedUtf8Sha256": "9ea5153392ec75bbba794ec00628b5084dbd9ef797e89611bde1b3fc9b675914",
+      "expectedUids": []
+    },
+    {
+      "sourcePath": "docs/CONTRIBUTING.md",
+      "targetPath": "docs/CONTRIBUTING.md",
+      "normalizedUtf8Sha256": "918e18df948b14a84f65564358992a1f5de92f8e61cb6998a3dbb9b81935e2c7",
+      "expectedUids": []
+    },
+    {
+      "sourcePath": "docs/README.md",
+      "targetPath": "docs/README.md",
+      "normalizedUtf8Sha256": "f2c3752a57af6438a1176a1cd258ed08868b611107a0915e60e4177d753d167a",
+      "expectedUids": []
+    },
+    {
+      "sourcePath": "docs/_overwrites/Commands/CommandException.Overwrite.md",
+      "targetPath": "docs/_overwrites/Commands/CommandException.Overwrite.md",
+      "normalizedUtf8Sha256": "248d35553a5516d8bdbb8f4de4b1b9e74982050f94a241f6f54db384cb732009",
+      "expectedUids": [
+        "Fluxer.Commands.CommandException"
+      ]
+    },
+    {
+      "sourcePath": "docs/_overwrites/Commands/DontAutoLoadAttribute.Overwrite.md",
+      "targetPath": "docs/_overwrites/Commands/DontAutoLoadAttribute.Overwrite.md",
+      "normalizedUtf8Sha256": "d46a3f4653480d1b38b139916e73aa4973e6532f6cb760c0e22cd835518a4533",
+      "expectedUids": [
+        "Fluxer.Commands.DontAutoLoadAttribute"
+      ]
+    },
+    {
+      "sourcePath": "docs/_overwrites/Commands/DontInjectAttribute.Overwrite.md",
+      "targetPath": "docs/_overwrites/Commands/DontInjectAttribute.Overwrite.md",
+      "normalizedUtf8Sha256": "7d53108c7166176afc5a7bf4db118ff78649049ba97204e96e7ba8d5977ab12b",
+      "expectedUids": [
+        "Fluxer.Commands.DontInjectAttribute"
+      ]
+    },
+    {
+      "sourcePath": "docs/_overwrites/Commands/ICommandContext.Inclusion.md",
+      "targetPath": "docs/_overwrites/Commands/ICommandContext.Inclusion.md",
+      "normalizedUtf8Sha256": "a304f2d1d8cddab5287ce7b5835d6e2e4f7233c94db80377b594777a41c35bbd",
+      "expectedUids": []
+    },
+    {
+      "sourcePath": "docs/_overwrites/Commands/ICommandContext.Overwrite.md",
+      "targetPath": "docs/_overwrites/Commands/ICommandContext.Overwrite.md",
+      "normalizedUtf8Sha256": "04ce985825ddf3d3b28ecd042021e1d9edc300b6bf4f0abc73d95bf4cb24cd05",
+      "expectedUids": [
+        "Fluxer.Commands.CommandContext",
+        "Fluxer.Commands.ICommandContext",
+        "Fluxer.Commands.ShardCommandContext",
+        "Fluxer.Commands.SocketCommandContext"
+      ]
+    },
+    {
+      "sourcePath": "docs/_overwrites/Commands/PreconditionAttribute.Overwrites.md",
+      "targetPath": "docs/_overwrites/Commands/PreconditionAttribute.Overwrites.md",
+      "normalizedUtf8Sha256": "1d48457b15f7c17ef88427efdbf26a0b86e70fada7ed09019e7748b0be3825e9",
+      "expectedUids": [
+        "Fluxer.Commands.ParameterPreconditionAttribute",
+        "Fluxer.Commands.PreconditionAttribute"
+      ]
+    },
+    {
+      "sourcePath": "docs/_overwrites/Commands/PreconditionAttribute.Remarks.Inclusion.md",
+      "targetPath": "docs/_overwrites/Commands/PreconditionAttribute.Remarks.Inclusion.md",
+      "normalizedUtf8Sha256": "21555b24771f895b02e2b741f67552b4fa91769164e80c8959810d1e11dfc7c4",
+      "expectedUids": []
+    },
+    {
+      "sourcePath": "docs/_overwrites/Common/DiscordComparers.Overwrites.md",
+      "targetPath": "docs/_overwrites/Common/FluxerComparers.Overwrites.md",
+      "normalizedUtf8Sha256": "34e45b90f2e8c57dd6e43de2ec3e329cc742c4f46a7cf80b72a7c2cd7cb01579",
+      "expectedUids": [
+        "Fluxer.DiscordComparers.ChannelComparer",
+        "Fluxer.DiscordComparers.GuildComparer",
+        "Fluxer.DiscordComparers.MessageComparer",
+        "Fluxer.DiscordComparers.RoleComparer",
+        "Fluxer.DiscordComparers.UserComparer"
+      ]
+    },
+    {
+      "sourcePath": "docs/_overwrites/Common/EmbedBuilder.Overwrites.md",
+      "targetPath": "docs/_overwrites/Common/EmbedBuilder.Overwrites.md",
+      "normalizedUtf8Sha256": "5f7f9b5a4e74424bd466f37cec6bf45e759d7b99cde89ef71d18b34787aa86fe",
+      "expectedUids": [
+        "Fluxer.EmbedBuilder"
+      ]
+    },
+    {
+      "sourcePath": "docs/_overwrites/Common/EmbedObjectBuilder.Inclusion.md",
+      "targetPath": "docs/_overwrites/Common/EmbedObjectBuilder.Inclusion.md",
+      "normalizedUtf8Sha256": "2067159c7be9a5e0432f4eb91871c6d5d03ffc18d990ea9346b0d40f0390aaa5",
+      "expectedUids": []
+    },
+    {
+      "sourcePath": "docs/_overwrites/Common/EmbedObjectBuilder.Overwrites.md",
+      "targetPath": "docs/_overwrites/Common/EmbedObjectBuilder.Overwrites.md",
+      "normalizedUtf8Sha256": "9eca31b3da6c8ba0dd9b6b48c59f1ea059508cf3257044409a246e5dfef1f471",
+      "expectedUids": [
+        "Fluxer.EmbedAuthorBuilder",
+        "Fluxer.EmbedFieldBuilder",
+        "Fluxer.EmbedFooterBuilder"
+      ]
+    },
+    {
+      "sourcePath": "docs/_overwrites/Common/IEmote.Inclusion.md",
+      "targetPath": "docs/_overwrites/Common/IEmote.Inclusion.md",
+      "normalizedUtf8Sha256": "a998681c9aafe4a7218dcd65cfc800e8205db98490ad180c28aa54c6616c036f",
+      "expectedUids": []
+    },
+    {
+      "sourcePath": "docs/_overwrites/Common/IEmote.Overwrites.md",
+      "targetPath": "docs/_overwrites/Common/IEmote.Overwrites.md",
+      "normalizedUtf8Sha256": "db6ae3b1f63a73860d55ce3ab7f1870cbc50d1af857e0e13e35b1078ecdeeb16",
+      "expectedUids": [
+        "Fluxer.Emoji",
+        "Fluxer.Emote",
+        "Fluxer.GuildEmote",
+        "Fluxer.IEmote"
+      ]
+    },
+    {
+      "sourcePath": "docs/_overwrites/Common/ObjectProperties.Overwrites.md",
+      "targetPath": "docs/_overwrites/Common/ObjectProperties.Overwrites.md",
+      "normalizedUtf8Sha256": "0a59df6cf29247d53ec620a0600d5c646d8d39abd002282a3c8062b433812d13",
+      "expectedUids": [
+        "Fluxer.EmoteProperties",
+        "Fluxer.GuildChannelProperties",
+        "Fluxer.GuildProperties",
+        "Fluxer.GuildUserProperties",
+        "Fluxer.MessageProperties",
+        "Fluxer.RoleProperties",
+        "Fluxer.SelfUserProperties",
+        "Fluxer.TextChannelProperties",
+        "Fluxer.VoiceChannelProperties",
+        "Fluxer.WebhookProperties"
+      ]
+    },
+    {
+      "sourcePath": "docs/_overwrites/Common/OverrideTypeReaderAttribute.Overwrites.md",
+      "targetPath": "docs/_overwrites/Common/OverrideTypeReaderAttribute.Overwrites.md",
+      "normalizedUtf8Sha256": "43e84cc4f29b9e0413bd19163cff1d17c6e0707a0f79e7d1e0a7e4f8dd194cca",
+      "expectedUids": [
+        "Fluxer.Commands.OverrideTypeReaderAttribute"
+      ]
+    },
+    {
+      "sourcePath": "docs/api/index.md",
+      "targetPath": "docs/api/index.md",
+      "normalizedUtf8Sha256": "d679550d808dee0ebc0ce87126f308188fa95c4486e6056379c209260af5c263",
+      "expectedUids": [
+        "API.Docs"
+      ]
+    },
+    {
+      "sourcePath": "docs/faq/basics/basic-operations.md",
+      "targetPath": "docs/faq/basics/basic-operations.md",
+      "normalizedUtf8Sha256": "297c6a7de3f16ad9c8c3d771e73fc4b57f97bede67235a35f1e6b75abdbb9710",
+      "expectedUids": [
+        "FAQ.Basics.BasicOp"
+      ]
+    },
+    {
+      "sourcePath": "docs/faq/basics/channel-inheritance-tree.md",
+      "targetPath": "docs/faq/basics/channel-inheritance-tree.md",
+      "normalizedUtf8Sha256": "69ef5eb098be9447f3032131ba63e3e9e1c1c0ef3c9d2263042a31e92f92e4ae",
+      "expectedUids": [
+        "FAQ.Basics.ChannelInheritance"
+      ]
+    },
+    {
+      "sourcePath": "docs/faq/basics/client-basics.md",
+      "targetPath": "docs/faq/basics/client-basics.md",
+      "normalizedUtf8Sha256": "50f035778a8ec3fe16102e0017382b81d94dad9281fa53534542dbf4b767ce86",
+      "expectedUids": [
+        "FAQ.Basics.ClientBasics"
+      ]
+    },
+    {
+      "sourcePath": "docs/faq/basics/dependency-injection.md",
+      "targetPath": "docs/faq/basics/dependency-injection.md",
+      "normalizedUtf8Sha256": "b78826c0cde4f169028b109c292e3d395530d3fa5ed2cb6a8a856a139f37fbd9",
+      "expectedUids": [
+        "FAQ.Basics.DI"
+      ]
+    },
+    {
+      "sourcePath": "docs/faq/basics/getting-started.md",
+      "targetPath": "docs/faq/basics/getting-started.md",
+      "normalizedUtf8Sha256": "8bc9233bbd188f5288ba0ca35767190757ad376fba07dc804976bad82b0c61f9",
+      "expectedUids": [
+        "FAQ.Basics.GetStarted"
+      ]
+    },
+    {
+      "sourcePath": "docs/faq/build_overrides/what-are-they.md",
+      "targetPath": "docs/faq/build_overrides/what-are-they.md",
+      "normalizedUtf8Sha256": "e9aec83977e5b0a6adb574609bf14ee6c0406d4482805b1ad5045bfb93ea757c",
+      "expectedUids": [
+        "FAQ.BuildOverrides.WhatAreThey"
+      ]
+    },
+    {
+      "sourcePath": "docs/faq/int_framework/framework.md",
+      "targetPath": "docs/faq/int_framework/framework.md",
+      "normalizedUtf8Sha256": "69a1952746e984eb2498c4e6840602093198a5a8895c1afc499110587e4f50de",
+      "expectedUids": [
+        "FAQ.Interactions.Framework"
+      ]
+    },
+    {
+      "sourcePath": "docs/faq/int_framework/general.md",
+      "targetPath": "docs/faq/int_framework/general.md",
+      "normalizedUtf8Sha256": "58ece00364428896deecf2e115a8d2c907859aea8022b62c1d398a7ec3d130a7",
+      "expectedUids": [
+        "FAQ.Interactions.General"
+      ]
+    },
+    {
+      "sourcePath": "docs/faq/int_framework/manual.md",
+      "targetPath": "docs/faq/int_framework/manual.md",
+      "normalizedUtf8Sha256": "7cb15216cb6022cf02d8bb1dfa3ea7f18d57ee721e2ffd173b15cabd6e338360",
+      "expectedUids": [
+        "FAQ.Interactions.Manual"
+      ]
+    },
+    {
+      "sourcePath": "docs/faq/int_framework/respondings-schemes.md",
+      "targetPath": "docs/faq/int_framework/respondings-schemes.md",
+      "normalizedUtf8Sha256": "3d4b287c1a62213fc933d33a87884169e03817d143438925c679bd1770dc3d5d",
+      "expectedUids": [
+        "FAQ.Interactions.RespondingSchemes"
+      ]
+    },
+    {
+      "sourcePath": "docs/faq/misc/legacy.md",
+      "targetPath": "docs/faq/misc/legacy.md",
+      "normalizedUtf8Sha256": "a3ee3e8efd7ecd62a109b22b5e36779842a9c0aa4f1fa89eca5798a3e320f2ca",
+      "expectedUids": [
+        "FAQ.Legacy"
+      ]
+    },
+    {
+      "sourcePath": "docs/faq/text_commands/general.md",
+      "targetPath": "docs/faq/text_commands/general.md",
+      "normalizedUtf8Sha256": "6658706353c2a25cceb6182de1bf2fb4feca972a8fd349aad79534f8114a3bef",
+      "expectedUids": [
+        "FAQ.TextCommands.General"
+      ]
+    },
+    {
+      "sourcePath": "docs/guides/bearer_token/bearer_token_guide.md",
+      "targetPath": "docs/guides/bearer_token/bearer_token_guide.md",
+      "normalizedUtf8Sha256": "ac8988b6d4debaeb6289c8db101e177d163767da3121307b077ca65fa919f4cf",
+      "expectedUids": [
+        "Guides.BearerToken"
+      ]
+    },
+    {
+      "sourcePath": "docs/guides/breakings/v2_to_v3_guide.md",
+      "targetPath": "docs/guides/breakings/v2_to_v3_guide.md",
+      "normalizedUtf8Sha256": "2f279889897572936119d5f966b08ad34ab49d2142c3b27e285bf1c8ccc92db7",
+      "expectedUids": [
+        "Guides.Breakings.V2V3Guide"
+      ]
+    },
+    {
+      "sourcePath": "docs/guides/breakings/v3.18.md",
+      "targetPath": "docs/guides/breakings/v3.18.md",
+      "normalizedUtf8Sha256": "c3bb67604ca1318d723f86373a79ac02327f2a9641aa2536885fadc673e75a63",
+      "expectedUids": [
+        "Guides.Breakings.V3_18"
+      ]
+    },
+    {
+      "sourcePath": "docs/guides/breakings/v3.19.md",
+      "targetPath": "docs/guides/breakings/v3.19.md",
+      "normalizedUtf8Sha256": "787477b6751213fcff10a898dd8bb3f0b0f0716c1426b45a341407881e0cb797",
+      "expectedUids": [
+        "Guides.Breakings.V3_19"
+      ]
+    },
+    {
+      "sourcePath": "docs/guides/breakings/v3.20.md",
+      "targetPath": "docs/guides/breakings/v3.20.md",
+      "normalizedUtf8Sha256": "970a8e2e81aa362475d34b2763340350110b27dfbea4c83f9922c038373f4ee7",
+      "expectedUids": [
+        "Guides.Breakings.V3_20"
+      ]
+    },
+    {
+      "sourcePath": "docs/guides/components_v2/advanced.md",
+      "targetPath": "docs/guides/components_v2/advanced.md",
+      "normalizedUtf8Sha256": "9a94c5475844d7e79a1be0f7e4d1e1599642be4d080a3666310587f0b448ac6a",
+      "expectedUids": [
+        "Guides.ComponentsV2.Advanced"
+      ]
+    },
+    {
+      "sourcePath": "docs/guides/components_v2/interaction.md",
+      "targetPath": "docs/guides/components_v2/interaction.md",
+      "normalizedUtf8Sha256": "22435e9f9a5e167e0b3c867ae15c5cad4688c79d9459f694079387026e8d7350",
+      "expectedUids": [
+        "Guides.ComponentsV2.Interaction"
+      ]
+    },
+    {
+      "sourcePath": "docs/guides/components_v2/intro.md",
+      "targetPath": "docs/guides/components_v2/intro.md",
+      "normalizedUtf8Sha256": "1a17d51cc440e0bb4d17df53a0baf8e13dd41b7022f39258d15e01de41fc40c4",
+      "expectedUids": [
+        "Guides.ComponentsV2.Intro"
+      ]
+    },
+    {
+      "sourcePath": "docs/guides/concepts/connections.md",
+      "targetPath": "docs/guides/concepts/connections.md",
+      "normalizedUtf8Sha256": "df6aa58fea628198e9e55eebd840b804c2c15bec7447ddfc9fc656be79552bf7",
+      "expectedUids": [
+        "Guides.Concepts.ManageConnections"
+      ]
+    },
+    {
+      "sourcePath": "docs/guides/concepts/events.md",
+      "targetPath": "docs/guides/concepts/events.md",
+      "normalizedUtf8Sha256": "909b6d91e0bb2a2abe7b6a42fa402d4cc2f9c520dd2df25db7d795b77e5827ee",
+      "expectedUids": [
+        "Guides.Concepts.Events"
+      ]
+    },
+    {
+      "sourcePath": "docs/guides/concepts/logging.md",
+      "targetPath": "docs/guides/concepts/logging.md",
+      "normalizedUtf8Sha256": "1ef3bfb2f457d2ca5c5c75344c50a37bd4ad6fd340069072f3529c4b01413542",
+      "expectedUids": [
+        "Guides.Concepts.Logging"
+      ]
+    },
+    {
+      "sourcePath": "docs/guides/concepts/ratelimits.md",
+      "targetPath": "docs/guides/concepts/ratelimits.md",
+      "normalizedUtf8Sha256": "7ec2e00f71cef5d7cafc14b6f296bb26b498461c1b3230c58e96a419f8c95d05",
+      "expectedUids": []
+    },
+    {
+      "sourcePath": "docs/guides/dependency_injection/basics.md",
+      "targetPath": "docs/guides/dependency_injection/basics.md",
+      "normalizedUtf8Sha256": "d520144ed83f4057ef965dd8db9e67264f5d8c3889dc0135ecad431bbb6fd92e",
+      "expectedUids": [
+        "Guides.DI.Intro"
+      ]
+    },
+    {
+      "sourcePath": "docs/guides/dependency_injection/injection.md",
+      "targetPath": "docs/guides/dependency_injection/injection.md",
+      "normalizedUtf8Sha256": "76ce2bd275b5a4b5b348d83b8d109830296ff3fc11b3d10ff977d1499532d80e",
+      "expectedUids": [
+        "Guides.DI.Injection"
+      ]
+    },
+    {
+      "sourcePath": "docs/guides/dependency_injection/scaling.md",
+      "targetPath": "docs/guides/dependency_injection/scaling.md",
+      "normalizedUtf8Sha256": "0e213dce7262183a5a42d4923cb55926a1e941010f5d6f8176034b22968521b2",
+      "expectedUids": [
+        "Guides.DI.Scaling"
+      ]
+    },
+    {
+      "sourcePath": "docs/guides/dependency_injection/services.md",
+      "targetPath": "docs/guides/dependency_injection/services.md",
+      "normalizedUtf8Sha256": "37a2425b285abbca9254a84cc78b9eb3d88c523c2e6e2396d65614451720440b",
+      "expectedUids": [
+        "Guides.DI.Services"
+      ]
+    },
+    {
+      "sourcePath": "docs/guides/dependency_injection/types.md",
+      "targetPath": "docs/guides/dependency_injection/types.md",
+      "normalizedUtf8Sha256": "84f2bbdb1962100289c7e02b80839729c07b0366024dd3b019cd89b188feb6ad",
+      "expectedUids": [
+        "Guides.DI.Dependencies"
+      ]
+    },
+    {
+      "sourcePath": "docs/guides/deployment/deployment.md",
+      "targetPath": "docs/guides/deployment/deployment.md",
+      "normalizedUtf8Sha256": "7f97deab8ecfa05aafb266e98802363b8733c040a165425b29190aada6d9ebb8",
+      "expectedUids": [
+        "Guides.Deployment"
+      ]
+    },
+    {
+      "sourcePath": "docs/guides/emoji/emoji.md",
+      "targetPath": "docs/guides/emoji/emoji.md",
+      "normalizedUtf8Sha256": "6feb807cc5fb802330f3d877a1920fe9c61bbe153f60eb05bf8ba8ebb8547a9b",
+      "expectedUids": [
+        "Guides.Emoji"
+      ]
+    },
+    {
+      "sourcePath": "docs/guides/entities/casting.md",
+      "targetPath": "docs/guides/entities/casting.md",
+      "normalizedUtf8Sha256": "2b6425341796f0ec30d6e22db524669c2ed521f3933dda8cea100b6cdcb9c11b",
+      "expectedUids": [
+        "Guides.Entities.Casting"
+      ]
+    },
+    {
+      "sourcePath": "docs/guides/entities/glossary.md",
+      "targetPath": "docs/guides/entities/glossary.md",
+      "normalizedUtf8Sha256": "d4538329e2055597a87dd95aadaa6f3b2782aec3a01bf310e007990930320bd2",
+      "expectedUids": [
+        "Guides.Entities.Glossary"
+      ]
+    },
+    {
+      "sourcePath": "docs/guides/entities/introduction.md",
+      "targetPath": "docs/guides/entities/introduction.md",
+      "normalizedUtf8Sha256": "a6c80e243506287b9466d67f734923f8dc79c4736aa55822272a4f22efd42cef",
+      "expectedUids": [
+        "Guides.Entities.Intro"
+      ]
+    },
+    {
+      "sourcePath": "docs/guides/getting_started/first-bot.md",
+      "targetPath": "docs/guides/getting_started/first-bot.md",
+      "normalizedUtf8Sha256": "340f3113429942eaf2caa2e5c36ab5400faf8d5ee40e48146b3bddfea3ee3e0e",
+      "expectedUids": [
+        "Guides.GettingStarted.FirstBot"
+      ]
+    },
+    {
+      "sourcePath": "docs/guides/getting_started/installing.md",
+      "targetPath": "docs/guides/getting_started/installing.md",
+      "normalizedUtf8Sha256": "664919f0e59ca6cb7708bc200ce50ca6f93a9b17f66b8953ed78f0b670bb3a7f",
+      "expectedUids": [
+        "Guides.GettingStarted.Installation"
+      ]
+    },
+    {
+      "sourcePath": "docs/guides/getting_started/terminology.md",
+      "targetPath": "docs/guides/getting_started/terminology.md",
+      "normalizedUtf8Sha256": "6641e483ec5f65985823c59e6d4e9cfecffb5a4653558497cc272636dd4e4d62",
+      "expectedUids": [
+        "Guides.GettingStarted.Terminology"
+      ]
+    },
+    {
+      "sourcePath": "docs/guides/guild_events/creating-guild-events.md",
+      "targetPath": "docs/guides/guild_events/creating-guild-events.md",
+      "normalizedUtf8Sha256": "147849b3df0f467f9d4f72a18c29fed711c0ccc1bbb8a94ba8a062c83f6747ef",
+      "expectedUids": [
+        "Guides.GuildEvents.Creating"
+      ]
+    },
+    {
+      "sourcePath": "docs/guides/guild_events/getting-event-users.md",
+      "targetPath": "docs/guides/guild_events/getting-event-users.md",
+      "normalizedUtf8Sha256": "8dd0ccf32d93191b9689d0345dc850dbb73cb7a5f0380a37bb4377781097eac0",
+      "expectedUids": [
+        "Guides.GuildEvents.GettingUsers"
+      ]
+    },
+    {
+      "sourcePath": "docs/guides/guild_events/intro.md",
+      "targetPath": "docs/guides/guild_events/intro.md",
+      "normalizedUtf8Sha256": "b2e6f3270e374fa9519fa0d2f33624297e389cf86d6cad8cd8f584c80c2e8a59",
+      "expectedUids": [
+        "Guides.GuildEvents.Intro"
+      ]
+    },
+    {
+      "sourcePath": "docs/guides/guild_events/modifying-events.md",
+      "targetPath": "docs/guides/guild_events/modifying-events.md",
+      "normalizedUtf8Sha256": "aade251b0c88f5eb43a879aac7a05cf7d56dce3c8b946a491215358b8eba334e",
+      "expectedUids": [
+        "Guides.GuildEvents.Modifying"
+      ]
+    },
+    {
+      "sourcePath": "docs/guides/int_basics/application-commands/context-menu-commands/creating-context-menu-commands.md",
+      "targetPath": "docs/guides/int_basics/application-commands/context-menu-commands/creating-context-menu-commands.md",
+      "normalizedUtf8Sha256": "db052bdd4dee76c7fe45eea6af96933ffbf59f91da790544776637c779c33848",
+      "expectedUids": [
+        "Guides.ContextCommands.Creating"
+      ]
+    },
+    {
+      "sourcePath": "docs/guides/int_basics/application-commands/context-menu-commands/receiving-context-menu-command-events.md",
+      "targetPath": "docs/guides/int_basics/application-commands/context-menu-commands/receiving-context-menu-command-events.md",
+      "normalizedUtf8Sha256": "d556cf2c5f5780d1684543d4c9ee49cc16d6487c2633f97c1cb2970d3a5ac711",
+      "expectedUids": [
+        "Guides.ContextCommands.Reveiving"
+      ]
+    },
+    {
+      "sourcePath": "docs/guides/int_basics/application-commands/intro.md",
+      "targetPath": "docs/guides/int_basics/application-commands/intro.md",
+      "normalizedUtf8Sha256": "2c4595821137f08faa8552e5a9b78d1fc902003e4e3a7cc57867aa60155d9e6f",
+      "expectedUids": [
+        "Guides.SlashCommands.Intro"
+      ]
+    },
+    {
+      "sourcePath": "docs/guides/int_basics/application-commands/slash-commands/bulk-overwrite-of-global-slash-commands.md",
+      "targetPath": "docs/guides/int_basics/application-commands/slash-commands/bulk-overwrite-of-global-slash-commands.md",
+      "normalizedUtf8Sha256": "f6994304a19f3dfbd6a48f52d016e5a91e17644dff7c0f0300d9a0388bb57fe9",
+      "expectedUids": [
+        "Guides.SlashCommands.BulkOverwrite"
+      ]
+    },
+    {
+      "sourcePath": "docs/guides/int_basics/application-commands/slash-commands/choice-slash-command.md",
+      "targetPath": "docs/guides/int_basics/application-commands/slash-commands/choice-slash-command.md",
+      "normalizedUtf8Sha256": "99e0777b6dd750b7d1762545f8932bf7eedea0bdb3f1f8bba8e3e11d4514313d",
+      "expectedUids": [
+        "Guides.SlashCommands.Choices"
+      ]
+    },
+    {
+      "sourcePath": "docs/guides/int_basics/application-commands/slash-commands/creating-slash-commands.md",
+      "targetPath": "docs/guides/int_basics/application-commands/slash-commands/creating-slash-commands.md",
+      "normalizedUtf8Sha256": "e4aea189b44f7d78a860483c3568c5130a5ebc95f23524d3dad44c0e785c2b21",
+      "expectedUids": [
+        "Guides.SlashCommands.Creating"
+      ]
+    },
+    {
+      "sourcePath": "docs/guides/int_basics/application-commands/slash-commands/parameters.md",
+      "targetPath": "docs/guides/int_basics/application-commands/slash-commands/parameters.md",
+      "normalizedUtf8Sha256": "bbc7f3aabc55a4c82f06fbe31bb6f58d52e3dd96a3e7bc17ae285a616f648315",
+      "expectedUids": [
+        "Guides.SlashCommands.Parameters"
+      ]
+    },
+    {
+      "sourcePath": "docs/guides/int_basics/application-commands/slash-commands/responding-ephemerally.md",
+      "targetPath": "docs/guides/int_basics/application-commands/slash-commands/responding-ephemerally.md",
+      "normalizedUtf8Sha256": "a9b04c0982f29f4ed2463a37a2dd53471b97355246afc35e6747ba15d0327655",
+      "expectedUids": [
+        "Guides.SlashCommands.Ephemeral"
+      ]
+    },
+    {
+      "sourcePath": "docs/guides/int_basics/application-commands/slash-commands/responding-to-slash-commands.md",
+      "targetPath": "docs/guides/int_basics/application-commands/slash-commands/responding-to-slash-commands.md",
+      "normalizedUtf8Sha256": "082356c77baf84314365fd472221b43b7a3c04c822ce46e5245ba18a0ac4632b",
+      "expectedUids": [
+        "Guides.SlashCommands.Receiving"
+      ]
+    },
+    {
+      "sourcePath": "docs/guides/int_basics/application-commands/slash-commands/subcommands.md",
+      "targetPath": "docs/guides/int_basics/application-commands/slash-commands/subcommands.md",
+      "normalizedUtf8Sha256": "300b04b2fc7a9dcecd4921dab0217e9bf1afa685196e23d98e5507739807f02a",
+      "expectedUids": [
+        "Guides.SlashCommands.SubCommand"
+      ]
+    },
+    {
+      "sourcePath": "docs/guides/int_basics/message-components/advanced.md",
+      "targetPath": "docs/guides/int_basics/message-components/advanced.md",
+      "normalizedUtf8Sha256": "a2a36771c051889fb1b1db32284ec69d568efdcbeb8b0fd36675dc9f84a26354",
+      "expectedUids": [
+        "Guides.MessageComponents.Advanced"
+      ]
+    },
+    {
+      "sourcePath": "docs/guides/int_basics/message-components/buttons-in-depth.md",
+      "targetPath": "docs/guides/int_basics/message-components/buttons-in-depth.md",
+      "normalizedUtf8Sha256": "989ca1be10e472914fcad6b9f5b1ee34e29f52efd6a494921b40e200a96eda72",
+      "expectedUids": [
+        "Guides.MessageComponents.Buttons"
+      ]
+    },
+    {
+      "sourcePath": "docs/guides/int_basics/message-components/intro.md",
+      "targetPath": "docs/guides/int_basics/message-components/intro.md",
+      "normalizedUtf8Sha256": "918864f3bd28e3155f9c87147fb757c40f497193a26bfc89afe991f0755564c3",
+      "expectedUids": [
+        "Guides.MessageComponents.Intro"
+      ]
+    },
+    {
+      "sourcePath": "docs/guides/int_basics/message-components/responding-to-buttons.md",
+      "targetPath": "docs/guides/int_basics/message-components/responding-to-buttons.md",
+      "normalizedUtf8Sha256": "8c3fa8c5660b156ddf9af02609ceb2dd9d1f24859b46f45a8290853b93a98a28",
+      "expectedUids": [
+        "Guides.MessageComponents.Responding"
+      ]
+    },
+    {
+      "sourcePath": "docs/guides/int_basics/message-components/select-menus.md",
+      "targetPath": "docs/guides/int_basics/message-components/select-menus.md",
+      "normalizedUtf8Sha256": "76938cd39f69ca6fb4babe986ffc0490a3f11203e2cf51d862fa5ac9def6b3c2",
+      "expectedUids": [
+        "Guides.MessageComponents.SelectMenus"
+      ]
+    },
+    {
+      "sourcePath": "docs/guides/int_basics/message-components/text-input.md",
+      "targetPath": "docs/guides/int_basics/message-components/text-input.md",
+      "normalizedUtf8Sha256": "fb3975f5c9ff2ceba61f11414fbb4e8b926d95be8281d6a215137d7df706cc11",
+      "expectedUids": [
+        "Guides.MessageComponents.TextInputs"
+      ]
+    },
+    {
+      "sourcePath": "docs/guides/int_basics/modals/intro.md",
+      "targetPath": "docs/guides/int_basics/modals/intro.md",
+      "normalizedUtf8Sha256": "08ca0f84b4359e59be11b74756ef7b57cdefbfec105bd937a09ec6845b81db26",
+      "expectedUids": [
+        "Guides.Modals.Intro"
+      ]
+    },
+    {
+      "sourcePath": "docs/guides/int_framework/autocompletion.md",
+      "targetPath": "docs/guides/int_framework/autocompletion.md",
+      "normalizedUtf8Sha256": "b0830fa57bb7e53772745d62e176c06c9c387d777663391e360354a0445c5480",
+      "expectedUids": [
+        "Guides.IntFw.AutoCompletion"
+      ]
+    },
+    {
+      "sourcePath": "docs/guides/int_framework/intro.md",
+      "targetPath": "docs/guides/int_framework/intro.md",
+      "normalizedUtf8Sha256": "98e22d57cfb0ac153107e42b2c0f0e3e8f112a6864139b81c3b0238900236043",
+      "expectedUids": [
+        "Guides.IntFw.Intro"
+      ]
+    },
+    {
+      "sourcePath": "docs/guides/int_framework/modals.md",
+      "targetPath": "docs/guides/int_framework/modals.md",
+      "normalizedUtf8Sha256": "83a2c97d8964e23c56d08cb760c98beacdc4c9801e6d9f373de53d7b5ea5eb38",
+      "expectedUids": [
+        "Guides.IntFw.Modals"
+      ]
+    },
+    {
+      "sourcePath": "docs/guides/int_framework/permissions.md",
+      "targetPath": "docs/guides/int_framework/permissions.md",
+      "normalizedUtf8Sha256": "ef44fcd65c1ed55a3b31543adc2874501481f22c8324c6929a328abc679a01d6",
+      "expectedUids": [
+        "Guides.IntFw.Perms"
+      ]
+    },
+    {
+      "sourcePath": "docs/guides/int_framework/post-execution.md",
+      "targetPath": "docs/guides/int_framework/post-execution.md",
+      "normalizedUtf8Sha256": "9db09742ae3e7ec4a4a1efc6ad4029a5c1a2be04a4ab2444e31378d87367725d",
+      "expectedUids": [
+        "Guides.IntFw.PostExecution"
+      ]
+    },
+    {
+      "sourcePath": "docs/guides/int_framework/preconditions.md",
+      "targetPath": "docs/guides/int_framework/preconditions.md",
+      "normalizedUtf8Sha256": "d63b3201bcb7217f62fb767229fae3c038f93741e208b8dac7ad0665076e7a77",
+      "expectedUids": [
+        "Guides.IntFw.Preconditions"
+      ]
+    },
+    {
+      "sourcePath": "docs/guides/int_framework/typeconverters.md",
+      "targetPath": "docs/guides/int_framework/typeconverters.md",
+      "normalizedUtf8Sha256": "a37232b5969aff70378d43fdd19b90df5f6ea75ec2ab1281e4373a141cc51bbb",
+      "expectedUids": [
+        "Guides.IntFw.TypeConverters"
+      ]
+    },
+    {
+      "sourcePath": "docs/guides/introduction/intro.md",
+      "targetPath": "docs/guides/introduction/intro.md",
+      "normalizedUtf8Sha256": "f85ba3256748c3ae0b49e68cce332b4c8d28bc5ed2456911fb1724237e4dd161",
+      "expectedUids": [
+        "Guides.Introduction"
+      ]
+    },
+    {
+      "sourcePath": "docs/guides/other_libs/efcore.md",
+      "targetPath": "docs/guides/other_libs/efcore.md",
+      "normalizedUtf8Sha256": "1cdadcf1ce2da8e6b6a8116e3a8e1418e682548d75ba08e4d8fcd1b0814ca516",
+      "expectedUids": [
+        "Guides.OtherLibs.EFCore"
+      ]
+    },
+    {
+      "sourcePath": "docs/guides/other_libs/mediatr.md",
+      "targetPath": "docs/guides/other_libs/mediatr.md",
+      "normalizedUtf8Sha256": "49a5369236b68b145cf4ee974960eadd80cc8f8c735c68f3a17542114a2a0221",
+      "expectedUids": [
+        "Guides.OtherLibs.MediatR"
+      ]
+    },
+    {
+      "sourcePath": "docs/guides/other_libs/serilog.md",
+      "targetPath": "docs/guides/other_libs/serilog.md",
+      "normalizedUtf8Sha256": "47bbe21b4fddbf76d35b67f6e8cee72d7c2fa246309441b902f1378428527668",
+      "expectedUids": [
+        "Guides.OtherLibs.Serilog"
+      ]
+    },
+    {
+      "sourcePath": "docs/guides/polls/polls.md",
+      "targetPath": "docs/guides/polls/polls.md",
+      "normalizedUtf8Sha256": "d2275fa93d5961d1d654b7d6e466d5558e811004d1ab68133b3cf15a104552aa",
+      "expectedUids": [
+        "Guides.Polls"
+      ]
+    },
+    {
+      "sourcePath": "docs/guides/text_commands/intro.md",
+      "targetPath": "docs/guides/text_commands/intro.md",
+      "normalizedUtf8Sha256": "ef4d63b8723453471ed6d27a954be37c24e46b8f7b9a7975edd156a41ff208e0",
+      "expectedUids": [
+        "Guides.TextCommands.Intro"
+      ]
+    },
+    {
+      "sourcePath": "docs/guides/text_commands/namedarguments.md",
+      "targetPath": "docs/guides/text_commands/namedarguments.md",
+      "normalizedUtf8Sha256": "778470e1ede04c21d2c4675777940dfbf92a9251fe79fe399a2e78b9871c64ea",
+      "expectedUids": [
+        "Guides.TextCommands.NamedArguments"
+      ]
+    },
+    {
+      "sourcePath": "docs/guides/text_commands/post-execution.md",
+      "targetPath": "docs/guides/text_commands/post-execution.md",
+      "normalizedUtf8Sha256": "c30ad6b8513eda6d5bb786c225aaf61978443adcedf6164901c8ac0ae6ba5948",
+      "expectedUids": [
+        "Guides.TextCommands.PostExecution"
+      ]
+    },
+    {
+      "sourcePath": "docs/guides/text_commands/preconditions.md",
+      "targetPath": "docs/guides/text_commands/preconditions.md",
+      "normalizedUtf8Sha256": "ae44114b1d3fdb50b56188058050621955d6ec998c3757f911b1a1e78b30d0c1",
+      "expectedUids": [
+        "Guides.TextCommands.Preconditions"
+      ]
+    },
+    {
+      "sourcePath": "docs/guides/text_commands/typereaders.md",
+      "targetPath": "docs/guides/text_commands/typereaders.md",
+      "normalizedUtf8Sha256": "b7385e3dde1e0e6c18a44569ecefa1caafee3533d35f1066943f03e87e3f35c7",
+      "expectedUids": [
+        "Guides.TextCommands.TypeReaders"
+      ]
+    },
+    {
+      "sourcePath": "docs/guides/voice/libdave.md",
+      "targetPath": "docs/guides/voice/libdave.md",
+      "normalizedUtf8Sha256": "49577d4982fd5453c0bdb511fc0eaa250e8c0278a934a778ac7f912efb48277f",
+      "expectedUids": [
+        "Guides.Voice.LibDave"
+      ]
+    },
+    {
+      "sourcePath": "docs/guides/voice/sending-voice.md",
+      "targetPath": "docs/guides/voice/sending-voice.md",
+      "normalizedUtf8Sha256": "3134bd69bbf4b741121618cff05afc902f2dcd3e678a4767c7739288835b6011",
+      "expectedUids": [
+        "Guides.Voice.SendingVoice"
+      ]
+    },
+    {
+      "sourcePath": "docs/index.md",
+      "targetPath": "docs/index.md",
+      "normalizedUtf8Sha256": "757adeb3fc98f353e7606b5db1840c5595cc7f1c231fc578a4138332cb9da53f",
+      "expectedUids": [
+        "Home.Landing"
+      ]
+    },
+    {
+      "sourcePath": "voice-natives/README.md",
+      "targetPath": "voice-natives/README.md",
+      "normalizedUtf8Sha256": "7c663bd9a43fbec42bf5768dfddd7f79bd5529f6b05de757e85ce4986fd5a112",
+      "expectedUids": []
+    }
+  ],
+  "images": [
+    {
+      "path": "docs/_overwrites/Common/images/embed-example.png",
+      "sha256": "83b04606c7c5c49dcc0634b53f13b93555ddaa100665b546dc1640425d69e642"
+    },
+    {
+      "path": "docs/_overwrites/Common/images/react-example.png",
+      "sha256": "28a8ad686355a2c7dca7a0051857f421d8be538730ee0240c6b7a470b91e92b4"
+    },
+    {
+      "path": "docs/faq/basics/images/channel-interface-tree.png",
+      "sha256": "ed9307d662ae310220ca06ec93618e26c1e07c8a2d8a1fd36f4f70e0707ee20d"
+    },
+    {
+      "path": "docs/faq/basics/images/channel-interface-tree.svg",
+      "sha256": "dbbe7b1362b7872141cdb733a179d38155c2ee5f6aff7c126c4027b78b3e316c"
+    },
+    {
+      "path": "docs/faq/basics/images/dev-mode.png",
+      "sha256": "dc4efe3742707aef2fbd919e973b5f906f2e78b8a9444477271ca0d28e7d360e"
+    },
+    {
+      "path": "docs/faq/basics/images/link.png",
+      "sha256": "2bba9374f19cfa5d4ef50175b72a43331f9eebd02ef32405230d3da016b618e2"
+    },
+    {
+      "path": "docs/faq/basics/images/mention-escape.png",
+      "sha256": "b9579a544e24220e2907bc8872bf628d3cee377ec520f3ea3829c3889caa727b"
+    },
+    {
+      "path": "docs/faq/basics/images/permissions.png",
+      "sha256": "ce06a995475ff262ed247216c7f0c3c464d0d419883680685fe8559fb0df68c7"
+    },
+    {
+      "path": "docs/faq/basics/images/role-copy.png",
+      "sha256": "38b3199f5e03118a70259c56d4334bfe48839fdb04c13be7950a1ca424d48606"
+    },
+    {
+      "path": "docs/faq/basics/images/scopes.png",
+      "sha256": "897ef3c8d6cafc1943a7bf2fb03d9afe8a0347d20b3371f1ca3493d76ff31aae"
+    },
+    {
+      "path": "docs/faq/basics/images/snowflake.png",
+      "sha256": "b8f9fc30e65cee0c51cb869f91143cff6c1aa0b06ade0061eaa83cfc07a409c3"
+    },
+    {
+      "path": "docs/faq/int_framework/images/response-scheme-component.svg",
+      "sha256": "a0cecc9303547ffd47b3bdf8e4369041c6140be2c27feaa2abfef80b5a635f51"
+    },
+    {
+      "path": "docs/faq/int_framework/images/response-scheme-modal.svg",
+      "sha256": "c4d52a4f520838fe1ad98448ff197ed5e26c11fe3991ac6ed8a1cf69070bf8c4"
+    },
+    {
+      "path": "docs/faq/int_framework/images/response-scheme-slash.svg",
+      "sha256": "dc9909e108d9d5df48c82df0bb4bf12d3feed8e9cc9e00bc0d48c25bd8653b1f"
+    },
+    {
+      "path": "docs/faq/int_framework/images/scope.png",
+      "sha256": "ed4974fa43f88393cc334b35d53b95f4098988f7e2752cc7c92bdb34016a9173"
+    },
+    {
+      "path": "docs/favicon.png",
+      "sha256": "b47796441a0b85eb19e4c1bc6747248997645a135506b811cca85820d40a0851"
+    },
+    {
+      "path": "docs/guides/components_v2/images/basic-component-ui.png",
+      "sha256": "c16541d30f6fca333f4b23219d57b4154c873558760494dc62ff019fc7b1ce08"
+    },
+    {
+      "path": "docs/guides/components_v2/images/interaction-response.png",
+      "sha256": "b2887856170536bf865dd4331e9fbc38667903c7613fb81cd055b5199abe28ef"
+    },
+    {
+      "path": "docs/guides/components_v2/images/interaction.png",
+      "sha256": "fd34bbc42cef4614af66ad8d787d89631673c7b71657623e86cf1be59df97966"
+    },
+    {
+      "path": "docs/guides/components_v2/images/modal.png",
+      "sha256": "233bd5072848ea64a57e41c29ad318ced4012a37b67f6d69dc8a038a1b1617ba"
+    },
+    {
+      "path": "docs/guides/components_v2/images/updated-ingredients.png",
+      "sha256": "e7ee1e758a4f72cd186290c5add4bb3894ffc515ca6159967425f427dc98199c"
+    },
+    {
+      "path": "docs/guides/components_v2/images/updated-oven.png",
+      "sha256": "2a336ebbcf1180bb18028ef3df94c9d1c41c7f82638f64a54f89171527f37f26"
+    },
+    {
+      "path": "docs/guides/dependency_injection/images/manager.png",
+      "sha256": "eddef299fd69cf4dc990f5f227c1513c206bc7f9ccceaf1056dc0fefb65ca5f3"
+    },
+    {
+      "path": "docs/guides/emoji/images/emojipedia.png",
+      "sha256": "d06e0152376324d49d36d6fcb7a4cb6d875265fd6631116a7d0a89048652f091"
+    },
+    {
+      "path": "docs/guides/emoji/images/emote-format.png",
+      "sha256": "0b50c008789ab40e32d7bb316d723095e4ae280fe93e49f4419d741323a95f11"
+    },
+    {
+      "path": "docs/guides/emoji/images/fileformat-emoji-src.png",
+      "sha256": "933d092b6bd75d5ac654dba8ebbfb380b5c87dfdb4a7e0a0bef62425a6566771"
+    },
+    {
+      "path": "docs/guides/entities/images/IChannel.png",
+      "sha256": "d26b10abd1eeca13e35096bea460fffd2b6ca702f29f6104d42d1159ffada709"
+    },
+    {
+      "path": "docs/guides/entities/images/IInteraction.png",
+      "sha256": "31d173145d5905dbc122ccdae411a59b52ee831307c190d9e04c5d8bfbdc6643"
+    },
+    {
+      "path": "docs/guides/entities/images/IMessage.png",
+      "sha256": "a73b4872a2a09f0b31ee0ec5da8b22888a57837f63a70f08571c1902f03228e1"
+    },
+    {
+      "path": "docs/guides/entities/images/IUser.png",
+      "sha256": "ee3877491531886d1014fa567bec2cf7578a77690b33d235d0e3b1bf391079ac"
+    },
+    {
+      "path": "docs/guides/getting_started/images/appveyor-artifacts.png",
+      "sha256": "48fd674b6f1efa2bfb7184be64d52485b8c87e78eb06e0a74f19cf6497d6746e"
+    },
+    {
+      "path": "docs/guides/getting_started/images/appveyor-nupkg.png",
+      "sha256": "9c3041c0484335d27599be6b4f45db0d42ddf714b6993c1dde42dea4531b3f12"
+    },
+    {
+      "path": "docs/guides/getting_started/images/install-rider-add.png",
+      "sha256": "7f2884c9bf7191e6570a266eab0a831ca685edce803ec578d7d3275f84526620"
+    },
+    {
+      "path": "docs/guides/getting_started/images/install-rider-nuget-manager.png",
+      "sha256": "6b0f3c919fe96ab56b45a2e0ee12e2fcf677b2c24f73d3b8db3b58f37698c859"
+    },
+    {
+      "path": "docs/guides/getting_started/images/install-rider-search.png",
+      "sha256": "8a140de192abc367b34778623da7366b3a1314d10238c52794b794afaa6f9f46"
+    },
+    {
+      "path": "docs/guides/getting_started/images/install-vs-deps.png",
+      "sha256": "7fe4c697d4b8163aabaaf9d5f1ad8956b6264a57f3456d8277d2bc7ed15b1243"
+    },
+    {
+      "path": "docs/guides/getting_started/images/install-vs-nuget.png",
+      "sha256": "7550915a50d0101e12e0fbfa32afe03966f3caea53f656057d3d5727f316dd95"
+    },
+    {
+      "path": "docs/guides/getting_started/images/intro-add-bot.png",
+      "sha256": "decb70c70bdc73cb266aa696c203da0ec3e6b805c04c59db3348fd0f8b66962c"
+    },
+    {
+      "path": "docs/guides/getting_started/images/intro-authorize.png",
+      "sha256": "eb64f37a6fd3e561418e8ab100c364bfb8673bd692566b9f6ccda023294eb4b9"
+    },
+    {
+      "path": "docs/guides/getting_started/images/intro-bot-settings.png",
+      "sha256": "ff26e62f7a2c2401adbca6fc3bc8cf66b40c36a53c5e7c4a3db6835d2dc6e906"
+    },
+    {
+      "path": "docs/guides/getting_started/images/intro-oauth-settings.png",
+      "sha256": "7f78bc6a1b2870aa52307ad46bc34907389d2448c8d7b58b28a2b3cce03298af"
+    },
+    {
+      "path": "docs/guides/getting_started/images/intro-public-bot.png",
+      "sha256": "80757de37167add9fc23afc49b876ec835efd2347b304a0bd1e69459db2daa9b"
+    },
+    {
+      "path": "docs/guides/getting_started/images/intro-scopes-bot.png",
+      "sha256": "ae98ffe9f4f16acb16c61585a1c8a820ffe8c5ca3c0bfa453b1d83b8c13f863b"
+    },
+    {
+      "path": "docs/guides/getting_started/images/intro-token.png",
+      "sha256": "9720cf042b418faf5b3e6038a6d919f2e6644907234de3f957b1d13e5cd8e316"
+    },
+    {
+      "path": "docs/guides/int_basics/application-commands/slash-commands/images/ephemeral1.png",
+      "sha256": "748311b2f850e72750777a6341fead2941b8db033164efa95c5d7be153c71e77"
+    },
+    {
+      "path": "docs/guides/int_basics/application-commands/slash-commands/images/feedback1.png",
+      "sha256": "c7d12228ed2fa37af019d1b4edb050d8a9645ecae0d85b25c9635887da352268"
+    },
+    {
+      "path": "docs/guides/int_basics/application-commands/slash-commands/images/feedback2.png",
+      "sha256": "67d378b20ac24faeab5ae91fe20805e9ea508f7282cf558dfbe5b5a2d2eb190c"
+    },
+    {
+      "path": "docs/guides/int_basics/application-commands/slash-commands/images/listroles1.png",
+      "sha256": "9e365e99a243b184b76438ec53b54e6254bc01e33c54e72e44aa55479ad7a798"
+    },
+    {
+      "path": "docs/guides/int_basics/application-commands/slash-commands/images/listroles2.png",
+      "sha256": "2f6a5ad8ac03334863d3e9aaf2181a5d020d6c12ed4736ab36050fab13b04a05"
+    },
+    {
+      "path": "docs/guides/int_basics/application-commands/slash-commands/images/oauth.png",
+      "sha256": "8104862b93aa594aa92c8fa3e68fecc8a29e4cf351c935259543984c61f786c3"
+    },
+    {
+      "path": "docs/guides/int_basics/application-commands/slash-commands/images/settings1.png",
+      "sha256": "3d39011684045d07b1d3c45a83d552e9c6346b0351d66da3ee5a53405c46bbf5"
+    },
+    {
+      "path": "docs/guides/int_basics/application-commands/slash-commands/images/settings2.png",
+      "sha256": "75ef9ec24110000fe036b370422b5f32bf6175eade09892013debd7afdabd207"
+    },
+    {
+      "path": "docs/guides/int_basics/application-commands/slash-commands/images/settings3.png",
+      "sha256": "0383fd30726f28b58e20c233023a56e1e1e095215745b3fddc3589002cdf45eb"
+    },
+    {
+      "path": "docs/guides/int_basics/application-commands/slash-commands/images/slashcommand1.png",
+      "sha256": "56f099535252a6c069a734097ee8011bc0c1b1223a5487856d19d43a02d46f84"
+    },
+    {
+      "path": "docs/guides/int_basics/application-commands/slash-commands/images/slashcommand2.png",
+      "sha256": "357a7b1d9f5a4fc651b3606339a9caa69d8fc9c4292980e08cd35bf7f133cd95"
+    },
+    {
+      "path": "docs/guides/int_basics/message-components/images/image1.png",
+      "sha256": "06f75eec1c645b9172c6f6e2df8b8da993f328501a13d4922e0c02caad826105"
+    },
+    {
+      "path": "docs/guides/int_basics/message-components/images/image2.png",
+      "sha256": "f86df8f40565f38aa76296e9158f6d90db0ef8cf49dc0c57fa68eafa4846d65f"
+    },
+    {
+      "path": "docs/guides/int_basics/message-components/images/image3.png",
+      "sha256": "88c738e7c56b6487459682dce3dea87d59c87de6aadb7bb91a7a3d22d39e01cd"
+    },
+    {
+      "path": "docs/guides/int_basics/message-components/images/image4.png",
+      "sha256": "fc625d8474f99fe95dca5cbca62da3ee39b0ff38a08c4f8aa3757cc2d5c699a6"
+    },
+    {
+      "path": "docs/guides/int_basics/message-components/images/image5.png",
+      "sha256": "5ddf8480f3edd95235f2772841da267a75de42939c7bda154aea52193ec66ebc"
+    },
+    {
+      "path": "docs/guides/int_basics/message-components/images/image6.png",
+      "sha256": "9f84353e89277b110ec642e04a5209de38f2b433e40365b291339a5382206bf9"
+    },
+    {
+      "path": "docs/guides/int_basics/message-components/images/image7.png",
+      "sha256": "e2a2815f8f0eb2361b358598b56b6d81da0058c7ff91ad793bd2a8a1b44af9a2"
+    },
+    {
+      "path": "docs/guides/int_basics/message-components/images/image8.png",
+      "sha256": "09caf92fb91bc36be826c8539bf9e6697b79768e05507400b98579a9e157565d"
+    },
+    {
+      "path": "docs/guides/int_basics/message-components/images/image9.png",
+      "sha256": "2738e321b7c6ab79f25fa914ce8dc17b1adb4d17742d295cc9d5a1d844d38d9b"
+    },
+    {
+      "path": "docs/guides/int_basics/modals/images/image1.png",
+      "sha256": "b4630ced5b7c47ded6fe126a79833d544c04d8e6954b5889ece153c7c1f76cd4"
+    },
+    {
+      "path": "docs/guides/int_basics/modals/images/image2.png",
+      "sha256": "099865fe822a0b1573ed82095cb4bba2b9b21174b416e70e9daf3bade021ef0f"
+    },
+    {
+      "path": "docs/guides/int_basics/modals/images/image3.png",
+      "sha256": "b469fa3f8f674253b572075da1d328d4f6b6412ee956ab4d71b36f6009a9aaa3"
+    },
+    {
+      "path": "docs/guides/int_basics/modals/images/image4.png",
+      "sha256": "9eae7b0c217d20215c4ba7df2beab90ed18161e864310dc2e84e9e397ac38732"
+    },
+    {
+      "path": "docs/guides/int_framework/images/modals/checkbox-group.png",
+      "sha256": "9f54dabed08f29073cfc863b6ec72b5a538fd89dc881764b4dcd514aeebec857"
+    },
+    {
+      "path": "docs/guides/int_framework/images/modals/checkbox.png",
+      "sha256": "8915a4797f81ca62178da3ed9caf48c28554f3ef865d9b5127d8f3489f00c3aa"
+    },
+    {
+      "path": "docs/guides/int_framework/images/modals/component-label.png",
+      "sha256": "55aa0d35f123146e87eb02e8fa502f50f07e1f0607a64e0d69a3fb6b1546bbca"
+    },
+    {
+      "path": "docs/guides/int_framework/images/modals/file-upload.png",
+      "sha256": "9008d96ee0e8972d551d1067d9567e7b41d746b60baaf7715114532c451d6efc"
+    },
+    {
+      "path": "docs/guides/int_framework/images/modals/prefilled-selects.png",
+      "sha256": "b50993b1fcbd93b4bcb991cd1ed8f3246674ac53f8a0a60c12b9e9b00f0d2d01"
+    },
+    {
+      "path": "docs/guides/int_framework/images/modals/radio-group.png",
+      "sha256": "0b8d85ac7b9433deee23737356fe000a589f8cb19a35471a929f65de86f820dc"
+    },
+    {
+      "path": "docs/guides/int_framework/images/modals/text-display.png",
+      "sha256": "d0ad0ace4974d7225dd2e2f99b1f24ec8d52780e309d016c4dd036b860cd442e"
+    },
+    {
+      "path": "docs/guides/int_framework/images/modals/text-input.png",
+      "sha256": "5347f1cbd39560092576ec67ac48d83b0e827a173ab93ea67bafe9512bdeb7c1"
+    },
+    {
+      "path": "docs/guides/int_framework/images/modals/text-select.png",
+      "sha256": "1f476a7dbc6264f5d791cd3b768558409f77edac056cae94d75b3ce9b464d230"
+    },
+    {
+      "path": "docs/guides/other_libs/images/mediatr_output.png",
+      "sha256": "ef3207e3bfc31b152fc7d03e25ef4b05e95faa2a73adbef40d5cafff059273e0"
+    },
+    {
+      "path": "docs/guides/other_libs/images/serilog_output.png",
+      "sha256": "09ab22d897aa797d97ed194227b6e09e87ecd124307e2c9c3a2df5d1787c0984"
+    },
+    {
+      "path": "docs/guides/polls/images/poll.png",
+      "sha256": "7ce30d0711f883eace16f23b00fb710f775f93238955e95767c1fb27e1569e42"
+    },
+    {
+      "path": "docs/marketing/logo/Logo.ai",
+      "sha256": "85d93eb32502434714352c34bb1252887b743fca2af4eed44b668ec01d91d75b"
+    },
+    {
+      "path": "docs/marketing/logo/PackageLogo.png",
+      "sha256": "2bcb18414ec5409ce58d995b731194584ddf68165be503b163c9b006f7ad35c8"
+    },
+    {
+      "path": "docs/marketing/logo/SVG/Combinationmark White Background.svg",
+      "sha256": "ef2f4b81395249e28c5d4e5e3311f7ab0d2806b328f49e113f3ebc241b5eeeab"
+    },
+    {
+      "path": "docs/marketing/logo/SVG/Combinationmark White Border.svg",
+      "sha256": "91e523e4cab4a3e17a06e8e10fec6b20fbccfca37bcf65c53c5399e22b7c61a9"
+    },
+    {
+      "path": "docs/marketing/logo/SVG/Combinationmark White.svg",
+      "sha256": "8831cdc7545bd4ab0bc251651f3d4543b94d9a1a741d58cf3e2f772d6d08b000"
+    },
+    {
+      "path": "docs/marketing/logo/SVG/Combinationmark.svg",
+      "sha256": "40901c85f9fc0ced3f40a419194302cfdb2ba17df264f8d5dd0c6a66a43fdf35"
+    },
+    {
+      "path": "docs/marketing/logo/SVG/Logomark Full Black.svg",
+      "sha256": "ee2d01022485aeabfedbe9fbb1f196afb5db13b904e8800438df64d0640c6de9"
+    },
+    {
+      "path": "docs/marketing/logo/SVG/Logomark Full Purple.svg",
+      "sha256": "de310872c6334afc3a8bf09790e0ad2f8547ccdb9966b3bca35741b9e6c1af16"
+    },
+    {
+      "path": "docs/marketing/logo/SVG/Logomark Purple.svg",
+      "sha256": "843507cc0fe4d8afbb10945605cfbb977fda2837ebfad4f9c22abaf534a85448"
+    },
+    {
+      "path": "docs/marketing/logo/SVG/Logomark White.svg",
+      "sha256": "4a505947e1a9c8287bc7909241b81ac4d3015b90b04714ff70b42c9348fd9b6b"
+    }
+  ]
+}

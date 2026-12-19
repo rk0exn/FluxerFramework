@@ -1,0 +1,20 @@
+name: Bug report
+description: Report a FluxerSharp problem
+body:
+  - type: textarea
+    id: behavior
+    attributes:
+      label: Observed and expected behavior
+    validations:
+      required: true
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: Steps to reproduce
+      description: Omit tokens, client secrets, and private data.
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: FluxerSharp and .NET versions

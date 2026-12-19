@@ -1,0 +1,32 @@
+<Solution>
+  <Folder Name="/samples/">
+    <Project Path="samples/Fluxer.PingBot/Fluxer.PingBot.csproj" />
+  </Folder>
+  <Folder Name="/src/">
+    <Project Path="src/FluxerSharp.Commands/FluxerSharp.Commands.csproj" />
+    <Project Path="src/FluxerSharp.Core/FluxerSharp.Core.csproj" />
+    <Project Path="src/FluxerSharp.DebugTools/FluxerSharp.DebugTools.csproj" />
+    <Project Path="src/FluxerSharp.Examples/FluxerSharp.Examples.csproj" />
+    <Project Path="src/FluxerSharp.Interactions/FluxerSharp.Interactions.csproj" />
+    <Project Path="src/FluxerSharp.Providers.WS4Net/FluxerSharp.Providers.WS4Net.csproj" />
+    <Project Path="src/FluxerSharp.Rest/FluxerSharp.Rest.csproj" />
+    <Project Path="src/FluxerSharp.Webhook/FluxerSharp.Webhook.csproj" />
+    <Project Path="src/FluxerSharp.WebSocket/FluxerSharp.WebSocket.csproj" />
+    <Project Path="src/FluxerSharp.Interop/FluxerSharp.Interop.csproj" />
+    <Project Path="src/FluxerSharp/FluxerSharp.csproj" />
+  </Folder>
+  <Folder Name="/test/">
+    <Project Path="test/FluxerSharp.Interop.Smoke/FluxerSharp.Interop.Smoke.csproj" />
+    <Project Path="test/FluxerSharp.LiveChecks/FluxerSharp.LiveChecks.csproj" />
+    <Project Path="test/FluxerSharp.NativeAot.InteropSmoke/FluxerSharp.NativeAot.InteropSmoke.csproj" />
+    <Project Path="test/FluxerSharp.NativeAot.Smoke/FluxerSharp.NativeAot.Smoke.csproj" />
+    <Project Path="test/FluxerSharp.NativeAot.SocketSmoke/FluxerSharp.NativeAot.SocketSmoke.csproj" />
+    <Project Path="test/FluxerSharp.Tests.Integration/FluxerSharp.Tests.Integration.csproj" />
+    <Project Path="test/FluxerSharp.Tests.Mock/FluxerSharp.Tests.Mock.csproj" />
+    <Project Path="test/FluxerSharp.Tests.Unit/FluxerSharp.Tests.Unit.csproj" />
+  </Folder>
+  <Folder Name="/tools/">
+    <Project Path="tools/FluxerSharp.CompatibilityAudit/FluxerSharp.CompatibilityAudit.csproj" />
+    <Project Path="tools/FluxerSharp.Dave/FluxerSharp.Dave.csproj" />
+  </Folder>
+</Solution>

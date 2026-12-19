@@ -1,0 +1,19 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <LangVersion>9.0</LangVersion>
+    <AssemblyName>FluxerSharp.BuildOverrides</AssemblyName>
+    <RootNamespace>Fluxer.BuildOverrides</RootNamespace>
+    <Description>A FluxerSharp extension adding a way to add build overrides for testing.</Description>
+    <TargetFramework>net10.0</TargetFramework>
+    <IsTrimmable>false</IsTrimmable>
+    <IsAotCompatible>false</IsAotCompatible>
+    <IncludeSymbols>true</IncludeSymbols>
+    <SymbolPackageFormat>snupkg</SymbolPackageFormat>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Newtonsoft.Json" Version="13.0.4" />
+  </ItemGroup>
+
+</Project>

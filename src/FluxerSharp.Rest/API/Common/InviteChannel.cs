@@ -1,0 +1,14 @@
+using Newtonsoft.Json;
+
+namespace Fluxer.API
+{
+    internal class InviteChannel
+    {
+        [JsonProperty("id")]
+        public ulong Id { get; set; }
+        [JsonProperty("name")]
+        public string Name { get; set; }
+        [JsonProperty("type")]
+        public int Type { get; set; }
+    }
+}

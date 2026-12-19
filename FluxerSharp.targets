@@ -1,0 +1,37 @@
+<Project xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+    <PropertyGroup>
+        <VersionPrefix>0.1.0</VersionPrefix>
+        <LangVersion>latest</LangVersion>
+        <Authors>FluxerSharp contributors; Discord.Net contributors</Authors>
+        <PackageTags>fluxer;bot;discord-migration</PackageTags>
+        <PackageLicenseExpression>MIT</PackageLicenseExpression>
+        <SignAssembly>false</SignAssembly>
+        <PublicSign>false</PublicSign>
+        <RepositoryType>git</RepositoryType>
+        <PackageReadmeFile>NUGET_README.md</PackageReadmeFile>
+        <PackageIcon>FluxerSharp.png</PackageIcon>
+    </PropertyGroup>
+    <PropertyGroup Condition=" '$(IsTagBuild)' == 'true' ">
+        <VersionSuffix Condition=" '$(BuildNumber)' == '' "></VersionSuffix>
+        <VersionSuffix Condition=" '$(BuildNumber)' != '' ">$(BuildNumber)</VersionSuffix>
+        <IncludeSourceRevisionInInformationalVersion>false</IncludeSourceRevisionInInformationalVersion>
+    </PropertyGroup>
+    <PropertyGroup Condition=" '$(BuildNumber)' == '' And $(IsTagBuild) != 'true' ">
+        <VersionSuffix Condition=" '$(VersionSuffix)' != ''">$(VersionSuffix)-dev</VersionSuffix>
+        <VersionSuffix Condition=" '$(VersionSuffix)' == ''">dev</VersionSuffix>
+    </PropertyGroup>
+    <PropertyGroup Condition=" '$(BuildNumber)' != '' And $(IsTagBuild) != 'true' ">
+        <VersionSuffix Condition=" '$(VersionSuffix)' != '' ">$(VersionSuffix)-$(BuildNumber)</VersionSuffix>
+        <VersionSuffix Condition=" '$(VersionSuffix)' == '' ">$(BuildNumber)</VersionSuffix>
+    </PropertyGroup>
+    <PropertyGroup Condition=" '$(Configuration)' == 'Release' ">
+        <NoWarn>$(NoWarn);CS1573;CS1591</NoWarn>
+        <WarningsAsErrors>true</WarningsAsErrors>
+        <GenerateDocumentationFile>true</GenerateDocumentationFile>
+    </PropertyGroup>
+    <ItemGroup>
+        <None Include="../../NUGET_README.md" Pack="true" PackagePath=""/>
+        <None Include="../../LICENSE" Pack="true" PackagePath=""/>
+        <None Include="$(MSBuildThisFileDirectory)assets/branding/FluxerSharp.png" Pack="true" PackagePath=""/>
+    </ItemGroup>
+</Project>

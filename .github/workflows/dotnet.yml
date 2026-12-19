@@ -1,0 +1,37 @@
+name: Build
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-dotnet@v5
+        with:
+          global-json-file: global.json
+      - run: dotnet build FluxerSharp.slnx --configuration Release
+      - run: python tools/verify-docs.py
+      - run: dotnet run --project tools/FluxerSharp.CompatibilityAudit/FluxerSharp.CompatibilityAudit.csproj --configuration Release --no-build -- --require-targets --require-enums --require-attributes --require-converters --require-members
+      - run: dotnet build src/FluxerSharp.Core/FluxerSharp.Core.csproj --configuration Release -p:EnableAotAnalyzer=true -p:EnableTrimAnalyzer=true -p:EnableSingleFileAnalyzer=true
+      - run: dotnet test test/FluxerSharp.Tests.Unit/FluxerSharp.Tests.Unit.csproj --configuration Release --no-build
+      - run: dotnet test test/FluxerSharp.Tests.Mock/FluxerSharp.Tests.Mock.csproj --configuration Release --no-build
+      - run: dotnet run --project test/FluxerSharp.Interop.Smoke/FluxerSharp.Interop.Smoke.csproj --configuration Release --no-build
+      - name: Build samples
+        shell: pwsh
+        run: |
+          Get-ChildItem samples -Recurse -Filter *.csproj | Where-Object FullName -NotMatch '[\\/](bin|obj)[\\/]' | ForEach-Object {
+            dotnet build $_.FullName --configuration Release
+            if ($LASTEXITCODE -ne 0) { throw "Sample build failed: $($_.FullName)" }
+          }
+      - name: Pack and verify local packages
+        shell: pwsh
+        run: |
+          ./tools/pack.ps1
+          ./tools/verify-packages.ps1 -ExpectedVersion 0.1.0-dev

@@ -1,0 +1,80 @@
+{
+  "metadata": [
+    {
+      "src": [
+        {
+          "src": "../src",
+          "files": ["**/*.csproj"],
+          "exclude": ["FluxerSharp.DebugTools/*.csproj"]
+        },
+        {
+          "src": "../tools",
+          "files": ["FluxerSharp.Dave/FluxerSharp.Dave.csproj"]
+        }
+      ],
+      "dest": "api",
+      "filter": "filterConfig.yml",
+      "disableGitFeatures": true
+    }
+  ],
+  "build": {
+    "content": [
+      {
+        "files": ["api/**.yml", "api/index.md"]
+      },
+      {
+        "files": ["toc.yml", "index.md", "VALIDATION.md", "COMPATIBILITY.md"]
+      },
+      {
+        "files": ["faq/**.md", "faq/**/toc.yml"]
+      },
+      {
+        "files": ["guides/**.md", "guides/**/toc.yml"]
+      },
+      {
+        "src": "../",
+        "files": ["CHANGELOG.md", "assets/branding/README.md", "src/FluxerSharp.Interop/README.md", "test/FluxerSharp.LiveChecks/README.md"]
+      }
+    ],
+    "resource": [
+      {
+        "files": [
+          "**/images/**",
+          "**/samples/**",
+          "langwordMapping.yml",
+          "marketing/logo/**.svg",
+          "marketing/logo/**.png",
+          "favicon.png",
+          "favicon.ico",
+          "logo.svg",
+          "../src/FluxerSharp.Examples/**.cs"
+        ]
+      },
+      {
+        "src": "..",
+        "files": ["LICENSE", "assets/branding/*.png", "samples/Fluxer.PingBot/Program.cs"]
+      }
+    ],
+    "output": "_site",
+    "template": [
+      "default",
+      "modern",
+      "_template/material",
+      "_template/description-generator"
+    ],
+    "postProcessors": [
+      "ExtractSearchIndex",
+      "DescriptionPostProcessor"
+    ],
+    "overwrite": "_overwrites/**/**.md",
+    "globalMetadata": {
+      "_appTitle": "FluxerSharp Documentation",
+      "_appName": "FluxerSharp",
+      "_appFooter": "FluxerSharp · MIT · Based on Discord.NET 3.20.2",
+      "_enableSearch": true,
+      "_appLogoPath": "marketing/logo/FluxerSharp.png",
+      "_appFaviconPath": "favicon.png"
+    },
+    "xref": ["https://github.com/dotnet/docfx/raw/main/.xrefmap.json"]
+  }
+}
