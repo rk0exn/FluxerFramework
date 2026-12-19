@@ -9,7 +9,7 @@
 
 FluxerSharp is an SDK for building Fluxer bots, based on the public API of Discord.NET **3.20.2**: move `using Discord.*` to `using Fluxer.*` to port a bot. Package and assembly names are `FluxerSharp.*`, and public namespaces are `Fluxer.*`. Type names such as `DiscordSocketClient` are kept for source compatibility with the original library.
 
-The target is **.NET SDK 10.0.403 / .NET 10.0.14**, `net10.0`. `global.json` allows any 10.0 SDK from 10.0.403 onward (`rollForward: latestFeature`). The current version is **1.0.0**. The packages carry no author signature. Types and runtime behavior of external assemblies, and feature differences on the service side, need the corresponding conversions and bindings.
+The target is **.NET SDK 10.0.403 / .NET 10.0.14**, `net10.0`. `global.json` allows any 10.0 SDK from 10.0.403 onward (`rollForward: latestFeature`). The current version is **1.0.1**. The packages carry no author signature. Types and runtime behavior of external assemblies, and feature differences on the service side, need the corresponding conversions and bindings.
 
 ## Build and verification
 
@@ -141,10 +141,10 @@ If joining is rejected, `VoiceStateUpdateException.Code` tells you why. The SDK 
 
 ```powershell
 ./tools/pack.ps1 -Release
-./tools/verify-packages.ps1 -ExpectedVersion 1.0.0
+./tools/verify-packages.ps1 -ExpectedVersion 1.0.1
 ```
 
-With `-Release`, the script builds the stable `1.0.0`; without it, the development version `1.0.0-dev`. Old nupkgs in the output directory are deleted before packing.
+With `-Release`, the script builds the stable `1.0.1`; without it, the development version `1.0.1-dev`. Old nupkgs in the output directory are deleted before packing.
 
 The output is 10 nupkgs in `artifacts/packages/FluxerSharp/`. All include the same NuGet icon. The verification script checks IDs, dependencies, README/LICENSE, that the icons match, and that nothing is signed. PowerShell 7.2 or later is required.
 

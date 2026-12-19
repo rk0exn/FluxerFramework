@@ -38,7 +38,7 @@ def prepare_project(data, version):
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--version", default="1.0.0")
+    parser.add_argument("--version", default="1.0.1")
     parser.add_argument("--packages", default="artifacts/packages/FluxerSharp")
     args = parser.parse_args()
     packages = (ROOT / args.packages).resolve()
