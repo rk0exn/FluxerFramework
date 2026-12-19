@@ -44,7 +44,7 @@ jobs:
             ./tools/pack.ps1
             ./tools/verify-packages.ps1
           }
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v7
         with:
           name: FluxerSharp-packages
           path: artifacts/packages/FluxerSharp/*
